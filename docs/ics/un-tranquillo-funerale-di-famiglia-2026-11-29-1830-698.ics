@@ -1,13 +1,13 @@
-BEGIN:VCALENDAR
-VERSION:2.0
-PRODID:-//cinema-scraper//IT
-BEGIN:VEVENT
-UID:2910967016961136252@cinema-scraper.local
-DTSTAMP:20261129T043122Z
-DTSTART:20261129T173000Z
-DTEND:20261129T190800Z
-SUMMARY:Un tranquillo funerale di famiglia - Massimiliano Bruno
-LOCATION:Cinema Esperia
-DESCRIPTION:Prezzo: 6 € (rid. 5 €)\nhttps://www.cinemarex.it/evento?eventName=un_tranquillo_funerale_di_famiglia
-END:VEVENT
-END:VCALENDAR
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cinema-scraper//IT
+BEGIN:VEVENT
+UID:1967208708804407512@cinema-scraper.local
+DTSTAMP:20261129T043430Z
+DTSTART:20261129T173000Z
+DTEND:20261129T190800Z
+SUMMARY:Un tranquillo funerale di famiglia - Massimiliano Bruno
+LOCATION:Cinema Esperia
+DESCRIPTION:Prezzo: 6 € (rid. 5 €)\nhttps://www.cinemarex.it/evento?eventName=un_tranquillo_funerale_di_famiglia
+END:VEVENT
+END:VCALENDAR

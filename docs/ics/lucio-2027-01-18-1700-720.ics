@@ -1,13 +1,13 @@
-BEGIN:VCALENDAR
-VERSION:2.0
-PRODID:-//cinema-scraper//IT
-BEGIN:VEVENT
-UID:2653695240899389845@cinema-scraper.local
-DTSTAMP:20261129T043122Z
-DTSTART:20270118T160000Z
-DTEND:20270118T180000Z
-SUMMARY:Lucio - Ambrogio Lo Giudice
-LOCATION:Piccolo Teatro
-DESCRIPTION:Durata non nota: evento impostato a 2h di default\, verifica sul sito del cinema.\nhttps://www.piccolo-padova.it/lucio-dalla-film/
-END:VEVENT
-END:VCALENDAR
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cinema-scraper//IT
+BEGIN:VEVENT
+UID:5969862439092403282@cinema-scraper.local
+DTSTAMP:20261129T043430Z
+DTSTART:20270118T160000Z
+DTEND:20270118T180000Z
+SUMMARY:Lucio - Ambrogio Lo Giudice
+LOCATION:Piccolo Teatro
+DESCRIPTION:Durata non nota: evento impostato a 2h di default\, verifica sul sito del cinema.\nhttps://www.piccolo-padova.it/lucio-dalla-film/
+END:VEVENT
+END:VCALENDAR

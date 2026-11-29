@@ -1,13 +1,13 @@
-BEGIN:VCALENDAR
-VERSION:2.0
-PRODID:-//cinema-scraper//IT
-BEGIN:VEVENT
-UID:4313413421946239756@cinema-scraper.local
-DTSTAMP:20261129T043122Z
-DTSTART:20261203T150000Z
-DTEND:20261203T163800Z
-SUMMARY:Un tranquillo funerale di famiglia - Massimiliano Bruno
-LOCATION:Cinema Rex
-DESCRIPTION:Prezzo: 5€\nPomeriggio al Rex\nhttps://www.cinemarex.it/evento?eventName=un_tranquillo_funerale_di_famiglia
-END:VEVENT
-END:VCALENDAR
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cinema-scraper//IT
+BEGIN:VEVENT
+UID:2218731221248317871@cinema-scraper.local
+DTSTAMP:20261129T043430Z
+DTSTART:20261203T150000Z
+DTEND:20261203T163800Z
+SUMMARY:Un tranquillo funerale di famiglia - Massimiliano Bruno
+LOCATION:Cinema Rex
+DESCRIPTION:Prezzo: 5€\nPomeriggio al Rex\nhttps://www.cinemarex.it/evento?eventName=un_tranquillo_funerale_di_famiglia
+END:VEVENT
+END:VCALENDAR

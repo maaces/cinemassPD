@@ -1,13 +1,13 @@
-BEGIN:VCALENDAR
-VERSION:2.0
-PRODID:-//cinema-scraper//IT
-BEGIN:VEVENT
-UID:2671462554833754037@cinema-scraper.local
-DTSTAMP:20261129T043122Z
-DTSTART:20261212T202000Z
-DTEND:20261212T222000Z
-SUMMARY:Rocky 4K - 50° Anniversario - J. G. Avildsen
-LOCATION:Cineplex (Due Carrare)
-DESCRIPTION:Durata non nota: evento impostato a 2h di default\, verifica sul sito del cinema.\nhttps://pd.cineplexmoderno.cineplexmoderno.it/film/172058
-END:VEVENT
-END:VCALENDAR
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cinema-scraper//IT
+BEGIN:VEVENT
+UID:1853849359409430705@cinema-scraper.local
+DTSTAMP:20261129T043430Z
+DTSTART:20261212T202000Z
+DTEND:20261212T222000Z
+SUMMARY:Rocky 4K - 50° Anniversario - J. G. Avildsen
+LOCATION:Cineplex (Due Carrare)
+DESCRIPTION:Durata non nota: evento impostato a 2h di default\, verifica sul sito del cinema.\nhttps://pd.cineplexmoderno.cineplexmoderno.it/film/172058
+END:VEVENT
+END:VCALENDAR

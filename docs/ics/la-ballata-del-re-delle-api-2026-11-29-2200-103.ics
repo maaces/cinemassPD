@@ -1,13 +1,13 @@
-BEGIN:VCALENDAR
-VERSION:2.0
-PRODID:-//cinema-scraper//IT
-BEGIN:VEVENT
-UID:2448429632765664893@cinema-scraper.local
-DTSTAMP:20261129T043121Z
-DTSTART:20261129T210000Z
-DTEND:20261129T231100Z
-SUMMARY:La ballata del re delle api - Andrew Patterson
-LOCATION:Cineplex (Due Carrare)
-DESCRIPTION:https://pd.cineplexmoderno.cineplexmoderno.it/film/166481
-END:VEVENT
-END:VCALENDAR
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cinema-scraper//IT
+BEGIN:VEVENT
+UID:2225812806152578538@cinema-scraper.local
+DTSTAMP:20261129T043429Z
+DTSTART:20261129T210000Z
+DTEND:20261129T231100Z
+SUMMARY:La ballata del re delle api - Andrew Patterson
+LOCATION:Cineplex (Due Carrare)
+DESCRIPTION:https://pd.cineplexmoderno.cineplexmoderno.it/film/166481
+END:VEVENT
+END:VCALENDAR
