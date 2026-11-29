@@ -1,11 +1,11 @@
-Report generato il 29/11/2026 05:35 (ora italiana)
+Report generato il 29/11/2026 21:48 (ora italiana)
 ============================================================
 
 ## Cineplex (Due Carrare)
 URL: https://pd.cineplexmoderno.cineplexmoderno.it/
 Scraper: tickets18
-Film trovati: 29
-Orari trovati: 348 (di cui con data non riconosciuta: 0)
+Film trovati: 27
+Orari trovati: 305 (di cui con data non riconosciuta: 0)
 Errore: nessuno
 HTML ripulito: https://maaces.github.io/cinemassPD/debug/cineplex-due-carrare.txt
 
@@ -13,23 +13,23 @@ HTML ripulito: https://maaces.github.io/cinemassPD/debug/cineplex-due-carrare.tx
 URL: https://multiastra.it/
 Scraper: wp_remotefilm
 Film trovati: 7
-Orari trovati: 22 (di cui con data non riconosciuta: 0)
+Orari trovati: 15 (di cui con data non riconosciuta: 0)
 Errore: nessuno
 HTML ripulito: https://maaces.github.io/cinemassPD/debug/multiastra.txt
 
 ## Porto Astra
 URL: https://portoastra.it/
 Scraper: wp_remotefilm
-Film trovati: 16
-Orari trovati: 84 (di cui con data non riconosciuta: 0)
+Film trovati: 13
+Orari trovati: 58 (di cui con data non riconosciuta: 0)
 Errore: nessuno
 HTML ripulito: https://maaces.github.io/cinemassPD/debug/porto-astra.txt
 
 ## Lux
 URL: https://www.movieconnection.it/lux/
 Scraper: movieconnection
-Film trovati: 8
-Orari trovati: 18 (di cui con data non riconosciuta: 0)
+Film trovati: 7
+Orari trovati: 14 (di cui con data non riconosciuta: 0)
 Errore: nessuno
 HTML ripulito: https://maaces.github.io/cinemassPD/debug/lux.txt
 
@@ -38,8 +38,8 @@ URL: https://www.frontedelportopadova.it/eventi/
 Scraper: fronte_del_porto
 Film trovati: 0
 Orari trovati: 0 (di cui con data non riconosciuta: 0)
-Errore: ConnectTimeout: HTTPSConnectionPool(host='www.frontedelportopadova.it', port=443): Max retries exceeded with url: /eventi/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.frontedelportopadova.it', port=443) at 0x72da23c7f9d0>, 'Connection to www.frontedelportopadova.it timed out. (connect timeout=25)'))
-HTML ripulito: non disponibile
+Errore: nessuno
+HTML ripulito: https://maaces.github.io/cinemassPD/debug/fronte-del-porto.txt
 
 ## The Space (Limena)
 URL: https://www.thespacecinema.it/cinema/limena/al-cinema
@@ -50,21 +50,24 @@ URL: https://www.cinemarex.it/
 Scraper: cinema_rex
 Film trovati: 14
 Orari trovati: 18 (di cui con data non riconosciuta: 0)
-Errore: nessuno
-HTML ripulito: https://maaces.github.io/cinemassPD/debug/cinema-rex.txt
+Errore: TimeoutError: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.cinemarex.it/", waiting until "domcontentloaded"
+ (orari presi dall'ultimo aggiornamento riuscito)
+HTML ripulito: non disponibile
 
 ## Cinema Esperia
 URL: https://www.esperiapadova.it/Blog?category=1
 Scraper: esperia
-Film trovati: 0
-Orari trovati: 0 (di cui con data non riconosciuta: 0)
+Film trovati: 7
+Orari trovati: 10 (di cui con data non riconosciuta: 0)
 Errore: nessuno
 HTML ripulito: https://maaces.github.io/cinemassPD/debug/cinema-esperia.txt
 
 ## Piccolo Teatro
 URL: https://www.piccolo-padova.it/
 Scraper: piccolo
-Film trovati: 0
-Orari trovati: 0 (di cui con data non riconosciuta: 0)
+Film trovati: 8
+Orari trovati: 20 (di cui con data non riconosciuta: 0)
 Errore: nessuno
-HTML ripulito: https://maaces.github.io/cinemassPD/debug/piccolo-teatro.txt, https://maaces.github.io/cinemassPD/debug/piccolo-teatro-2.txt, https://maaces.github.io/cinemassPD/debug/piccolo-teatro-3.txt, https://maaces.github.io/cinemassPD/debug/piccolo-teatro-4.txt, https://maaces.github.io/cinemassPD/debug/piccolo-teatro-5.txt, https://maaces.github.io/cinemassPD/debug/piccolo-teatro-6.txt
+HTML ripulito: https://maaces.github.io/cinemassPD/debug/piccolo-teatro.txt, https://maaces.github.io/cinemassPD/debug/piccolo-teatro-2.txt, https://maaces.github.io/cinemassPD/debug/piccolo-teatro-3.txt

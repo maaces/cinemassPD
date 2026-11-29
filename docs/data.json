@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:47:57.454961",
+  "generated_at": "2026-11-29T20:50:38.724634",
   "movies": [
     {
       "title": "Hunger Games - L'alba sulla mietitura",
@@ -12,22 +12,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1300968",
       "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/100844",
       "showtimes": [
-        {
-          "date": "2026-11-29",
-          "time": "10:36",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "10:50",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
         {
           "date": "2026-11-29",
           "time": "11:10",
@@ -46,34 +30,10 @@
         },
         {
           "date": "2026-11-29",
-          "time": "14:35",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "15:05",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
           "time": "15:10",
           "cinema": "The Space (Limena)",
           "price": "da 9,99 €",
           "note": "Proiezione LASER",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "16:20",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
           "date_uncertain": false
         },
         {
@@ -86,22 +46,6 @@
         },
         {
           "date": "2026-11-29",
-          "time": "17:35",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "17:50",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
           "time": "18:00",
           "cinema": "The Space (Limena)",
           "price": "da 9,99 €",
@@ -110,26 +54,10 @@
         },
         {
           "date": "2026-11-29",
-          "time": "18:20",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
           "time": "19:00",
           "cinema": "The Space (Limena)",
           "price": "da 9,99 €",
           "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "19:35",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
           "date_uncertain": false
         },
         {
@@ -146,14 +74,6 @@
           "cinema": "Porto Astra",
           "price": null,
           "note": "V.O.S",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "21:35",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
           "date_uncertain": false
         },
         {
@@ -515,22 +435,6 @@
       "showtimes": [
         {
           "date": "2026-11-29",
-          "time": "10:30",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "11:30",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
           "time": "11:40",
           "cinema": "The Space (Limena)",
           "price": "da 7,99 €",
@@ -543,14 +447,6 @@
           "cinema": "The Space (Limena)",
           "price": "da 7,99 €",
           "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "14:55",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
           "date_uncertain": false
         },
         {
@@ -571,50 +467,10 @@
         },
         {
           "date": "2026-11-29",
-          "time": "16:50",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "16:55",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "17:00",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
           "time": "18:20",
           "cinema": "The Space (Limena)",
           "price": "da 9,99 €",
           "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "19:25",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "19:30",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
           "date_uncertain": false
         },
         {
@@ -1010,42 +866,10 @@
         },
         {
           "date": "2026-11-29",
-          "time": "11:00",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "14:00",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "14:45",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
           "time": "16:05",
           "cinema": "The Space (Limena)",
           "price": "da 9,99 €",
           "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "19:15",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
           "date_uncertain": false
         },
         {
@@ -1291,144 +1115,6 @@
       ]
     },
     {
-      "title": "Il gatto col cappello",
-      "director": "Erica Rivinoja, Alessandro Carloni",
-      "duration_min": 91,
-      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/158101/standard_e3f5543b-09dc-46e9-b77a-d514617a474b.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=bCZo-8YVjgs",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Il%20gatto%20col%20cappello%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/il%20gatto%20col%20cappello/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1117898",
-      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/158101",
-      "showtimes": [
-        {
-          "date": "2026-11-29",
-          "time": "10:35",
-          "cinema": "The Space (Limena)",
-          "price": "da 7,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "10:50",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "13:15",
-          "cinema": "The Space (Limena)",
-          "price": "da 7,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "14:30",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "17:05",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "15:00",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-01",
-          "time": "17:10",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-02",
-          "time": "14:20",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-02",
-          "time": "16:35",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
-      "title": "You Can See Everything",
-      "director": "Nathan Fielder, Lance Oppenheim",
-      "duration_min": 175,
-      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/160013/standard_9a17535d-4311-487b-a411-9a47f20c7ce6.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=APL01D_3BRU",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=You%20Can%20See%20Everything%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/you%20can%20see%20everything/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1765072",
-      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/160013",
-      "showtimes": [
-        {
-          "date": "2026-11-29",
-          "time": "11:10",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "V.O.S. · Extra · Proiezione LASER 4K · ANTEPRIMA",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "18:30",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "V.O.S. · Extra · Proiezione LASER 4K · ANTEPRIMA",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "20:30",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "V.O.S. · Extra · Proiezione LASER 4K · ANTEPRIMA",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "21:00",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": "FILM EVENTO",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "21:30",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "V.O.S. · Extra · Proiezione LASER 4K · ANTEPRIMA",
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
       "title": "Hexe - Il regno delle streghe",
       "director": "Jason Hand",
       "duration_min": 103,
@@ -1445,14 +1131,6 @@
           "cinema": "The Space (Limena)",
           "price": "da 9,99 €",
           "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "11:00",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
           "date_uncertain": false
         },
         {
@@ -1482,33 +1160,9 @@
         {
           "date": "2026-11-29",
           "time": "14:30",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "14:30",
           "cinema": "The Space (Limena)",
           "price": "da 9,99 €",
           "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "15:00",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "15:10",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
           "date_uncertain": false
         },
         {
@@ -1529,42 +1183,10 @@
         },
         {
           "date": "2026-11-29",
-          "time": "16:45",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "17:00",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "17:15",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
           "time": "17:15",
           "cinema": "The Space (Limena)",
           "price": "da 9,99 €",
           "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "17:30",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
           "date_uncertain": false
         },
         {
@@ -1577,14 +1199,6 @@
         },
         {
           "date": "2026-11-29",
-          "time": "19:10",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
           "time": "19:35",
           "cinema": "The Space (Limena)",
           "price": "da 9,99 €",
@@ -1593,33 +1207,9 @@
         },
         {
           "date": "2026-11-29",
-          "time": "19:40",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "19:50",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
           "time": "21:20",
           "cinema": "Porto Astra",
           "price": "6,50 €",
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "21:30",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
           "note": null,
           "date_uncertain": false
         },
@@ -1966,14 +1556,6 @@
         },
         {
           "date": "2026-11-29",
-          "time": "11:25",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
           "time": "13:20",
           "cinema": "The Space (Limena)",
           "price": "da 12,99 €",
@@ -1990,34 +1572,10 @@
         },
         {
           "date": "2026-11-29",
-          "time": "16:00",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
           "time": "17:50",
           "cinema": "The Space (Limena)",
           "price": "da 12,99 €",
           "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "18:15",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "20:30",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
           "date_uncertain": false
         },
         {
@@ -2191,14 +1749,14 @@
       ]
     },
     {
-      "title": "Dune (re-Release)",
+      "title": "Dune",
       "director": "Denis Villeneuve",
-      "duration_min": 166,
+      "duration_min": 155,
       "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/166745/standard_0da7de5a-1b97-46a1-9bc9-bfd9fb4863a0.jpg",
       "trailer_url": "https://www.youtube.com/watch?v=tVbbaQDN5zs",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=DUNE%20%28RE-RELEASE%29%20trailer",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Dune%20trailer",
       "letterboxd_url": "https://letterboxd.com/search/films/dune/",
-      "tmdb_url": "https://www.themoviedb.org/movie/693134",
+      "tmdb_url": "https://www.themoviedb.org/movie/438631",
       "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/166745",
       "showtimes": [
         {
@@ -2224,7 +1782,20 @@
           "price": null,
           "note": null,
           "date_uncertain": false
-        },
+        }
+      ]
+    },
+    {
+      "title": "Dune - Parte 2",
+      "director": "Denis Villeneuve",
+      "duration_min": 166,
+      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/166778/standard_5c978c92-e5cb-4735-8bed-b0fe07ee17e2.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=Q9LIrwAFLeA",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=DUNE%20-%20PARTE%202%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/dune%20-%20parte%202/",
+      "tmdb_url": "https://www.themoviedb.org/movie/693134",
+      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/166778",
+      "showtimes": [
         {
           "date": "2026-12-12",
           "time": "21:00",
@@ -2609,6 +2180,344 @@
       ]
     },
     {
+      "title": "Il risveglio di Boiúna",
+      "director": "Mike P. Nelson",
+      "duration_min": 103,
+      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/169551/standard_497f9e2f-7c84-4c1b-b7c5-569f9e94a26a.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=cbRwCbaSVJc",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Il%20risveglio%20di%20Boi%C3%BAna%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/il%20risveglio%20di%20boi%C3%BAna/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1244523",
+      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/169551",
+      "showtimes": [
+        {
+          "date": "2026-11-29",
+          "time": "22:30",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-11-30",
+          "time": "22:30",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-01",
+          "time": "22:30",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-02",
+          "time": "22:30",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "La notte delle fragole",
+      "director": "Alessandro Genovesi",
+      "duration_min": 91,
+      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/169518/standard_3b12bece-952b-47dd-83f3-41183abaa255.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=BaevOlsiAjI",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=La%20notte%20delle%20fragole%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/la%20notte%20delle%20fragole/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1708090",
+      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/169518",
+      "showtimes": [
+        {
+          "date": "2026-11-29",
+          "time": "00:15",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER 4K",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-11-29",
+          "time": "10:50",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER 4K",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-11-29",
+          "time": "14:40",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-11-29",
+          "time": "17:50",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER 4K",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-11-29",
+          "time": "19:15",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER 4K",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-11-29",
+          "time": "22:00",
+          "cinema": "Porto Astra",
+          "price": "6,50 €",
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-11-29",
+          "time": "22:15",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER 4K",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-11-29",
+          "time": "22:50",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-11-30",
+          "time": "14:10",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER 4K",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-11-30",
+          "time": "17:20",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER 4K",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-11-30",
+          "time": "17:25",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-11-30",
+          "time": "19:30",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER 4K",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-11-30",
+          "time": "19:35",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-11-30",
+          "time": "20:15",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-11-30",
+          "time": "21:45",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-11-30",
+          "time": "21:50",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-11-30",
+          "time": "22:45",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER 4K",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-01",
+          "time": "14:40",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER 4K",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-01",
+          "time": "17:05",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER 4K",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-01",
+          "time": "17:25",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-01",
+          "time": "19:10",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-01",
+          "time": "19:35",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-01",
+          "time": "19:45",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER 4K",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-01",
+          "time": "21:45",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-01",
+          "time": "22:40",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER 4K",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-02",
+          "time": "14:10",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER 4K",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-02",
+          "time": "17:00",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-02",
+          "time": "17:25",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-02",
+          "time": "19:00",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER 4K",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-02",
+          "time": "19:35",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-02",
+          "time": "20:00",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-02",
+          "time": "20:20",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-02",
+          "time": "21:45",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-02",
+          "time": "22:20",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-02",
+          "time": "22:40",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER 4K",
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
       "title": "Ti presento i Fotter",
       "director": "John Hamburg",
       "duration_min": 105,
@@ -2629,22 +2538,6 @@
         },
         {
           "date": "2026-11-29",
-          "time": "10:45",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "13:55",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
           "time": "15:50",
           "cinema": "The Space (Limena)",
           "price": "da 9,99 €",
@@ -2653,42 +2546,10 @@
         },
         {
           "date": "2026-11-29",
-          "time": "16:20",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "18:40",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
           "time": "18:45",
           "cinema": "The Space (Limena)",
           "price": "da 9,99 €",
           "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "19:40",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "21:05",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
           "date_uncertain": false
         },
         {
@@ -2962,42 +2823,10 @@
       "showtimes": [
         {
           "date": "2026-11-29",
-          "time": "10:40",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "10:50",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "14:05",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
           "time": "15:50",
           "cinema": "The Space (Limena)",
           "price": "da 9,99 €",
           "note": "Proiezione LASER",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "16:45",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
           "date_uncertain": false
         },
         {
@@ -3134,408 +2963,6 @@
           "cinema": "The Space (Limena)",
           "price": "da 9,99 €",
           "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
-      "title": "La notte delle fragole",
-      "director": "Alessandro Genovesi",
-      "duration_min": 91,
-      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/169518/standard_3b12bece-952b-47dd-83f3-41183abaa255.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=BaevOlsiAjI",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=La%20notte%20delle%20fragole%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/la%20notte%20delle%20fragole/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1708090",
-      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/169518",
-      "showtimes": [
-        {
-          "date": "2026-11-29",
-          "time": "00:15",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "10:50",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "11:00",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "11:10",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "14:15",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "14:40",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "14:55",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "16:25",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "17:50",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "18:35",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "19:15",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "19:25",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "20:45",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "22:00",
-          "cinema": "Porto Astra",
-          "price": "6,50 €",
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "22:15",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "22:50",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "14:10",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "17:20",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "17:25",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "19:30",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "19:35",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "20:15",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "21:45",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "21:50",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "22:45",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-01",
-          "time": "14:40",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-01",
-          "time": "17:05",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-01",
-          "time": "17:25",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-01",
-          "time": "19:10",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-01",
-          "time": "19:35",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-01",
-          "time": "19:45",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-01",
-          "time": "21:45",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-01",
-          "time": "22:40",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-02",
-          "time": "14:10",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-02",
-          "time": "17:00",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-02",
-          "time": "17:25",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-02",
-          "time": "19:00",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-02",
-          "time": "19:35",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-02",
-          "time": "20:00",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-02",
-          "time": "20:20",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-02",
-          "time": "21:45",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-02",
-          "time": "22:20",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-02",
-          "time": "22:40",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
-      "title": "Il risveglio di Boiúna",
-      "director": "Mike P. Nelson",
-      "duration_min": 103,
-      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/169551/standard_497f9e2f-7c84-4c1b-b7c5-569f9e94a26a.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=cbRwCbaSVJc",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Il%20risveglio%20di%20Boi%C3%BAna%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/il%20risveglio%20di%20boi%C3%BAna/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1244523",
-      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/169551",
-      "showtimes": [
-        {
-          "date": "2026-11-29",
-          "time": "22:30",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "22:30",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-01",
-          "time": "22:30",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-02",
-          "time": "22:30",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
           "date_uncertain": false
         }
       ]
@@ -5172,95 +4599,18 @@
     {
       "title": "Bts World Tour 'Arirang' in Jakarta: Live Viewing",
       "director": "Ha Jung Jae",
-      "duration_min": 195,
+      "duration_min": null,
       "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/168857/standard_188876a1-a733-4669-a91c-d5f80ffef4a6.jpg",
       "trailer_url": null,
       "trailer_search_url": "https://www.youtube.com/results?search_query=BTS%20WORLD%20TOUR%20%27ARIRANG%27%20IN%20JAKARTA%3A%20LIVE%20VIEWING%20trailer",
       "letterboxd_url": "https://letterboxd.com/search/films/bts%20world%20tour%20%27arirang%27%20in%20jakarta%3A%20live%20viewing/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1820088",
+      "tmdb_url": null,
       "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/168857",
       "showtimes": [
         {
           "date": "2026-12-29",
           "time": "12:45",
           "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
-      "title": "Storie parallele",
-      "director": "اصغر فرهادی",
-      "duration_min": 139,
-      "poster_url": "https://image.tmdb.org/t/p/w500/sKa694GSjSMACf4VkW5364qUQPv.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=iSvWJaFBFIM",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Storie%20parallele%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/storie%20parallele/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1157869",
-      "detail_url": null,
-      "showtimes": [
-        {
-          "date": "2026-11-29",
-          "time": "15:00",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "17:40",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "20:20",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": "V.O.S",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "20:15",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": "V.O.S",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-01",
-          "time": "17:15",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-01",
-          "time": "20:00",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-02",
-          "time": "17:10",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-02",
-          "time": "20:00",
-          "cinema": "Multiastra",
           "price": null,
           "note": null,
           "date_uncertain": false
@@ -5292,22 +4642,6 @@
           "cinema": "The Space (Limena)",
           "price": "da 9,99 €",
           "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "15:10",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "17:50",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": null,
           "date_uncertain": false
         },
         {
@@ -5361,6 +4695,59 @@
       ]
     },
     {
+      "title": "Storie parallele",
+      "director": "Asghar Farhadi",
+      "duration_min": 139,
+      "poster_url": "https://image.tmdb.org/t/p/w500/sKa694GSjSMACf4VkW5364qUQPv.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=iSvWJaFBFIM",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Storie%20parallele%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/storie%20parallele/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1157869",
+      "detail_url": null,
+      "showtimes": [
+        {
+          "date": "2026-11-30",
+          "time": "20:15",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": "V.O.S",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-01",
+          "time": "17:15",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-01",
+          "time": "20:00",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-02",
+          "time": "17:10",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-02",
+          "time": "20:00",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
       "title": "Mustang",
       "director": "Deniz Gamze Ergüven",
       "duration_min": 97,
@@ -5371,22 +4758,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/336804",
       "detail_url": "https://www.thespacecinema.it/film/mustang",
       "showtimes": [
-        {
-          "date": "2026-11-29",
-          "time": "10:45",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "17:30",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
         {
           "date": "2026-11-29",
           "time": "20:15",
@@ -5407,107 +4778,6 @@
           "date": "2026-12-01",
           "time": "18:15",
           "cinema": "Multiastra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
-      "title": "Wild Horse Nine",
-      "director": "Martin McDonagh",
-      "duration_min": 117,
-      "poster_url": "https://image.tmdb.org/t/p/w500/og5qagWp4ZqVl28nbBwiBHZprJM.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=djscxQOf8bo",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Wild%20Horse%20Nine%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/wild%20horse%20nine/",
-      "tmdb_url": "https://www.themoviedb.org/movie/891621",
-      "detail_url": "https://www.thespacecinema.it/film/wild-horse-nine",
-      "showtimes": [
-        {
-          "date": "2026-11-29",
-          "time": "10:55",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "14:50",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "17:10",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "19:30",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "20:30",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": "V.O.S",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "22:50",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-01",
-          "time": "20:40",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-02",
-          "time": "17:25",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-02",
-          "time": "20:05",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-02",
-          "time": "20:15",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": "V.O.S",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-02",
-          "time": "22:30",
-          "cinema": "Porto Astra",
           "price": null,
           "note": null,
           "date_uncertain": false
@@ -5573,6 +4843,67 @@
       ]
     },
     {
+      "title": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "duration_min": 117,
+      "poster_url": "https://image.tmdb.org/t/p/w500/og5qagWp4ZqVl28nbBwiBHZprJM.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=djscxQOf8bo",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Wild%20Horse%20Nine%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/wild%20horse%20nine/",
+      "tmdb_url": "https://www.themoviedb.org/movie/891621",
+      "detail_url": "https://www.thespacecinema.it/film/wild-horse-nine",
+      "showtimes": [
+        {
+          "date": "2026-11-29",
+          "time": "22:50",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER 4K",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-01",
+          "time": "20:40",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-02",
+          "time": "17:25",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-02",
+          "time": "20:05",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-02",
+          "time": "20:15",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": "V.O.S",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-02",
+          "time": "22:30",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
       "title": "Club Kid",
       "director": "Jordan Firstman",
       "duration_min": 122,
@@ -5630,22 +4961,6 @@
       "showtimes": [
         {
           "date": "2026-11-29",
-          "time": "10:30",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "17:05",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
           "time": "21:45",
           "cinema": "Porto Astra",
           "price": null,
@@ -5679,96 +4994,6 @@
         {
           "date": "2026-12-02",
           "time": "21:55",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
-      "title": "Il rumore delle cose nuove",
-      "director": "Paolo Genovese",
-      "duration_min": 113,
-      "poster_url": "https://image.tmdb.org/t/p/w500/2Wq59OquoiAmgs1A86FfJcnzxfs.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=KKWO4jLB24U",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Il%20rumore%20delle%20cose%20nuove%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/il%20rumore%20delle%20cose%20nuove/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1544126",
-      "detail_url": "https://www.thespacecinema.it/film/il-rumore-delle-cose-nuove",
-      "showtimes": [
-        {
-          "date": "2026-11-29",
-          "time": "14:30",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "18:40",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-29",
-          "time": "19:10",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "14:40",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-01",
-          "time": "14:20",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-01",
-          "time": "17:00",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-02",
-          "time": "19:30",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
-      "title": "Dio ride",
-      "director": "Giovanni Veronesi",
-      "duration_min": 114,
-      "poster_url": "https://image.tmdb.org/t/p/w500/p5cuENoUviYoK6IBHg2FS4oTRGD.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=GyQz-5xlIsc",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Dio%20ride%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/dio%20ride/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1506710",
-      "detail_url": null,
-      "showtimes": [
-        {
-          "date": "2026-11-29",
-          "time": "14:40",
           "cinema": "Porto Astra",
           "price": null,
           "note": null,
@@ -5851,51 +5076,54 @@
       ]
     },
     {
-      "title": "Il canto della foresta",
-      "director": "Vincent Munier",
-      "duration_min": 95,
-      "poster_url": "https://www.movieconnection.it/wp-content/uploads/2026/11/il-canto-della-foresta-poster.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=Hg84mjAvwyQ",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Il%20canto%20della%20foresta%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/il%20canto%20della%20foresta/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1309373",
-      "detail_url": "https://www.movieconnection.it/proiezione/il-canto-della-foresta-vincent-munier-francia-2025-95-4/2026-11-29/",
+      "title": "Il rumore delle cose nuove",
+      "director": "Paolo Genovese",
+      "duration_min": 113,
+      "poster_url": "https://image.tmdb.org/t/p/w500/2Wq59OquoiAmgs1A86FfJcnzxfs.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=KKWO4jLB24U",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Il%20rumore%20delle%20cose%20nuove%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/il%20rumore%20delle%20cose%20nuove/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1544126",
+      "detail_url": "https://www.thespacecinema.it/film/il-rumore-delle-cose-nuove",
       "showtimes": [
         {
           "date": "2026-11-29",
-          "time": "16:00",
-          "cinema": "Lux",
-          "price": null,
-          "note": null,
+          "time": "18:40",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER",
           "date_uncertain": false
-        }
-      ]
-    },
-    {
-      "title": "Look Back",
-      "director": "Kore’eda Hirokazu",
-      "duration_min": 100,
-      "poster_url": "https://www.movieconnection.it/wp-content/uploads/2026/11/look-back-poster.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=lXWUUWbzbW4",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Look%20Back%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/look%20back/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1244492",
-      "detail_url": "https://www.movieconnection.it/proiezione/look-back-koreeda-hirokazu-giappone-2026-100/2026-11-29/",
-      "showtimes": [
+        },
         {
-          "date": "2026-11-29",
-          "time": "18:00",
-          "cinema": "Lux",
-          "price": null,
-          "note": null,
+          "date": "2026-11-30",
+          "time": "14:40",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER",
           "date_uncertain": false
         },
         {
           "date": "2026-12-01",
-          "time": "17:30",
-          "cinema": "Lux",
+          "time": "14:20",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-01",
+          "time": "17:00",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER 4K",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-02",
+          "time": "19:30",
+          "cinema": "Porto Astra",
           "price": null,
-          "note": "V.O.S.",
+          "note": null,
           "date_uncertain": false
         }
       ]
@@ -5938,6 +5166,27 @@
           "cinema": "Lux",
           "price": null,
           "note": null,
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "Look Back",
+      "director": "Kore’eda Hirokazu",
+      "duration_min": 100,
+      "poster_url": "https://www.movieconnection.it/wp-content/uploads/2026/11/look-back-poster.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=lXWUUWbzbW4",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Look%20Back%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/look%20back/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1244492",
+      "detail_url": "https://www.movieconnection.it/proiezione/look-back-koreeda-hirokazu-giappone-2026-100-vos/",
+      "showtimes": [
+        {
+          "date": "2026-12-01",
+          "time": "17:30",
+          "cinema": "Lux",
+          "price": null,
+          "note": "V.O.S.",
           "date_uncertain": false
         }
       ]
@@ -6027,6 +5276,120 @@
       ]
     },
     {
+      "title": "Il gatto col cappello",
+      "director": "Erica Rivinoja, Alessandro Carloni",
+      "duration_min": 91,
+      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/158101/standard_e3f5543b-09dc-46e9-b77a-d514617a474b.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=bCZo-8YVjgs",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Il%20gatto%20col%20cappello%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/il%20gatto%20col%20cappello/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1117898",
+      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/158101",
+      "showtimes": [
+        {
+          "date": "2026-11-29",
+          "time": "10:35",
+          "cinema": "The Space (Limena)",
+          "price": "da 7,99 €",
+          "note": "Proiezione LASER 4K",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-11-29",
+          "time": "13:15",
+          "cinema": "The Space (Limena)",
+          "price": "da 7,99 €",
+          "note": "Proiezione LASER 4K",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-11-29",
+          "time": "17:05",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-11-30",
+          "time": "15:00",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER 4K",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-01",
+          "time": "17:10",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-02",
+          "time": "14:20",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER 4K",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-02",
+          "time": "16:35",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER 4K",
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "You Can See Everything",
+      "director": "Nathan Fielder, Lance Oppenheim",
+      "duration_min": 175,
+      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/160013/standard_9a17535d-4311-487b-a411-9a47f20c7ce6.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=APL01D_3BRU",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=You%20Can%20See%20Everything%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/you%20can%20see%20everything/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1765072",
+      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/160013",
+      "showtimes": [
+        {
+          "date": "2026-11-29",
+          "time": "11:10",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "V.O.S. · Extra · Proiezione LASER 4K · ANTEPRIMA",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-11-29",
+          "time": "18:30",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "V.O.S. · Extra · Proiezione LASER 4K · ANTEPRIMA",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-11-29",
+          "time": "20:30",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "V.O.S. · Extra · Proiezione LASER 4K · ANTEPRIMA",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-11-29",
+          "time": "21:30",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "V.O.S. · Extra · Proiezione LASER 4K · ANTEPRIMA",
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
       "title": "Un tranquillo funerale di famiglia",
       "director": "Massimiliano Bruno",
       "duration_min": 98,
@@ -6043,6 +5406,22 @@
           "cinema": "The Space (Limena)",
           "price": "da 7,99 €",
           "note": "Proiezione LASER 4K",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-11-29",
+          "time": "18:30",
+          "cinema": "Cinema Esperia",
+          "price": "6 € (rid. 5 €)",
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-11-29",
+          "time": "21:15",
+          "cinema": "Piccolo Teatro",
+          "price": null,
+          "note": null,
           "date_uncertain": false
         },
         {
@@ -6067,6 +5446,14 @@
           "cinema": "Cinema Rex",
           "price": "5€",
           "note": "Pomeriggio al Rex",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-08",
+          "time": "18:45",
+          "cinema": "Piccolo Teatro",
+          "price": null,
+          "note": null,
           "date_uncertain": false
         }
       ]
@@ -6742,6 +6129,275 @@
           "cinema": "Cinema Rex",
           "price": "5€",
           "note": "Pomeriggio al Rex",
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "Ragione e sentimento",
+      "director": "Georgia Oakley",
+      "duration_min": 132,
+      "poster_url": "https://www.esperiapadova.it/data/img/637/ragioneesent.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=DKwPSComY6k",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Ragione%20e%20sentimento%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/ragione%20e%20sentimento/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1503762",
+      "detail_url": "https://www.esperiapadova.it/Post?postid=637",
+      "showtimes": [
+        {
+          "date": "2026-11-29",
+          "time": "21:00",
+          "cinema": "Cinema Esperia",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-06",
+          "time": "18:45",
+          "cinema": "Piccolo Teatro",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-09",
+          "time": "18:00",
+          "cinema": "Piccolo Teatro",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-13",
+          "time": "21:15",
+          "cinema": "Piccolo Teatro",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "L'isola dei ricordi",
+      "director": "Januel Mercado, Joel Crawford",
+      "duration_min": 109,
+      "poster_url": "https://www.esperiapadova.it/data/img/898/isola.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=y4TJhVJdME8",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=L%27isola%20dei%20ricordi%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/l%27isola%20dei%20ricordi/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1465063",
+      "detail_url": "https://www.esperiapadova.it/Post?postid=898",
+      "showtimes": [
+        {
+          "date": "2026-11-29",
+          "time": "16:00",
+          "cinema": "Cinema Esperia",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "L'estranea",
+      "director": "Paolo",
+      "duration_min": 115,
+      "poster_url": "https://www.esperiapadova.it/data/img/904/estranea.jpg",
+      "trailer_url": null,
+      "trailer_search_url": "https://www.youtube.com/results?search_query=L%27estranea%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/l%27estranea/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1412795",
+      "detail_url": "https://www.esperiapadova.it/Post?postid=904",
+      "showtimes": [
+        {
+          "date": "2026-12-01",
+          "time": "21:00",
+          "cinema": "Cinema Esperia",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-06",
+          "time": "21:15",
+          "cinema": "Piccolo Teatro",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-08",
+          "time": "21:15",
+          "cinema": "Piccolo Teatro",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-13",
+          "time": "18:45",
+          "cinema": "Piccolo Teatro",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "Ippocrate - Una Scelta D′amore",
+      "director": null,
+      "duration_min": null,
+      "poster_url": "https://www.esperiapadova.it/data/img/907/ippocrate.jpeg",
+      "trailer_url": null,
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Ippocrate%20-%20Una%20Scelta%20D%E2%80%B2amore%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/ippocrate%20-%20una%20scelta%20d%E2%80%B2amore/",
+      "tmdb_url": null,
+      "detail_url": "https://www.esperiapadova.it/Post?postid=907",
+      "showtimes": [
+        {
+          "date": "2026-12-20",
+          "time": "18:00",
+          "cinema": "Cinema Esperia",
+          "price": "13 € (rid. 11 €)",
+          "note": null,
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "Nel silenzio delle stanze",
+      "director": "Jérôme Bonnell",
+      "duration_min": 103,
+      "poster_url": "https://www.piccolo-padova.it/wp-content/uploads/silenzio-stanze.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=Iadg1yD_LDM",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Nel%20silenzio%20delle%20stanze%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/nel%20silenzio%20delle%20stanze/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1119548",
+      "detail_url": "https://www.piccolo-padova.it/nel-silenzio-delle-stanze/",
+      "showtimes": [
+        {
+          "date": "2026-11-29",
+          "time": "18:45",
+          "cinema": "Piccolo Teatro",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-02",
+          "time": "18:00",
+          "cinema": "Piccolo Teatro",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "Fatherland",
+      "director": "Paweł Pawlikowski",
+      "duration_min": 82,
+      "poster_url": "https://www.piccolo-padova.it/wp-content/uploads/fatherland.png",
+      "trailer_url": "https://www.youtube.com/watch?v=OpYxGTTKA0s",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Fatherland%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/fatherland/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1437696",
+      "detail_url": "https://www.piccolo-padova.it/fatherland-vos/",
+      "showtimes": [
+        {
+          "date": "2026-12-02",
+          "time": "21:00",
+          "cinema": "Piccolo Teatro",
+          "price": null,
+          "note": "V.O.S.",
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "I figli della scimmia",
+      "director": "Tommaso Landucci",
+      "duration_min": 110,
+      "poster_url": "https://www.piccolo-padova.it/wp-content/uploads/I-Figli-Della-Scimmia-728x1040-1-717x1024.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=ulmC9ddq5Ng",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=I%20figli%20della%20scimmia%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/i%20figli%20della%20scimmia/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1554129",
+      "detail_url": "https://www.piccolo-padova.it/i-figli-della-scimmia/",
+      "showtimes": [
+        {
+          "date": "2026-12-09",
+          "time": "21:00",
+          "cinema": "Piccolo Teatro",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "Minotaur - Nel labirinto del potere",
+      "director": "Andrej Zvjagincev",
+      "duration_min": 142,
+      "poster_url": "https://www.piccolo-padova.it/wp-content/uploads/minotaur-1-scaled-1-724x1024.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=tNAeYB9yDSo",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Minotaur%20-%20Nel%20labirinto%20del%20potere%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/minotaur%20-%20nel%20labirinto%20del%20potere/",
+      "tmdb_url": "https://www.themoviedb.org/movie/848700",
+      "detail_url": "https://www.piccolo-padova.it/minotaur-nel-labirinto-del-potere/",
+      "showtimes": [
+        {
+          "date": "2026-12-16",
+          "time": "21:00",
+          "cinema": "Piccolo Teatro",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "Lucio",
+      "director": "Ambrogio Lo Giudice",
+      "duration_min": null,
+      "poster_url": "https://www.piccolo-padova.it/wp-content/uploads/LOCANDINA-LUCIO-FILM-1-pdf-724x1024.jpg",
+      "trailer_url": null,
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Lucio%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/lucio/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1784603",
+      "detail_url": "https://www.piccolo-padova.it/lucio-dalla-film/",
+      "showtimes": [
+        {
+          "date": "2027-01-18",
+          "time": "17:00",
+          "cinema": "Piccolo Teatro",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2027-01-18",
+          "time": "21:15",
+          "cinema": "Piccolo Teatro",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2027-01-19",
+          "time": "17:00",
+          "cinema": "Piccolo Teatro",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2027-01-19",
+          "time": "21:15",
+          "cinema": "Piccolo Teatro",
+          "price": null,
+          "note": null,
           "date_uncertain": false
         }
       ]
