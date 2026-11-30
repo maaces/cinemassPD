@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T10:19:54.832500",
+  "generated_at": "2026-11-30T23:33:37.478280",
   "movies": [
     {
       "title": "Hunger Games - L'alba sulla mietitura",
@@ -12,110 +12,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1300968",
       "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/100844",
       "showtimes": [
-        {
-          "date": "2026-11-30",
-          "time": "15:40",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "17:00",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "17:00",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "17:20",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "18:30",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "18:30",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "19:10",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "20:15",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "20:15",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "20:30",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": "V.O.S",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "20:50",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "21:40",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "21:45",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
         {
           "date": "2026-12-01",
           "time": "15:35",
@@ -346,78 +242,6 @@
       "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/162686",
       "showtimes": [
         {
-          "date": "2026-11-30",
-          "time": "15:40",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "17:00",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "17:10",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "17:25",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "19:30",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "20:35",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "22:00",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "22:25",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "22:55",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
           "date": "2026-12-01",
           "time": "15:10",
           "cinema": "The Space (Limena)",
@@ -559,30 +383,6 @@
       "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/166481",
       "showtimes": [
         {
-          "date": "2026-11-30",
-          "time": "14:00",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "17:35",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "22:20",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
           "date": "2026-12-01",
           "time": "16:00",
           "cinema": "The Space (Limena)",
@@ -696,70 +496,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1583853",
       "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/154172",
       "showtimes": [
-        {
-          "date": "2026-11-30",
-          "time": "14:40",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "16:35",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "17:00",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "17:20",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "19:00",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "19:25",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "20:10",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "21:55",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
         {
           "date": "2026-12-01",
           "time": "14:10",
@@ -909,102 +645,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1538497",
       "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/162224",
       "showtimes": [
-        {
-          "date": "2026-11-30",
-          "time": "14:30",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "15:50",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "16:50",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "17:15",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "17:15",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "17:15",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "18:05",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "18:35",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "19:45",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "20:00",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "20:10",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "21:55",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
         {
           "date": "2026-12-01",
           "time": "14:30",
@@ -1234,62 +874,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1726926",
       "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/156416",
       "showtimes": [
-        {
-          "date": "2026-11-30",
-          "time": "14:00",
-          "cinema": "The Space (Limena)",
-          "price": "da 12,99 €",
-          "note": "Proiezione LASER",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "16:50",
-          "cinema": "The Space (Limena)",
-          "price": "da 12,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "18:15",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "19:15",
-          "cinema": "The Space (Limena)",
-          "price": "da 12,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "20:30",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "21:00",
-          "cinema": "The Space (Limena)",
-          "price": "da 12,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "22:40",
-          "cinema": "The Space (Limena)",
-          "price": "da 12,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
         {
           "date": "2026-12-01",
           "time": "14:20",
@@ -1831,14 +1415,6 @@
       "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/169551",
       "showtimes": [
         {
-          "date": "2026-11-30",
-          "time": "22:30",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
           "date": "2026-12-01",
           "time": "22:30",
           "cinema": "Cineplex (Due Carrare)",
@@ -1867,78 +1443,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1708090",
       "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/169518",
       "showtimes": [
-        {
-          "date": "2026-11-30",
-          "time": "14:10",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "17:20",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "17:25",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "19:30",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "19:35",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "20:15",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "21:45",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "21:50",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "22:45",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
         {
           "date": "2026-12-01",
           "time": "14:40",
@@ -2096,78 +1600,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1400336",
       "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/169616",
       "showtimes": [
-        {
-          "date": "2026-11-30",
-          "time": "15:40",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "17:05",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "18:20",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "19:30",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "19:45",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "20:30",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "20:40",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "21:30",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "22:10",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
         {
           "date": "2026-12-01",
           "time": "16:00",
@@ -2342,38 +1774,6 @@
       "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/169550",
       "showtimes": [
         {
-          "date": "2026-11-30",
-          "time": "14:25",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "17:00",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "19:40",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "21:40",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER",
-          "date_uncertain": false
-        },
-        {
           "date": "2026-12-01",
           "time": "14:55",
           "cinema": "The Space (Limena)",
@@ -2474,54 +1874,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/19877",
       "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/169584",
       "showtimes": [
-        {
-          "date": "2026-11-30",
-          "time": "17:25",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": "V.O.S",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "19:00",
-          "cinema": "The Space (Limena)",
-          "price": "da 12,99 €",
-          "note": "Back On The Big Screen · Extra · Proiezione LASER",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "20:45",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": "V.O.S",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "21:20",
-          "cinema": "The Space (Limena)",
-          "price": "da 12,99 €",
-          "note": "Back On The Big Screen · Extra · Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "21:50",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "22:10",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
         {
           "date": "2026-12-01",
           "time": "17:25",
@@ -4125,22 +3477,6 @@
       "detail_url": "https://www.thespacecinema.it/film/fjord",
       "showtimes": [
         {
-          "date": "2026-11-30",
-          "time": "16:05",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "20:00",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
           "date": "2026-12-01",
           "time": "14:55",
           "cinema": "The Space (Limena)",
@@ -4186,14 +3522,6 @@
       "detail_url": null,
       "showtimes": [
         {
-          "date": "2026-11-30",
-          "time": "20:15",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": "V.O.S",
-          "date_uncertain": false
-        },
-        {
           "date": "2026-12-01",
           "time": "17:15",
           "cinema": "Multiastra",
@@ -4238,14 +3566,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/336804",
       "detail_url": "https://www.thespacecinema.it/film/mustang",
       "showtimes": [
-        {
-          "date": "2026-11-30",
-          "time": "20:30",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
         {
           "date": "2026-12-01",
           "time": "18:15",
@@ -4424,14 +3744,6 @@
       "detail_url": null,
       "showtimes": [
         {
-          "date": "2026-11-30",
-          "time": "16:50",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
           "date": "2026-12-01",
           "time": "21:10",
           "cinema": "Porto Astra",
@@ -4468,22 +3780,6 @@
       "tmdb_url": null,
       "detail_url": null,
       "showtimes": [
-        {
-          "date": "2026-11-30",
-          "time": "17:05",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": "V.O.S",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-11-30",
-          "time": "20:20",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": "V.O.S",
-          "date_uncertain": false
-        },
         {
           "date": "2026-12-01",
           "time": "17:05",
@@ -4543,14 +3839,6 @@
       "detail_url": "https://www.thespacecinema.it/film/il-rumore-delle-cose-nuove",
       "showtimes": [
         {
-          "date": "2026-11-30",
-          "time": "14:40",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER",
-          "date_uncertain": false
-        },
-        {
           "date": "2026-12-01",
           "time": "14:20",
           "cinema": "The Space (Limena)",
@@ -4570,27 +3858,6 @@
           "date": "2026-12-02",
           "time": "19:30",
           "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
-      "title": "La finestra sul cortile",
-      "director": "Alfred Hitchcock",
-      "duration_min": 112,
-      "poster_url": "https://www.movieconnection.it/wp-content/uploads/2026/11/la-finestra-sul-cortile-poster.jpg",
-      "trailer_url": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=La%20finestra%20sul%20cortile%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/la%20finestra%20sul%20cortile/",
-      "tmdb_url": "https://www.themoviedb.org/movie/567",
-      "detail_url": "https://www.movieconnection.it/proiezione/la-finestra-sul-cortile-alfred-hitchcock-usa-1954-112/",
-      "showtimes": [
-        {
-          "date": "2026-11-30",
-          "time": "20:30",
-          "cinema": "Lux",
           "price": null,
           "note": null,
           "date_uncertain": false
@@ -4714,14 +3981,6 @@
       "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/158101",
       "showtimes": [
         {
-          "date": "2026-11-30",
-          "time": "15:00",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
           "date": "2026-12-01",
           "time": "17:10",
           "cinema": "The Space (Limena)",
@@ -4759,14 +4018,6 @@
       "detail_url": "https://www.cinemarex.it/evento?eventName=un_tranquillo_funerale_di_famiglia",
       "showtimes": [
         {
-          "date": "2026-11-30",
-          "time": "19:20",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER",
-          "date_uncertain": false
-        },
-        {
           "date": "2026-12-01",
           "time": "19:00",
           "cinema": "Cinema Rex",
@@ -4803,14 +4054,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1437511",
       "detail_url": "https://www.thespacecinema.it/film/come-rapinare-una-banca",
       "showtimes": [
-        {
-          "date": "2026-11-30",
-          "time": "16:10",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER",
-          "date_uncertain": false
-        },
         {
           "date": "2026-12-01",
           "time": "22:10",
@@ -4853,14 +4096,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1723882",
       "detail_url": "https://www.thespacecinema.it/film/un-weekend-artificiale",
       "showtimes": [
-        {
-          "date": "2026-11-30",
-          "time": "14:25",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
         {
           "date": "2026-12-01",
           "time": "14:05",
@@ -5102,27 +4337,6 @@
       ]
     },
     {
-      "title": "Hope",
-      "director": "???",
-      "duration_min": 157,
-      "poster_url": "https://image.tmdb.org/t/p/w500/fbFxZSSw2kQoAkyXosVoOyBX0Z4.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=uV3s51ivuVI",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Hope%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/hope/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1058424",
-      "detail_url": "https://www.cinemarex.it/evento?eventName=hope",
-      "showtimes": [
-        {
-          "date": "2026-11-30",
-          "time": "18:20",
-          "cinema": "Cinema Rex",
-          "price": null,
-          "note": "V.O.S.",
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
       "title": "Il Divo",
       "director": "Paolo Sorrentino",
       "duration_min": 110,
@@ -5288,14 +4502,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/50619",
       "detail_url": "https://www.cinemarex.it/evento?eventName=the_twilight_saga__breaking_dawn___parte",
       "showtimes": [
-        {
-          "date": "2026-11-30",
-          "time": "21:00",
-          "cinema": "Cinema Rex",
-          "price": null,
-          "note": "V.O.S.",
-          "date_uncertain": false
-        },
         {
           "date": "2026-12-14",
           "time": "21:00",
