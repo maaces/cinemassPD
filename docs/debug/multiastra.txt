@@ -389,15 +389,6 @@
             <ul class="x-nav x-nav-tabs seven-up top" data-x-element="tab_nav" data-x-params='{"orientation":"vertical"}' id="someList" role="tablist">
              <li class="x-nav-tabs-item active" role="presentation">
               <a aria-controls="x-legacy-panel-1" aria-selected="false" data-x-toggle="tab" data-x-toggle-group="orariGroup" data-x-toggleable="x-legacy-tab-1" id="x-legacy-tab-1" role="tab">
-               30/11
-               <br/>
-               <b>
-                Lunedì
-               </b>
-              </a>
-             </li>
-             <li class="x-nav-tabs-item active" role="presentation">
-              <a aria-controls="x-legacy-panel-2" aria-selected="false" data-x-toggle="tab" data-x-toggle-group="orariGroup" data-x-toggleable="x-legacy-tab-2" id="x-legacy-tab-2" role="tab">
                01/12
                <br/>
                <b>
@@ -406,7 +397,7 @@
               </a>
              </li>
              <li class="x-nav-tabs-item active" role="presentation">
-              <a aria-controls="x-legacy-panel-3" aria-selected="false" data-x-toggle="tab" data-x-toggle-group="orariGroup" data-x-toggleable="x-legacy-tab-3" id="x-legacy-tab-3" role="tab">
+              <a aria-controls="x-legacy-panel-2" aria-selected="false" data-x-toggle="tab" data-x-toggle-group="orariGroup" data-x-toggleable="x-legacy-tab-2" id="x-legacy-tab-2" role="tab">
                02/12
                <br/>
                <b>
@@ -417,71 +408,6 @@
             </ul>
             <div class="x-tab-content orari">
              <div aria-hidden="false" aria-labelledby="x-legacy-tab-1" class="x-tab-pane fade in active" data-x-toggleable="x-legacy-tab-1" id="x-legacy-panel-1" role="tabpanel">
-              <ul class="x-block-grid two-up orariUl">
-               <li class="block_grid_item">
-                <b>
-                 <a href="https://multiastra.it/?post_type=remotefilm&amp;p=13390">
-                  fjord
-                 </a>
-                </b>
-               </li>
-               <li class="block_grid_item">
-                <b class="">
-                 <span class="x-column x-sm">
-                  <a href="https://astra.multiastra.18tickets.it/film/fjord-v-o-_2026-72fbd982-a6d3-4c31-9b1d-9cf9a761bca9/882238#sala" target="_blank">
-                   <span class="">
-                    20.00
-                   </span>
-                  </a>
-                 </span>
-                </b>
-               </li>
-              </ul>
-              <ul class="x-block-grid two-up orariUl">
-               <li class="block_grid_item">
-                <b>
-                 <a href="https://multiastra.it/?post_type=remotefilm&amp;p=13343">
-                  storie parallele
-                 </a>
-                </b>
-               </li>
-               <li class="block_grid_item">
-                <b class="time_OV">
-                 <span class="x-column x-sm">
-                  <a href="https://astra.multiastra.18tickets.it/film/storie-parallele-histoires-paralleles-_2026-5a7a5aff-241c-488d-b00a-ceb114c61268/882222#sala" target="_blank">
-                   <span class="time_OV">
-                    20.15
-                    <span class="nb nb1">
-                     V.O.S
-                    </span>
-                   </span>
-                  </a>
-                 </span>
-                </b>
-               </li>
-              </ul>
-              <ul class="x-block-grid two-up orariUl">
-               <li class="block_grid_item">
-                <b>
-                 <a href="https://multiastra.it/?post_type=remotefilm&amp;p=13769">
-                  mustang
-                 </a>
-                </b>
-               </li>
-               <li class="block_grid_item">
-                <b class="">
-                 <span class="x-column x-sm">
-                  <a href="https://astra.multiastra.18tickets.it/film/mustang_2026-c7b60894-70fc-45bc-b423-75d9f2e46739/885088#sala" target="_blank">
-                   <span class="">
-                    20.30
-                   </span>
-                  </a>
-                 </span>
-                </b>
-               </li>
-              </ul>
-             </div>
-             <div aria-hidden="true" aria-labelledby="x-legacy-tab-2" class="x-tab-pane fade in" data-x-toggleable="x-legacy-tab-2" id="x-legacy-panel-2" role="tabpanel">
               <ul class="x-block-grid two-up orariUl">
                <li class="block_grid_item">
                 <b>
@@ -583,7 +509,7 @@
                </li>
               </ul>
              </div>
-             <div aria-hidden="true" aria-labelledby="x-legacy-tab-3" class="x-tab-pane fade in" data-x-toggleable="x-legacy-tab-3" id="x-legacy-panel-3" role="tabpanel">
+             <div aria-hidden="true" aria-labelledby="x-legacy-tab-2" class="x-tab-pane fade in" data-x-toggleable="x-legacy-tab-2" id="x-legacy-panel-2" role="tabpanel">
               <ul class="x-block-grid two-up orariUl">
                <li class="block_grid_item">
                 <b>
@@ -730,55 +656,6 @@
             </div>
             <div class="x-row e13246-e16 ma7y-8 ma7y-9 ma7y-d ma7y-f ma7y-j">
              <div class="x-row-inner">
-              <a class="x-col e13246-e17 ma7y-l ma7y-n ma7y-5 ma7y-6" data-x-effect='{"durationBase":"400ms"}' data-x-effect-provider="colors particles effects" href="https://multiastra.it/2022/10/06/evento-al-multiastra-mustang-di-kasia-smutniak/">
-               <figure class="x-div e13246-e18 ma7y-1f ma7y-1g">
-                <span class="x-image e13246-e19 ma7y-1i">
-                 <img alt="Featured image for “Evento al MultiAstra – “Mustang” di Kasia Smutniak”" decoding="async" height="150" loading="lazy" src="https://multiastra.it/wp-content/uploads/2022/10/8725ee6a-11c6-6683-a024-7352120cc5d7.jpg" width="300"/>
-                </span>
-               </figure>
-               <article class="x-div e13246-e20 ma7y-1g ma7y-1h">
-                <div class="x-text x-text-headline e13246-e21 ma7y-q ma7y-r ma7y-t ma7y-v ma7y-x ma7y-11 ma7y-12 ma7y-13 ma7y-14 ma7y-5 ma7y-7">
-                 <div class="x-text-content">
-                  <div class="x-text-content-text">
-                   <h2 class="x-text-content-text-primary">
-                    Evento al MultiAstra – “Mustang” di Kasia Smutniak
-                   </h2>
-                  </div>
-                 </div>
-                </div>
-                <div class="x-text x-content e13246-e22 ma7y-17 ma7y-18 ma7y-1b">
-                 Mercoledì 25 Novembre ore 17.00 e 20.30…
-                </div>
-                <div class="x-text x-text-headline has-graphic e13246-e23 ma7y-r ma7y-t ma7y-v ma7y-y ma7y-11 ma7y-14 ma7y-15 ma7y-5 ma7y-7">
-                 <div class="x-text-content">
-                  <span aria-hidden="true" class="x-graphic">
-                   <i aria-hidden="true" class="x-icon x-graphic-child x-graphic-icon x-graphic-primary x-flip-y" data-x-icon-o="">
-                   </i>
-                   <i aria-hidden="true" class="x-icon x-graphic-child x-graphic-icon x-graphic-secondary x-flip-y" data-x-icon-s="">
-                   </i>
-                  </span>
-                  <div class="x-text-content-text">
-                   <h1 class="x-text-content-text-primary">
-                    Arianna Abriani
-                   </h1>
-                  </div>
-                 </div>
-                </div>
-               </article>
-               <span class="x-anchor x-anchor-button has-graphic e13246-e24 ma7y-1d ma7y-1e" tabindex="0">
-                <div class="x-anchor-content">
-                 <span aria-hidden="true" class="x-graphic">
-                  <i aria-hidden="true" class="x-icon x-graphic-child x-graphic-icon x-graphic-primary" data-x-icon-s="">
-                  </i>
-                 </span>
-                 <div class="x-anchor-text">
-                  <span class="x-anchor-text-primary">
-                   LEGGI TUTTO
-                  </span>
-                 </div>
-                </div>
-               </span>
-              </a>
               <a class="x-col e13246-e17 ma7y-l ma7y-n ma7y-5 ma7y-6" data-x-effect='{"durationBase":"400ms"}' data-x-effect-provider="colors particles effects" href="https://multiastra.it/2022/10/06/anteprima-club-kid-evento-con-dj-set/">
                <figure class="x-div e13246-e18 ma7y-1f ma7y-1g">
                 <span class="x-image e13246-e19 ma7y-1i">
@@ -943,8 +820,14 @@
             <hr class="x-hr lineTitle"/>
             <div class="x-form-integration x-form-integration-wpforms e13246-e30 ma7y-1j">
              <div class="wpforms-container wpforms-container-full" id="wpforms-10219">
-              <form action="/" class="wpforms-validate wpforms-form wpforms-ajax-form" data-formid="10219" data-token="3d60eee6577848688a58773a89550844" data-token-time="1795985311" enctype="multipart/form-data" id="wpforms-form-10219" method="post">
+              <form action="/" class="wpforms-validate wpforms-form wpforms-ajax-form" data-formid="10219" data-token="ade49fb2c5f0b1247d54ab30b0c75220" data-token-time="1796093874" enctype="multipart/form-data" id="wpforms-form-10219" method="post">
                <div class="wpforms-field-container">
+                <div class="wpforms-field wpforms-field-text" data-field-id="1" data-field-type="text" id="wpforms-10219-field_1-container">
+                 <label class="wpforms-field-label" for="wpforms-10219-field_1">
+                  Privacy Informativa Email
+                 </label>
+                 <input class="wpforms-field-medium" id="wpforms-10219-field_1" name="wpforms[fields][1]" type="text"/>
+                </div>
                 <div class="wpforms-field wpforms-field-email" data-field-id="2" data-field-type="email" id="wpforms-10219-field_2-container">
                  <label class="wpforms-field-label" for="wpforms-10219-field_2">
                   Email
@@ -953,12 +836,6 @@
                   </span>
                  </label>
                  <input class="wpforms-field-large wpforms-field-required" id="wpforms-10219-field_2" name="wpforms[fields][2]" required="" spellcheck="false" type="email"/>
-                </div>
-                <div class="wpforms-field wpforms-field-text" data-field-id="1" data-field-type="text" id="wpforms-10219-field_1-container">
-                 <label class="wpforms-field-label" for="wpforms-10219-field_1">
-                  Informativa Privacy Email
-                 </label>
-                 <input class="wpforms-field-medium" id="wpforms-10219-field_1" name="wpforms[fields][1]" type="text"/>
                 </div>
                 <div class="wpforms-field wpforms-field-gdpr-checkbox" data-field-id="3" data-field-type="gdpr-checkbox" id="wpforms-10219-field_3-container">
                  <label class="wpforms-field-label">

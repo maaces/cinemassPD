@@ -1116,10 +1116,14 @@
                 </time>
                </p>
                <div class="evento-card-new-prenota">
-                <div class="prenota-prog-wrap prenota-prog-wrap--has-prezzo prenota-prog-wrap--solo-prezzo">
-                 <button aria-expanded="false" class="btn-biglietto-prog" type="button">
-                  Biglietto
-                 </button>
+                <div class="prenota-prog-wrap prenota-prog-wrap--has-prezzo">
+                 <div class="prenota-prog-main">
+                  <a aria-label="Prenota Flow (si apre in una nuova scheda)" class="btn-prenota-prog" href="https://www.liveticket.it/evento.aspx?Id=717810" rel="noopener" target="_blank">
+                   Prenota
+                  </a>
+                  <button aria-expanded="false" aria-label="Mostra prezzo di Flow" class="btn-prenota-prog-toggle" type="button">
+                  </button>
+                 </div>
                  <div class="prenota-prog-prezzo" hidden="">
                   €6,50 intero, €5,00 ridotto
                  </div>
@@ -1173,10 +1177,14 @@
                 </time>
                </p>
                <div class="evento-card-new-prenota">
-                <div class="prenota-prog-wrap prenota-prog-wrap--has-prezzo prenota-prog-wrap--solo-prezzo">
-                 <button aria-expanded="false" class="btn-biglietto-prog" type="button">
-                  Biglietto
-                 </button>
+                <div class="prenota-prog-wrap prenota-prog-wrap--has-prezzo">
+                 <div class="prenota-prog-main">
+                  <a aria-label="Prenota sun ra: do the impossible (si apre in una nuova scheda)" class="btn-prenota-prog" href="https://www.liveticket.it/evento.aspx?Id=717509" rel="noopener" target="_blank">
+                   Prenota
+                  </a>
+                  <button aria-expanded="false" aria-label="Mostra prezzo di sun ra: do the impossible" class="btn-prenota-prog-toggle" type="button">
+                  </button>
+                 </div>
                  <div class="prenota-prog-prezzo" hidden="">
                   €6,50 intero, €5,00 ridotto
                  </div>
