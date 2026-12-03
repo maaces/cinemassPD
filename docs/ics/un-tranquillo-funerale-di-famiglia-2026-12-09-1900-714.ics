@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cinema-scraper//IT
+BEGIN:VEVENT
+UID:5710487055247390152@cinema-scraper.local
+DTSTAMP:20261203T151439Z
+DTSTART:20261209T180000Z
+DTEND:20261209T193800Z
+SUMMARY:Un tranquillo funerale di famiglia - Massimiliano Bruno
+LOCATION:Cinema Rex
+DESCRIPTION:https://www.cinemarex.it/evento?eventName=un_tranquillo_funerale_di_famiglia
+END:VEVENT
+END:VCALENDAR
