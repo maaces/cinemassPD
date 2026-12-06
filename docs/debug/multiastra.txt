@@ -390,15 +390,6 @@
             <ul class="x-nav x-nav-tabs seven-up top" data-x-element="tab_nav" data-x-params='{"orientation":"vertical"}' id="someList" role="tablist">
              <li class="x-nav-tabs-item active" role="presentation">
               <a aria-controls="x-legacy-panel-1" aria-selected="false" data-x-toggle="tab" data-x-toggle-group="orariGroup" data-x-toggleable="x-legacy-tab-1" id="x-legacy-tab-1" role="tab">
-               05/12
-               <br/>
-               <b>
-                Sabato
-               </b>
-              </a>
-             </li>
-             <li class="x-nav-tabs-item active" role="presentation">
-              <a aria-controls="x-legacy-panel-2" aria-selected="false" data-x-toggle="tab" data-x-toggle-group="orariGroup" data-x-toggleable="x-legacy-tab-2" id="x-legacy-tab-2" role="tab">
                06/12
                <br/>
                <b>
@@ -407,7 +398,7 @@
               </a>
              </li>
              <li class="x-nav-tabs-item active" role="presentation">
-              <a aria-controls="x-legacy-panel-3" aria-selected="false" data-x-toggle="tab" data-x-toggle-group="orariGroup" data-x-toggleable="x-legacy-tab-3" id="x-legacy-tab-3" role="tab">
+              <a aria-controls="x-legacy-panel-2" aria-selected="false" data-x-toggle="tab" data-x-toggle-group="orariGroup" data-x-toggleable="x-legacy-tab-2" id="x-legacy-tab-2" role="tab">
                07/12
                <br/>
                <b>
@@ -416,7 +407,7 @@
               </a>
              </li>
              <li class="x-nav-tabs-item active" role="presentation">
-              <a aria-controls="x-legacy-panel-4" aria-selected="false" data-x-toggle="tab" data-x-toggle-group="orariGroup" data-x-toggleable="x-legacy-tab-4" id="x-legacy-tab-4" role="tab">
+              <a aria-controls="x-legacy-panel-3" aria-selected="false" data-x-toggle="tab" data-x-toggle-group="orariGroup" data-x-toggleable="x-legacy-tab-3" id="x-legacy-tab-3" role="tab">
                08/12
                <br/>
                <b>
@@ -425,7 +416,7 @@
               </a>
              </li>
              <li class="x-nav-tabs-item active" role="presentation">
-              <a aria-controls="x-legacy-panel-5" aria-selected="false" data-x-toggle="tab" data-x-toggle-group="orariGroup" data-x-toggleable="x-legacy-tab-5" id="x-legacy-tab-5" role="tab">
+              <a aria-controls="x-legacy-panel-4" aria-selected="false" data-x-toggle="tab" data-x-toggle-group="orariGroup" data-x-toggleable="x-legacy-tab-4" id="x-legacy-tab-4" role="tab">
                09/12
                <br/>
                <b>
@@ -439,68 +430,6 @@
               <ul class="x-block-grid two-up orariUl">
                <li class="block_grid_item">
                 <b>
-                 <a href="https://multiastra.it/?post_type=remotefilm&amp;p=13400">
-                  succederà questa notte
-                 </a>
-                </b>
-               </li>
-               <li class="block_grid_item">
-                <b class="">
-                 <span class="x-column x-sm">
-                  <a href="https://astra.multiastra.18tickets.it/film/succedera-questa-notte_2026-27772238-659e-4ebe-8bd6-8136dd03d5d2/887933#sala" target="_blank">
-                   <span class="">
-                    20.00
-                   </span>
-                  </a>
-                 </span>
-                </b>
-               </li>
-              </ul>
-              <ul class="x-block-grid two-up orariUl">
-               <li class="block_grid_item">
-                <b>
-                 <a href="https://multiastra.it/?post_type=remotefilm&amp;p=13745">
-                  club kid
-                 </a>
-                </b>
-               </li>
-               <li class="block_grid_item">
-                <b class="">
-                 <span class="x-column x-sm">
-                  <a href="https://astra.multiastra.18tickets.it/film/club-kid_2026-beb095cf-79e8-49c1-9454-55376d9f44b1/887993#sala" target="_blank">
-                   <span class="">
-                    20.15
-                   </span>
-                  </a>
-                 </span>
-                </b>
-               </li>
-              </ul>
-              <ul class="x-block-grid two-up orariUl">
-               <li class="block_grid_item">
-                <b>
-                 <a href="https://multiastra.it/?post_type=remotefilm&amp;p=13367">
-                  il rumore delle cose nuove
-                 </a>
-                </b>
-               </li>
-               <li class="block_grid_item">
-                <b class="">
-                 <span class="x-column x-sm">
-                  <a href="https://astra.multiastra.18tickets.it/film/il-rumore-delle-cose-nuove_2026-7cf2468a-d229-4b7e-99be-e2081cc61c79/888029#sala" target="_blank">
-                   <span class="">
-                    20.30
-                   </span>
-                  </a>
-                 </span>
-                </b>
-               </li>
-              </ul>
-             </div>
-             <div aria-hidden="true" aria-labelledby="x-legacy-tab-2" class="x-tab-pane fade in" data-x-toggleable="x-legacy-tab-2" id="x-legacy-panel-2" role="tabpanel">
-              <ul class="x-block-grid two-up orariUl">
-               <li class="block_grid_item">
-                <b>
                  <a href="https://multiastra.it/?post_type=remotefilm&amp;p=13390">
                   fjord
                  </a>
@@ -508,13 +437,6 @@
                </li>
                <li class="block_grid_item">
                 <b class="time_Dom">
-                 <span class="x-column x-sm">
-                  <a href="https://astra.multiastra.18tickets.it/film/fjord-v-o-_2026-72fbd982-a6d3-4c31-9b1d-9cf9a761bca9/888102#sala" target="_blank">
-                   <span class="">
-                    15.00
-                   </span>
-                  </a>
-                 </span>
                  <span class="x-column x-sm">
                   <a href="https://astra.multiastra.18tickets.it/film/fjord-v-o-_2026-72fbd982-a6d3-4c31-9b1d-9cf9a761bca9/888103#sala" target="_blank">
                    <span class="time_Dom">
@@ -531,26 +453,6 @@
               <ul class="x-block-grid two-up orariUl">
                <li class="block_grid_item">
                 <b>
-                 <a href="https://multiastra.it/?post_type=remotefilm&amp;p=13371">
-                  kiki - consegne a domicilio 4k
-                 </a>
-                </b>
-               </li>
-               <li class="block_grid_item">
-                <b class="">
-                 <span class="x-column x-sm">
-                  <a href="https://astra.multiastra.18tickets.it/film/kiki-consegne-a-domicilio-4k-ried-2026-_1989-7ce7a5e2-305a-4b5f-bdb1-ada417bbc7be/888093#sala" target="_blank">
-                   <span class="">
-                    15.15
-                   </span>
-                  </a>
-                 </span>
-                </b>
-               </li>
-              </ul>
-              <ul class="x-block-grid two-up orariUl">
-               <li class="block_grid_item">
-                <b>
                  <a href="https://multiastra.it/?post_type=remotefilm&amp;p=13400">
                   succederà questa notte
                  </a>
@@ -558,20 +460,6 @@
                </li>
                <li class="block_grid_item">
                 <b class="time_Dom">
-                 <span class="x-column x-sm">
-                  <a href="https://astra.multiastra.18tickets.it/film/succedera-questa-notte_2026-27772238-659e-4ebe-8bd6-8136dd03d5d2/887934#sala" target="_blank">
-                   <span class="">
-                    15.30
-                   </span>
-                  </a>
-                 </span>
-                 <span class="x-column x-sm">
-                  <a href="https://astra.multiastra.18tickets.it/film/succedera-questa-notte_2026-27772238-659e-4ebe-8bd6-8136dd03d5d2/887935#sala" target="_blank">
-                   <span class="">
-                    18.00
-                   </span>
-                  </a>
-                 </span>
                  <span class="x-column x-sm">
                   <a href="https://astra.multiastra.18tickets.it/film/succedera-questa-notte_2026-27772238-659e-4ebe-8bd6-8136dd03d5d2/887936#sala" target="_blank">
                    <span class="time_Dom">
@@ -596,13 +484,6 @@
                <li class="block_grid_item">
                 <b class="time_OV">
                  <span class="x-column x-sm">
-                  <a href="https://astra.multiastra.18tickets.it/film/club-kid_2026-beb095cf-79e8-49c1-9454-55376d9f44b1/887994#sala" target="_blank">
-                   <span class="">
-                    17.30
-                   </span>
-                  </a>
-                 </span>
-                 <span class="x-column x-sm">
                   <a href="https://astra.multiastra.18tickets.it/film/club-kid_2026-4009bb3d-f9d6-4dbb-97b2-a35f794670eb/888109#sala" target="_blank">
                    <span class="time_OV">
                     20.30
@@ -615,28 +496,8 @@
                 </b>
                </li>
               </ul>
-              <ul class="x-block-grid two-up orariUl">
-               <li class="block_grid_item">
-                <b>
-                 <a href="https://multiastra.it/?post_type=remotefilm&amp;p=13367">
-                  il rumore delle cose nuove
-                 </a>
-                </b>
-               </li>
-               <li class="block_grid_item">
-                <b class="">
-                 <span class="x-column x-sm">
-                  <a href="https://astra.multiastra.18tickets.it/film/il-rumore-delle-cose-nuove_2026-7cf2468a-d229-4b7e-99be-e2081cc61c79/888030#sala" target="_blank">
-                   <span class="">
-                    17.50
-                   </span>
-                  </a>
-                 </span>
-                </b>
-               </li>
-              </ul>
              </div>
-             <div aria-hidden="true" aria-labelledby="x-legacy-tab-3" class="x-tab-pane fade in" data-x-toggleable="x-legacy-tab-3" id="x-legacy-panel-3" role="tabpanel">
+             <div aria-hidden="true" aria-labelledby="x-legacy-tab-2" class="x-tab-pane fade in" data-x-toggleable="x-legacy-tab-2" id="x-legacy-panel-2" role="tabpanel">
               <ul class="x-block-grid two-up orariUl">
                <li class="block_grid_item">
                 <b>
@@ -704,7 +565,7 @@
                </li>
               </ul>
              </div>
-             <div aria-hidden="true" aria-labelledby="x-legacy-tab-4" class="x-tab-pane fade in" data-x-toggleable="x-legacy-tab-4" id="x-legacy-panel-4" role="tabpanel">
+             <div aria-hidden="true" aria-labelledby="x-legacy-tab-3" class="x-tab-pane fade in" data-x-toggleable="x-legacy-tab-3" id="x-legacy-panel-3" role="tabpanel">
               <ul class="x-block-grid two-up orariUl">
                <li class="block_grid_item">
                 <b>
@@ -847,7 +708,7 @@
                </li>
               </ul>
              </div>
-             <div aria-hidden="true" aria-labelledby="x-legacy-tab-5" class="x-tab-pane fade in" data-x-toggleable="x-legacy-tab-5" id="x-legacy-panel-5" role="tabpanel">
+             <div aria-hidden="true" aria-labelledby="x-legacy-tab-4" class="x-tab-pane fade in" data-x-toggleable="x-legacy-tab-4" id="x-legacy-panel-4" role="tabpanel">
               <ul class="x-block-grid two-up orariUl">
                <li class="block_grid_item">
                 <b>
@@ -1194,14 +1055,8 @@
             <hr class="x-hr lineTitle"/>
             <div class="x-form-integration x-form-integration-wpforms e13246-e30 ma7y-1j">
              <div class="wpforms-container wpforms-container-full" id="wpforms-10219">
-              <form action="/" class="wpforms-validate wpforms-form wpforms-ajax-form" data-formid="10219" data-token="67b471877b47d5d82e6954de11b9fae8" data-token-time="1796503770" enctype="multipart/form-data" id="wpforms-form-10219" method="post">
+              <form action="/" class="wpforms-validate wpforms-form wpforms-ajax-form" data-formid="10219" data-token="5eccf720a5a87424cbf72c71af11d4e9" data-token-time="1796590255" enctype="multipart/form-data" id="wpforms-form-10219" method="post">
                <div class="wpforms-field-container">
-                <div class="wpforms-field wpforms-field-text" data-field-id="1" data-field-type="text" id="wpforms-10219-field_1-container">
-                 <label class="wpforms-field-label" for="wpforms-10219-field_1">
-                  Email Privacy Informativa
-                 </label>
-                 <input class="wpforms-field-medium" id="wpforms-10219-field_1" name="wpforms[fields][1]" type="text"/>
-                </div>
                 <div class="wpforms-field wpforms-field-email" data-field-id="2" data-field-type="email" id="wpforms-10219-field_2-container">
                  <label class="wpforms-field-label" for="wpforms-10219-field_2">
                   Email
@@ -1210,6 +1065,12 @@
                   </span>
                  </label>
                  <input class="wpforms-field-large wpforms-field-required" id="wpforms-10219-field_2" name="wpforms[fields][2]" required="" spellcheck="false" type="email"/>
+                </div>
+                <div class="wpforms-field wpforms-field-text" data-field-id="1" data-field-type="text" id="wpforms-10219-field_1-container">
+                 <label class="wpforms-field-label" for="wpforms-10219-field_1">
+                  Informativa Privacy Email
+                 </label>
+                 <input class="wpforms-field-medium" id="wpforms-10219-field_1" name="wpforms[fields][1]" type="text"/>
                 </div>
                 <div class="wpforms-field wpforms-field-gdpr-checkbox" data-field-id="3" data-field-type="gdpr-checkbox" id="wpforms-10219-field_3-container">
                  <label class="wpforms-field-label">

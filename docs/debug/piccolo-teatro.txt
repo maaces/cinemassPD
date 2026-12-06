@@ -60,54 +60,12 @@
       <div class="main col-lg-9 col-md-8" role="main">
        <div class="entry-content" itemprop="mainContentOfPage" itemscope="" itemtype="https://schema.org/WebPageElement">
         <div class="homecontent postlist clearfix home-margin">
-         <article class="post-24750 post type-post status-publish format-standard has-post-thumbnail hentry category-teatro" id="post-24750" itemscope="" itemtype="https://schema.org/BlogPosting">
-          <div class="row">
-           <div class="col-md-5 post-image-container">
-            <div class="imghoverclass img-margin-center" itemprop="image" itemscope="" itemtype="https://schema.org/ImageObject">
-             <a href="https://www.piccolo-padova.it/betoneghe-d-o-c/" title="BETONEGHE D.O.C.">
-              <img alt="" class="img-responsive wp-post-image" decoding="async" fetchpriority="high" height="914" src="https://www.piccolo-padova.it/wp-content/uploads/LOCANDINA-100-dpi-BETONEGHE-DOC-2027.jpg" width="863"/>
-             </a>
-            </div>
-           </div>
-           <div class="col-md-7 post-text-container postcontent">
-            <div class="postmeta updated color_gray">
-            </div>
-            <header>
-             <a href="https://www.piccolo-padova.it/betoneghe-d-o-c/">
-              <h2 class="entry-title" itemprop="name headline">
-               BETONEGHE D.O.C.
-              </h2>
-             </a>
-             <div class="data-evento">
-              <p>
-               sabato 5 dicembre – ore 21.15
-              </p>
-             </div>
-            </header>
-            <div class="entry-content" itemprop="description">
-             <p>
-              A grande richiesta Betoneghe D.O.C. (de origine casaina) spettacolo scritto e diretto da Giovanna Digito torna al Piccolo, dove ha debuttato nel dicembre 2024. Lo spettacolo è tuttora ospite di moltissimi teatri del Veneto, dove continua a richiamare ogni volta …
-              <a href="https://www.piccolo-padova.it/betoneghe-d-o-c/">
-               Continua
-              </a>
-             </p>
-            </div>
-            <footer>
-             <div class="cast">
-              <p>
-               A grande richiesta torna lo spettacolo di grande successo del Teatro delle Arance – scritto e diretto da Giovanna Digito
-              </p>
-             </div>
-            </footer>
-           </div>
-          </div>
-         </article>
          <article class="post-24768 post type-post status-publish format-standard has-post-thumbnail hentry category-cinema" id="post-24768" itemscope="" itemtype="https://schema.org/BlogPosting">
           <div class="row">
            <div class="col-md-5 post-image-container">
             <div class="imghoverclass img-margin-center" itemprop="image" itemscope="" itemtype="https://schema.org/ImageObject">
              <a href="https://www.piccolo-padova.it/ragione-e-sentimento/" title="Ragione e sentimento">
-              <img alt="" class="img-responsive wp-post-image" decoding="async" height="886" src="https://www.piccolo-padova.it/wp-content/uploads/ragioneesentimento.jpg" width="591"/>
+              <img alt="" class="img-responsive wp-post-image" decoding="async" fetchpriority="high" height="886" src="https://www.piccolo-padova.it/wp-content/uploads/ragioneesentimento.jpg" width="591"/>
              </a>
             </div>
            </div>
@@ -187,7 +145,7 @@
            <div class="col-md-5 post-image-container">
             <div class="imghoverclass img-margin-center" itemprop="image" itemscope="" itemtype="https://schema.org/ImageObject">
              <a href="https://www.piccolo-padova.it/otello-la-prima-della-scala/" title="OTELLO (LA “PRIMA” DELLA SCALA)">
-              <img alt="" class="lazyload img-responsive wp-post-image" data-src="https://www.piccolo-padova.it/wp-content/uploads/LOCANDINA-OTELLO-pdf-724x1024.jpg" decoding="async" height="1024" src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20724%201024%22%3E%3C/svg%3E" width="724"/>
+              <img alt="" class="img-responsive wp-post-image" decoding="async" height="1024" src="https://www.piccolo-padova.it/wp-content/uploads/LOCANDINA-OTELLO-pdf-724x1024.jpg" width="724"/>
              </a>
             </div>
            </div>
@@ -466,6 +424,50 @@
            </div>
           </div>
          </article>
+         <article class="post-24827 post type-post status-publish format-standard has-post-thumbnail hentry category-cinema" id="post-24827" itemscope="" itemtype="https://schema.org/BlogPosting">
+          <div class="row">
+           <div class="col-md-5 post-image-container">
+            <div class="imghoverclass img-margin-center" itemprop="image" itemscope="" itemtype="https://schema.org/ImageObject">
+             <a href="https://www.piccolo-padova.it/lucio-dalla-film/" title="LUCIO">
+              <img alt="" class="lazyload img-responsive wp-post-image" data-src="https://www.piccolo-padova.it/wp-content/uploads/LOCANDINA-LUCIO-FILM-1-pdf-724x1024.jpg" decoding="async" height="1024" src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20724%201024%22%3E%3C/svg%3E" width="724"/>
+             </a>
+            </div>
+           </div>
+           <div class="col-md-7 post-text-container postcontent">
+            <div class="postmeta updated color_gray">
+            </div>
+            <header>
+             <a href="https://www.piccolo-padova.it/lucio-dalla-film/">
+              <h2 class="entry-title" itemprop="name headline">
+               LUCIO
+              </h2>
+             </a>
+             <div class="data-evento">
+              <p>
+               lunedì 18 gennaio ore 17.00 e 21.15
+               <br/>
+               martedì 19 gennaio ore 17.00 e 21.15
+              </p>
+             </div>
+            </header>
+            <div class="entry-content" itemprop="description">
+             <p>
+              Solo il 18 e 19 gennaio 2027 arriva al cinema come evento speciale per Nexo Studios “Lucio”, il biopic dedicato a Lucio Dalla, uno dei più grandi artisti della musica italiana, diretto da Ambrogio Lo Giudice che firma anche il …
+              <a href="https://www.piccolo-padova.it/lucio-dalla-film/">
+               Continua
+              </a>
+             </p>
+            </div>
+            <footer>
+             <div class="cast">
+              <p>
+               un film di Ambrogio Lo Giudice – Italia, 2026
+              </p>
+             </div>
+            </footer>
+           </div>
+          </div>
+         </article>
          <div class="wp-pagenavi">
           <nav aria-label="Paginazione degli articoli" class="navigation pagination">
            <h2 class="screen-reader-text">
@@ -508,18 +510,18 @@
              </strong>
             </p>
             <div class="mailpoet_paragraph">
-             <input aria-label="Email *" aria-required="true" autocomplete="email" class="mailpoet_text" data-automation-id="form_email" data-parsley-errors-container=".mailpoet_error_zs6z2" data-parsley-maxlength="150" data-parsley-minlength="6" data-parsley-required="true" data-parsley-required-message="Questo campo è obbligatorio." data-parsley-type-message="Questo valore dovrebbe essere un indirizzo email valido." id="form_email_1" name="data[form_field_M2QyMTljODBhNzlmX2VtYWls]" placeholder="Email *" required="" title="Email" type="email" value=""/>
-             <span class="mailpoet_error_zs6z2">
+             <input aria-label="Email *" aria-required="true" autocomplete="email" class="mailpoet_text" data-automation-id="form_email" data-parsley-errors-container=".mailpoet_error_1r37q" data-parsley-maxlength="150" data-parsley-minlength="6" data-parsley-required="true" data-parsley-required-message="Questo campo è obbligatorio." data-parsley-type-message="Questo valore dovrebbe essere un indirizzo email valido." id="form_email_1" name="data[form_field_M2QyMTljODBhNzlmX2VtYWls]" placeholder="Email *" required="" title="Email" type="email" value=""/>
+             <span class="mailpoet_error_1r37q">
              </span>
             </div>
             <div class="mailpoet_paragraph">
              <fieldset>
               <label class="mailpoet_checkbox_label" for="mailpoet_checkbox_1">
-               <input aria-required="true" class="mailpoet_checkbox" data-parsley-errors-container=".mailpoet_error_10lax" data-parsley-group="custom_field_1" data-parsley-required="true" data-parsley-required-message="Questo campo è obbligatorio." id="mailpoet_checkbox_1" name="data[cf_1]" required="" type="checkbox" value="1"/>
+               <input aria-required="true" class="mailpoet_checkbox" data-parsley-errors-container=".mailpoet_error_dfemq" data-parsley-group="custom_field_1" data-parsley-required="true" data-parsley-required-message="Questo campo è obbligatorio." id="mailpoet_checkbox_1" name="data[cf_1]" required="" type="checkbox" value="1"/>
                Autorizzo al trattamento dei dati personali ai sensi del regolamento UE 2016/679
               </label>
              </fieldset>
-             <span class="mailpoet_error_10lax">
+             <span class="mailpoet_error_dfemq">
              </span>
             </div>
             <div class="mailpoet_paragraph">
