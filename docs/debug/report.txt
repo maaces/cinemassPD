@@ -1,35 +1,35 @@
-Report generato il 08/12/2026 03:28 (ora italiana)
+Report generato il 09/12/2026 00:43 (ora italiana)
 ============================================================
 
 ## Cineplex (Due Carrare)
 URL: https://pd.cineplexmoderno.cineplexmoderno.it/
 Scraper: tickets18
-Film trovati: 29
-Orari trovati: 436 (di cui con data non riconosciuta: 0)
+Film trovati: 28
+Orari trovati: 405 (di cui con data non riconosciuta: 0)
 Errore: nessuno
 HTML ripulito: https://maaces.github.io/cinemassPD/debug/cineplex-due-carrare.txt
 
 ## Multiastra
 URL: https://multiastra.it/
 Scraper: wp_remotefilm
-Film trovati: 7
-Orari trovati: 15 (di cui con data non riconosciuta: 0)
+Film trovati: 4
+Orari trovati: 6 (di cui con data non riconosciuta: 0)
 Errore: nessuno
 HTML ripulito: https://maaces.github.io/cinemassPD/debug/multiastra.txt
 
 ## Porto Astra
 URL: https://portoastra.it/
 Scraper: wp_remotefilm
-Film trovati: 18
-Orari trovati: 50 (di cui con data non riconosciuta: 0)
+Film trovati: 19
+Orari trovati: 131 (di cui con data non riconosciuta: 0)
 Errore: nessuno
 HTML ripulito: https://maaces.github.io/cinemassPD/debug/porto-astra.txt
 
 ## Lux
 URL: https://www.movieconnection.it/lux/
 Scraper: movieconnection
-Film trovati: 7
-Orari trovati: 14 (di cui con data non riconosciuta: 0)
+Film trovati: 4
+Orari trovati: 8 (di cui con data non riconosciuta: 0)
 Errore: nessuno
 HTML ripulito: https://maaces.github.io/cinemassPD/debug/lux.txt
 
@@ -49,7 +49,7 @@ STATO: aggiornato in locale (run_space_only.py), 0 orari salvati
 URL: https://www.cinemarex.it/
 Scraper: cinema_rex
 Film trovati: 17
-Orari trovati: 26 (di cui con data non riconosciuta: 0)
+Orari trovati: 24 (di cui con data non riconosciuta: 0)
 Errore: nessuno
 HTML ripulito: https://maaces.github.io/cinemassPD/debug/cinema-rex.txt
 
