@@ -299,13 +299,6 @@
          </span>
         </summary>
         <div class="rassegne-lista">
-         <a class="rassegna-item" href="https://www.frontedelportopadova.it/rassegne/imagine-the-sound-2/">
-          <span class="rassegna-nome">
-           Imagine the Sound
-          </span>
-          <span class="rassegna-arrow">
-          </span>
-         </a>
          <a class="rassegna-item" href="https://www.frontedelportopadova.it/rassegne/altrove-iran/">
           <span class="rassegna-nome">
            Altrove: Iran
@@ -323,6 +316,13 @@
          <a class="rassegna-item" href="https://www.frontedelportopadova.it/rassegne/fp-kids-proiezioni-per-famiglie-26/">
           <span class="rassegna-nome">
            FP kids – proiezioni per famiglie
+          </span>
+          <span class="rassegna-arrow">
+          </span>
+         </a>
+         <a class="rassegna-item" href="https://www.frontedelportopadova.it/rassegne/imagine-the-sound-2/">
+          <span class="rassegna-nome">
+           Imagine the Sound
           </span>
           <span class="rassegna-arrow">
           </span>
@@ -370,22 +370,6 @@
           <button aria-label="Giorni precedenti" class="striscia-giorni__freccia striscia-giorni__freccia--prev" hidden="" type="button">
           </button>
           <ul class="striscia-giorni__lista">
-           <li>
-            <a class="striscia-giorni__giorno striscia-giorni__giorno--oggi" data-giorno="20261206" href="#giorno-20261206">
-             <span class="striscia-giorni__nome">
-              Oggi
-             </span>
-             <span class="striscia-giorni__numero">
-              6
-             </span>
-             <span aria-hidden="true" class="striscia-giorni__mese">
-              Dic
-             </span>
-             <span class="screen-reader-text">
-              dicembre
-             </span>
-            </a>
-           </li>
            <li>
             <a class="striscia-giorni__giorno" data-giorno="20261210" href="#giorno-20261210">
              <span class="striscia-giorni__nome">
@@ -615,74 +599,6 @@
           </button>
          </nav>
          <div class="programmazione-lista-grouped">
-          <div class="programmazione-data-gruppo" id="giorno-20261206">
-           <h2 class="programmazione-data-titolo">
-            OGGI
-           </h2>
-           <div class="programmazione-lista-new programmazione-lista-card">
-            <article class="card-evento card-evento--rassegna" data-categorie="cinema" data-particolarita="" data-testo="sun ra: do the impossible documentario, stati uniti d'america, 2024, 84'">
-             <div class="card-evento__immagine">
-              <img alt="" class="attachment-medium_large size-medium_large wp-post-image" decoding="async" fetchpriority="high" height="432" loading="eager" src="https://www.frontedelportopadova.it/wp-content/uploads/2026/10/sun-ra-do-the-impossible-768x432.jpg" width="768"/>
-             </div>
-             <div class="card-evento__corpo">
-              <div class="card-evento__principale">
-               <div class="card-evento__titolo-riga">
-                <h3 class="card-evento__titolo">
-                 <a class="evento-card-link" href="https://www.frontedelportopadova.it/eventi/sun-ra-do-the-impossible/">
-                  sun ra: do the impossible
-                 </a>
-                </h3>
-                <div aria-hidden="true" class="evento-card-new-arrow">
-                 <span class="material-symbols-outlined">
-                  arrow_outward
-                 </span>
-                </div>
-               </div>
-               <p class="card-evento__caratteristica">
-                Documentario, Stati Uniti d'America, 2024, 84'
-               </p>
-               <div class="card-evento__etichette">
-                <span class="categoria-label-prog">
-                 Cinema
-                </span>
-               </div>
-              </div>
-              <div class="card-evento__lato">
-               <p class="card-evento__ora">
-                H
-                <time datetime="2026-12-06T18:00">
-                 18:00
-                </time>
-               </p>
-               <div class="evento-card-new-prenota">
-                <div class="prenota-prog-wrap prenota-prog-wrap--has-prezzo">
-                 <div class="prenota-prog-main">
-                  <a aria-label="Prenota sun ra: do the impossible (si apre in una nuova scheda)" class="btn-prenota-prog" href="https://www.liveticket.it/evento.aspx?Id=717509" rel="noopener" target="_blank">
-                   Prenota
-                  </a>
-                  <button aria-expanded="false" aria-label="Mostra prezzo di sun ra: do the impossible" class="btn-prenota-prog-toggle" type="button">
-                  </button>
-                 </div>
-                 <div class="prenota-prog-prezzo" hidden="">
-                  €6,50 intero, €5,00 ridotto
-                 </div>
-                </div>
-               </div>
-              </div>
-             </div>
-             <a class="evento-rassegna-banner" href="https://www.frontedelportopadova.it/rassegne/imagine-the-sound-2/">
-              <span class="evento-rassegna-text">
-               Scopri di più sulla rassegna
-               <strong>
-                Imagine the Sound
-               </strong>
-              </span>
-              <span aria-hidden="true" class="evento-rassegna-arrow">
-              </span>
-             </a>
-            </article>
-           </div>
-          </div>
           <div class="programmazione-data-gruppo" id="giorno-20261210">
            <h2 class="programmazione-data-titolo">
             GIOVEDì, 10 DICEMBRE
@@ -690,7 +606,7 @@
            <div class="programmazione-lista-new programmazione-lista-card">
             <article class="card-evento card-evento--rassegna" data-categorie="cinema" data-particolarita="" data-testo="gli uccelli del monte qaf finzione, iran/norvegia/italia, 80', 2025">
              <div class="card-evento__immagine">
-              <img alt="" class="attachment-medium_large size-medium_large wp-post-image" decoding="async" fetchpriority="auto" height="432" loading="lazy" src="https://www.frontedelportopadova.it/wp-content/uploads/2026/09/Gli-uccelli-del-monte-Qaf-4-768x432.jpg" width="768"/>
+              <img alt="" class="attachment-medium_large size-medium_large wp-post-image" decoding="async" fetchpriority="high" height="432" loading="eager" src="https://www.frontedelportopadova.it/wp-content/uploads/2026/09/Gli-uccelli-del-monte-Qaf-4-768x432.jpg" width="768"/>
              </div>
              <div class="card-evento__corpo">
               <div class="card-evento__principale">
@@ -994,10 +910,14 @@
                 </time>
                </p>
                <div class="evento-card-new-prenota">
-                <div class="prenota-prog-wrap prenota-prog-wrap--has-prezzo prenota-prog-wrap--solo-prezzo">
-                 <button aria-expanded="false" class="btn-biglietto-prog" type="button">
-                  Biglietto
-                 </button>
+                <div class="prenota-prog-wrap prenota-prog-wrap--has-prezzo">
+                 <div class="prenota-prog-main">
+                  <a aria-label="Prenota Una barca in giardino (si apre in una nuova scheda)" class="btn-prenota-prog" href="https://www.liveticket.it/evento.aspx?Id=719829" rel="noopener" target="_blank">
+                   Prenota
+                  </a>
+                  <button aria-expanded="false" aria-label="Mostra prezzo di Una barca in giardino" class="btn-prenota-prog-toggle" type="button">
+                  </button>
+                 </div>
                  <div class="prenota-prog-prezzo" hidden="">
                   €6,50 intero, €5,00 ridotto
                  </div>
@@ -1051,10 +971,14 @@
                 </time>
                </p>
                <div class="evento-card-new-prenota">
-                <div class="prenota-prog-wrap prenota-prog-wrap--has-prezzo prenota-prog-wrap--solo-prezzo">
-                 <button aria-expanded="false" class="btn-biglietto-prog" type="button">
-                  Biglietto
-                 </button>
+                <div class="prenota-prog-wrap prenota-prog-wrap--has-prezzo">
+                 <div class="prenota-prog-main">
+                  <a aria-label="Prenota lost highway (si apre in una nuova scheda)" class="btn-prenota-prog" href="https://www.liveticket.it/evento.aspx?Id=719055" rel="noopener" target="_blank">
+                   Prenota
+                  </a>
+                  <button aria-expanded="false" aria-label="Mostra prezzo di lost highway" class="btn-prenota-prog-toggle" type="button">
+                  </button>
+                 </div>
                  <div class="prenota-prog-prezzo" hidden="">
                   €6,50 intero, €5,00 ridotto
                  </div>
@@ -1866,13 +1790,6 @@
             </span>
            </summary>
            <div class="rassegne-lista">
-            <a class="rassegna-item" href="https://www.frontedelportopadova.it/rassegne/imagine-the-sound-2/">
-             <span class="rassegna-nome">
-              Imagine the Sound
-             </span>
-             <span class="rassegna-arrow">
-             </span>
-            </a>
             <a class="rassegna-item" href="https://www.frontedelportopadova.it/rassegne/altrove-iran/">
              <span class="rassegna-nome">
               Altrove: Iran
@@ -1890,6 +1807,13 @@
             <a class="rassegna-item" href="https://www.frontedelportopadova.it/rassegne/fp-kids-proiezioni-per-famiglie-26/">
              <span class="rassegna-nome">
               FP kids – proiezioni per famiglie
+             </span>
+             <span class="rassegna-arrow">
+             </span>
+            </a>
+            <a class="rassegna-item" href="https://www.frontedelportopadova.it/rassegne/imagine-the-sound-2/">
+             <span class="rassegna-nome">
+              Imagine the Sound
              </span>
              <span class="rassegna-arrow">
              </span>

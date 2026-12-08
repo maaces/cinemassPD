@@ -1,11 +1,11 @@
-Report generato il 06/12/2026 21:50 (ora italiana)
+Report generato il 08/12/2026 03:28 (ora italiana)
 ============================================================
 
 ## Cineplex (Due Carrare)
 URL: https://pd.cineplexmoderno.cineplexmoderno.it/
 Scraper: tickets18
-Film trovati: 27
-Orari trovati: 286 (di cui con data non riconosciuta: 0)
+Film trovati: 29
+Orari trovati: 436 (di cui con data non riconosciuta: 0)
 Errore: nessuno
 HTML ripulito: https://maaces.github.io/cinemassPD/debug/cineplex-due-carrare.txt
 
@@ -13,7 +13,7 @@ HTML ripulito: https://maaces.github.io/cinemassPD/debug/cineplex-due-carrare.tx
 URL: https://multiastra.it/
 Scraper: wp_remotefilm
 Film trovati: 7
-Orari trovati: 21 (di cui con data non riconosciuta: 0)
+Orari trovati: 15 (di cui con data non riconosciuta: 0)
 Errore: nessuno
 HTML ripulito: https://maaces.github.io/cinemassPD/debug/multiastra.txt
 
@@ -21,15 +21,15 @@ HTML ripulito: https://maaces.github.io/cinemassPD/debug/multiastra.txt
 URL: https://portoastra.it/
 Scraper: wp_remotefilm
 Film trovati: 18
-Orari trovati: 71 (di cui con data non riconosciuta: 0)
+Orari trovati: 50 (di cui con data non riconosciuta: 0)
 Errore: nessuno
 HTML ripulito: https://maaces.github.io/cinemassPD/debug/porto-astra.txt
 
 ## Lux
 URL: https://www.movieconnection.it/lux/
 Scraper: movieconnection
-Film trovati: 8
-Orari trovati: 22 (di cui con data non riconosciuta: 0)
+Film trovati: 7
+Orari trovati: 14 (di cui con data non riconosciuta: 0)
 Errore: nessuno
 HTML ripulito: https://maaces.github.io/cinemassPD/debug/lux.txt
 
@@ -48,8 +48,8 @@ STATO: aggiornato in locale (run_space_only.py), 0 orari salvati
 ## Cinema Rex
 URL: https://www.cinemarex.it/
 Scraper: cinema_rex
-Film trovati: 13
-Orari trovati: 15 (di cui con data non riconosciuta: 0)
+Film trovati: 17
+Orari trovati: 26 (di cui con data non riconosciuta: 0)
 Errore: nessuno
 HTML ripulito: https://maaces.github.io/cinemassPD/debug/cinema-rex.txt
 
@@ -57,7 +57,7 @@ HTML ripulito: https://maaces.github.io/cinemassPD/debug/cinema-rex.txt
 URL: https://www.esperiapadova.it/Blog?category=1
 Scraper: esperia
 Film trovati: 7
-Orari trovati: 8 (di cui con data non riconosciuta: 0)
+Orari trovati: 7 (di cui con data non riconosciuta: 0)
 Errore: nessuno
 HTML ripulito: https://maaces.github.io/cinemassPD/debug/cinema-esperia.txt
 
