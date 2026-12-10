@@ -5,7 +5,7 @@
    Eventi - Fronte del Porto
   </title>
  </head>
- <body class="archive post-type-archive post-type-archive-evento wp-custom-logo wp-embed-responsive wp-theme-astra wp-child-theme-astra-child ast-header-break-point ast-page-builder-template ast-no-sidebar astra-4.14.3 ast-inherit-site-logo-transparent ast-hfb-header ast-full-width-primary-header" data-rsssl="1" itemscope="itemscope" itemtype="https://schema.org/Blog">
+ <body class="archive post-type-archive post-type-archive-evento wp-custom-logo wp-embed-responsive wp-theme-astra wp-child-theme-astra-child ast-desktop ast-page-builder-template ast-no-sidebar astra-4.14.3 ast-inherit-site-logo-transparent ast-hfb-header ast-full-width-primary-header" data-rsssl="1" itemscope="itemscope" itemtype="https://schema.org/Blog">
   <a class="skip-link screen-reader-text" href="#content">
    Vai al contenuto
   </a>
@@ -313,7 +313,7 @@
           <span class="rassegna-arrow">
           </span>
          </a>
-         <a class="rassegna-item" href="https://www.frontedelportopadova.it/rassegne/fp-kids-proiezioni-per-famiglie-26/">
+         <a class="rassegna-item" href="https://www.frontedelportopadova.it/rassegne/fp-kids-proiezioni-per-famiglie/">
           <span class="rassegna-nome">
            FP kids – proiezioni per famiglie
           </span>
@@ -371,9 +371,9 @@
           </button>
           <ul class="striscia-giorni__lista">
            <li>
-            <a class="striscia-giorni__giorno" data-giorno="20261210" href="#giorno-20261210">
+            <a class="striscia-giorni__giorno striscia-giorni__giorno--oggi" data-giorno="20261210" href="#giorno-20261210">
              <span class="striscia-giorni__nome">
-              Gio
+              Oggi
              </span>
              <span class="striscia-giorni__numero">
               10
@@ -389,7 +389,7 @@
            <li>
             <a class="striscia-giorni__giorno" data-giorno="20261211" href="#giorno-20261211">
              <span class="striscia-giorni__nome">
-              Ven
+              Domani
              </span>
              <span class="striscia-giorni__numero">
               11
@@ -601,7 +601,7 @@
          <div class="programmazione-lista-grouped">
           <div class="programmazione-data-gruppo" id="giorno-20261210">
            <h2 class="programmazione-data-titolo">
-            GIOVEDì, 10 DICEMBRE
+            OGGI
            </h2>
            <div class="programmazione-lista-new programmazione-lista-card">
             <article class="card-evento card-evento--rassegna" data-categorie="cinema" data-particolarita="" data-testo="gli uccelli del monte qaf finzione, iran/norvegia/italia, 80', 2025">
@@ -730,7 +730,7 @@
           </div>
           <div class="programmazione-data-gruppo" id="giorno-20261211">
            <h2 class="programmazione-data-titolo">
-            VENERDì, 11 DICEMBRE
+            DOMANI
            </h2>
            <div class="programmazione-lista-new programmazione-lista-card">
             <article class="card-evento card-evento--rassegna" data-categorie="cinema" data-particolarita="" data-testo="gli uccelli del monte qaf finzione, iran/norvegia/italia, 80', 2025">
@@ -1027,7 +1027,7 @@
                </div>
               </div>
              </div>
-             <a class="evento-rassegna-banner" href="https://www.frontedelportopadova.it/rassegne/fp-kids-proiezioni-per-famiglie-26/">
+             <a class="evento-rassegna-banner" href="https://www.frontedelportopadova.it/rassegne/fp-kids-proiezioni-per-famiglie/">
               <span class="evento-rassegna-text">
                Scopri di più sulla rassegna
                <strong>
@@ -1906,7 +1906,7 @@
              <span class="rassegna-arrow">
              </span>
             </a>
-            <a class="rassegna-item" href="https://www.frontedelportopadova.it/rassegne/fp-kids-proiezioni-per-famiglie-26/">
+            <a class="rassegna-item" href="https://www.frontedelportopadova.it/rassegne/fp-kids-proiezioni-per-famiglie/">
              <span class="rassegna-nome">
               FP kids – proiezioni per famiglie
              </span>
