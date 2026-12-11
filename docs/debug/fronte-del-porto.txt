@@ -5,7 +5,7 @@
    Eventi - Fronte del Porto
   </title>
  </head>
- <body class="archive post-type-archive post-type-archive-evento wp-custom-logo wp-embed-responsive wp-theme-astra wp-child-theme-astra-child ast-desktop ast-page-builder-template ast-no-sidebar astra-4.14.3 ast-inherit-site-logo-transparent ast-hfb-header ast-full-width-primary-header" data-rsssl="1" itemscope="itemscope" itemtype="https://schema.org/Blog">
+ <body class="archive post-type-archive post-type-archive-evento wp-custom-logo wp-embed-responsive wp-theme-astra wp-child-theme-astra-child ast-desktop ast-page-builder-template ast-no-sidebar astra-4.14.4 ast-inherit-site-logo-transparent ast-hfb-header ast-full-width-primary-header" data-rsssl="1" itemscope="itemscope" itemtype="https://schema.org/Blog">
   <a class="skip-link screen-reader-text" href="#content">
    Vai al contenuto
   </a>
@@ -230,6 +230,12 @@
            ✕
           </span>
          </button>
+         <button aria-pressed="false" class="filtro-particolarita-btn" data-particolarita="78" data-particolarita-name="★ Autore in sala" type="button">
+          ★ Autore in sala
+          <span aria-hidden="true" class="filtro-pill-x">
+           ✕
+          </span>
+         </button>
          <button aria-pressed="false" class="filtro-particolarita-btn" data-particolarita="81" data-particolarita-name="☺ per Bambini" type="button">
           ☺ per Bambini
           <span aria-hidden="true" class="filtro-pill-x">
@@ -306,13 +312,6 @@
           <span class="rassegna-arrow">
           </span>
          </a>
-         <a class="rassegna-item" href="https://www.frontedelportopadova.it/rassegne/in-cinema-2-farsela-in-braghe/">
-          <span class="rassegna-nome">
-           In CI(ne)MA 2 – Farsela in braghe
-          </span>
-          <span class="rassegna-arrow">
-          </span>
-         </a>
          <a class="rassegna-item" href="https://www.frontedelportopadova.it/rassegne/fp-kids-proiezioni-per-famiglie/">
           <span class="rassegna-nome">
            FP kids – proiezioni per famiglie
@@ -323,6 +322,13 @@
          <a class="rassegna-item" href="https://www.frontedelportopadova.it/rassegne/imagine-the-sound-2/">
           <span class="rassegna-nome">
            Imagine the Sound
+          </span>
+          <span class="rassegna-arrow">
+          </span>
+         </a>
+         <a class="rassegna-item" href="https://www.frontedelportopadova.it/rassegne/in-cinema-2-farsela-in-braghe/">
+          <span class="rassegna-nome">
+           In CI(ne)MA 2 – Farsela in braghe
           </span>
           <span class="rassegna-arrow">
           </span>
@@ -371,25 +377,9 @@
           </button>
           <ul class="striscia-giorni__lista">
            <li>
-            <a class="striscia-giorni__giorno striscia-giorni__giorno--oggi" data-giorno="20261210" href="#giorno-20261210">
+            <a class="striscia-giorni__giorno striscia-giorni__giorno--oggi" data-giorno="20261211" href="#giorno-20261211">
              <span class="striscia-giorni__nome">
               Oggi
-             </span>
-             <span class="striscia-giorni__numero">
-              10
-             </span>
-             <span aria-hidden="true" class="striscia-giorni__mese">
-              Dic
-             </span>
-             <span class="screen-reader-text">
-              dicembre
-             </span>
-            </a>
-           </li>
-           <li>
-            <a class="striscia-giorni__giorno" data-giorno="20261211" href="#giorno-20261211">
-             <span class="striscia-giorni__nome">
-              Domani
              </span>
              <span class="striscia-giorni__numero">
               11
@@ -405,7 +395,7 @@
            <li>
             <a class="striscia-giorni__giorno" data-giorno="20261212" href="#giorno-20261212">
              <span class="striscia-giorni__nome">
-              Sab
+              Domani
              </span>
              <span class="striscia-giorni__numero">
               12
@@ -489,6 +479,38 @@
              </span>
              <span class="striscia-giorni__numero">
               20
+             </span>
+             <span aria-hidden="true" class="striscia-giorni__mese">
+              Dic
+             </span>
+             <span class="screen-reader-text">
+              dicembre
+             </span>
+            </a>
+           </li>
+           <li>
+            <a class="striscia-giorni__giorno" data-giorno="20261226" href="#giorno-20261226">
+             <span class="striscia-giorni__nome">
+              Sab
+             </span>
+             <span class="striscia-giorni__numero">
+              26
+             </span>
+             <span aria-hidden="true" class="striscia-giorni__mese">
+              Dic
+             </span>
+             <span class="screen-reader-text">
+              dicembre
+             </span>
+            </a>
+           </li>
+           <li>
+            <a class="striscia-giorni__giorno" data-giorno="20261227" href="#giorno-20261227">
+             <span class="striscia-giorni__nome">
+              Dom
+             </span>
+             <span class="striscia-giorni__numero">
+              27
              </span>
              <span aria-hidden="true" class="striscia-giorni__mese">
               Dic
@@ -599,7 +621,7 @@
           </button>
          </nav>
          <div class="programmazione-lista-grouped">
-          <div class="programmazione-data-gruppo" id="giorno-20261210">
+          <div class="programmazione-data-gruppo" id="giorno-20261211">
            <h2 class="programmazione-data-titolo">
             OGGI
            </h2>
@@ -607,135 +629,6 @@
             <article class="card-evento card-evento--rassegna" data-categorie="cinema" data-particolarita="" data-testo="gli uccelli del monte qaf finzione, iran/norvegia/italia, 80', 2025">
              <div class="card-evento__immagine">
               <img alt="" class="attachment-medium_large size-medium_large wp-post-image" decoding="async" fetchpriority="high" height="432" loading="eager" src="https://www.frontedelportopadova.it/wp-content/uploads/2026/09/Gli-uccelli-del-monte-Qaf-4-768x432.jpg" width="768"/>
-             </div>
-             <div class="card-evento__corpo">
-              <div class="card-evento__principale">
-               <div class="card-evento__titolo-riga">
-                <h3 class="card-evento__titolo">
-                 <a class="evento-card-link" href="https://www.frontedelportopadova.it/eventi/gli-uccelli-del-monte-qaf/">
-                  GLI UCCELLI DEL MONTE QAF
-                 </a>
-                </h3>
-                <div aria-hidden="true" class="evento-card-new-arrow">
-                 <span class="material-symbols-outlined">
-                  arrow_outward
-                 </span>
-                </div>
-               </div>
-               <p class="card-evento__caratteristica">
-                Finzione, Iran/Norvegia/Italia, 80', 2025
-               </p>
-               <div class="card-evento__etichette">
-                <span class="categoria-label-prog">
-                 Cinema
-                </span>
-               </div>
-              </div>
-              <div class="card-evento__lato">
-               <p class="card-evento__ora">
-                H
-                <time datetime="2026-12-10T18:30">
-                 18:30
-                </time>
-               </p>
-               <div class="evento-card-new-prenota">
-                <div class="prenota-prog-wrap prenota-prog-wrap--has-prezzo">
-                 <div class="prenota-prog-main">
-                  <a aria-label="Prenota GLI UCCELLI DEL MONTE QAF (si apre in una nuova scheda)" class="btn-prenota-prog" href="https://www.liveticket.it/frontedelporto" rel="noopener" target="_blank">
-                   Prenota
-                  </a>
-                  <button aria-expanded="false" aria-label="Mostra prezzo di GLI UCCELLI DEL MONTE QAF" class="btn-prenota-prog-toggle" type="button">
-                  </button>
-                 </div>
-                 <div class="prenota-prog-prezzo" hidden="">
-                  6,50€ intero, 5€ ridotto
-                 </div>
-                </div>
-               </div>
-              </div>
-             </div>
-             <a class="evento-rassegna-banner" href="https://www.frontedelportopadova.it/rassegne/altrove-iran/">
-              <span class="evento-rassegna-text">
-               Scopri di più sulla rassegna
-               <strong>
-                Altrove: Iran
-               </strong>
-              </span>
-              <span aria-hidden="true" class="evento-rassegna-arrow">
-              </span>
-             </a>
-            </article>
-            <article class="card-evento card-evento--rassegna" data-categorie="cinema" data-particolarita="" data-testo="va’ sentiero documentario, italia, 2026, 100'">
-             <div class="card-evento__immagine">
-              <img alt="" class="attachment-medium_large size-medium_large wp-post-image" decoding="async" fetchpriority="auto" height="329" loading="lazy" src="https://www.frontedelportopadova.it/wp-content/uploads/2026/11/va-sentiero-1-e1795727640861-768x329.jpg" width="768"/>
-             </div>
-             <div class="card-evento__corpo">
-              <div class="card-evento__principale">
-               <div class="card-evento__titolo-riga">
-                <h3 class="card-evento__titolo">
-                 <a class="evento-card-link" href="https://www.frontedelportopadova.it/eventi/va-sentiero/">
-                  Va’ Sentiero
-                 </a>
-                </h3>
-                <div aria-hidden="true" class="evento-card-new-arrow">
-                 <span class="material-symbols-outlined">
-                  arrow_outward
-                 </span>
-                </div>
-               </div>
-               <p class="card-evento__caratteristica">
-                Documentario, Italia, 2026, 100'
-               </p>
-               <div class="card-evento__etichette">
-                <span class="categoria-label-prog">
-                 Cinema
-                </span>
-               </div>
-              </div>
-              <div class="card-evento__lato">
-               <p class="card-evento__ora">
-                H
-                <time datetime="2026-12-10T20:45">
-                 20:45
-                </time>
-               </p>
-               <div class="evento-card-new-prenota">
-                <div class="prenota-prog-wrap prenota-prog-wrap--has-prezzo">
-                 <div class="prenota-prog-main">
-                  <a aria-label="Prenota Va’ Sentiero (si apre in una nuova scheda)" class="btn-prenota-prog" href="https://www.liveticket.it/evento.aspx?Id=718408" rel="noopener" target="_blank">
-                   Prenota
-                  </a>
-                  <button aria-expanded="false" aria-label="Mostra prezzo di Va’ Sentiero" class="btn-prenota-prog-toggle" type="button">
-                  </button>
-                 </div>
-                 <div class="prenota-prog-prezzo" hidden="">
-                  €6,50 intero, €5,00 ridotto
-                 </div>
-                </div>
-               </div>
-              </div>
-             </div>
-             <a class="evento-rassegna-banner" href="https://www.frontedelportopadova.it/rassegne/in-cinema-2-farsela-in-braghe/">
-              <span class="evento-rassegna-text">
-               Scopri di più sulla rassegna
-               <strong>
-                In CI(ne)MA 2 – Farsela in braghe
-               </strong>
-              </span>
-              <span aria-hidden="true" class="evento-rassegna-arrow">
-              </span>
-             </a>
-            </article>
-           </div>
-          </div>
-          <div class="programmazione-data-gruppo" id="giorno-20261211">
-           <h2 class="programmazione-data-titolo">
-            DOMANI
-           </h2>
-           <div class="programmazione-lista-new programmazione-lista-card">
-            <article class="card-evento card-evento--rassegna" data-categorie="cinema" data-particolarita="" data-testo="gli uccelli del monte qaf finzione, iran/norvegia/italia, 80', 2025">
-             <div class="card-evento__immagine">
-              <img alt="" class="attachment-medium_large size-medium_large wp-post-image" decoding="async" fetchpriority="auto" height="432" loading="lazy" src="https://www.frontedelportopadova.it/wp-content/uploads/2026/09/Gli-uccelli-del-monte-Qaf-4-768x432.jpg" width="768"/>
              </div>
              <div class="card-evento__corpo">
               <div class="card-evento__principale">
@@ -849,7 +742,7 @@
           </div>
           <div class="programmazione-data-gruppo" id="giorno-20261212">
            <h2 class="programmazione-data-titolo">
-            SABATO, 12 DICEMBRE
+            DOMANI
            </h2>
            <div class="programmazione-lista-new programmazione-lista-card">
             <article class="card-evento" data-categorie="cinema" data-particolarita="" data-testo="il fuoco che ti porti dentro drammatico, italia, 2026, 93'">
@@ -1197,8 +1090,8 @@
               <div class="card-evento__lato">
                <p class="card-evento__ora">
                 H
-                <time datetime="2026-12-17T18:00">
-                 18:00
+                <time datetime="2026-12-17T18:30">
+                 18:30
                 </time>
                </p>
                <div class="evento-card-new-prenota">
@@ -1227,6 +1120,57 @@
               <span aria-hidden="true" class="evento-rassegna-arrow">
               </span>
              </a>
+            </article>
+            <article class="card-evento" data-categorie="cinema" data-particolarita="" data-testo="il fuoco che ti porti dentro drammatico, italia, 2026, 93'">
+             <div class="card-evento__immagine">
+              <img alt="" class="attachment-medium_large size-medium_large wp-post-image" decoding="async" fetchpriority="auto" height="432" loading="lazy" src="https://www.frontedelportopadova.it/wp-content/uploads/2026/12/il-fuoco-che-ti-porti-dentro-1-768x432.jpg" width="768"/>
+             </div>
+             <div class="card-evento__corpo">
+              <div class="card-evento__principale">
+               <div class="card-evento__titolo-riga">
+                <h3 class="card-evento__titolo">
+                 <a class="evento-card-link" href="https://www.frontedelportopadova.it/eventi/il-fuoco-che-ti-porti-dentro/">
+                  Il fuoco che ti porti dentro
+                 </a>
+                </h3>
+                <div aria-hidden="true" class="evento-card-new-arrow">
+                 <span class="material-symbols-outlined">
+                  arrow_outward
+                 </span>
+                </div>
+               </div>
+               <p class="card-evento__caratteristica">
+                Drammatico, Italia, 2026, 93'
+               </p>
+               <div class="card-evento__etichette">
+                <span class="categoria-label-prog">
+                 Cinema
+                </span>
+               </div>
+              </div>
+              <div class="card-evento__lato">
+               <p class="card-evento__ora">
+                H
+                <time datetime="2026-12-17T20:45">
+                 20:45
+                </time>
+               </p>
+               <div class="evento-card-new-prenota">
+                <div class="prenota-prog-wrap prenota-prog-wrap--has-prezzo">
+                 <div class="prenota-prog-main">
+                  <a aria-label="Prenota Il fuoco che ti porti dentro (si apre in una nuova scheda)" class="btn-prenota-prog" href="https://www.liveticket.it/frontedelporto" rel="noopener" target="_blank">
+                   Prenota
+                  </a>
+                  <button aria-expanded="false" aria-label="Mostra prezzo di Il fuoco che ti porti dentro" class="btn-prenota-prog-toggle" type="button">
+                  </button>
+                 </div>
+                 <div class="prenota-prog-prezzo" hidden="">
+                  €6,50 intero, €5,00 ridotto
+                 </div>
+                </div>
+               </div>
+              </div>
+             </div>
             </article>
            </div>
           </div>
@@ -1363,6 +1307,70 @@
               </span>
              </a>
             </article>
+            <article class="card-evento card-evento--rassegna" data-categorie="cinema" data-particolarita="78" data-testo="gli uccelli del monte qaf finzione, iran/norvegia/italia, 80', 2025">
+             <div class="card-evento__immagine">
+              <img alt="" class="attachment-medium_large size-medium_large wp-post-image" decoding="async" fetchpriority="auto" height="432" loading="lazy" src="https://www.frontedelportopadova.it/wp-content/uploads/2026/09/Gli-uccelli-del-monte-Qaf-4-768x432.jpg" width="768"/>
+             </div>
+             <div class="card-evento__corpo">
+              <div class="card-evento__principale">
+               <div class="card-evento__titolo-riga">
+                <h3 class="card-evento__titolo">
+                 <a class="evento-card-link" href="https://www.frontedelportopadova.it/eventi/gli-uccelli-del-monte-qaf/">
+                  GLI UCCELLI DEL MONTE QAF
+                 </a>
+                </h3>
+                <div aria-hidden="true" class="evento-card-new-arrow">
+                 <span class="material-symbols-outlined">
+                  arrow_outward
+                 </span>
+                </div>
+               </div>
+               <p class="card-evento__caratteristica">
+                Finzione, Iran/Norvegia/Italia, 80', 2025
+               </p>
+               <div class="card-evento__etichette">
+                <span class="categoria-label-prog">
+                 Cinema
+                </span>
+                <span class="particolarita-label-prog">
+                 ★ Autore in sala
+                </span>
+               </div>
+              </div>
+              <div class="card-evento__lato">
+               <p class="card-evento__ora">
+                H
+                <time datetime="2026-12-19T20:45">
+                 20:45
+                </time>
+               </p>
+               <div class="evento-card-new-prenota">
+                <div class="prenota-prog-wrap prenota-prog-wrap--has-prezzo">
+                 <div class="prenota-prog-main">
+                  <a aria-label="Prenota GLI UCCELLI DEL MONTE QAF (si apre in una nuova scheda)" class="btn-prenota-prog" href="https://www.liveticket.it/frontedelporto" rel="noopener" target="_blank">
+                   Prenota
+                  </a>
+                  <button aria-expanded="false" aria-label="Mostra prezzo di GLI UCCELLI DEL MONTE QAF" class="btn-prenota-prog-toggle" type="button">
+                  </button>
+                 </div>
+                 <div class="prenota-prog-prezzo" hidden="">
+                  6,50€ intero, 5€ ridotto
+                 </div>
+                </div>
+               </div>
+              </div>
+             </div>
+             <a class="evento-rassegna-banner" href="https://www.frontedelportopadova.it/rassegne/altrove-iran/">
+              <span class="evento-rassegna-text">
+               Scopri di più sulla rassegna
+               <strong>
+                Altrove: Iran
+               </strong>
+              </span>
+              <span aria-hidden="true" class="evento-rassegna-arrow">
+              </span>
+             </a>
+            </article>
            </div>
           </div>
           <div class="programmazione-data-gruppo" id="giorno-20261220">
@@ -1370,6 +1378,66 @@
             DOMENICA, 20 DICEMBRE
            </h2>
            <div class="programmazione-lista-new programmazione-lista-card">
+            <article class="card-evento card-evento--rassegna" data-categorie="cinema" data-particolarita="81" data-testo="la storia infinita fantastico, usa, 1984, 92'">
+             <div class="card-evento__immagine">
+              <img alt="" class="attachment-medium_large size-medium_large wp-post-image" decoding="async" fetchpriority="auto" height="432" loading="lazy" src="https://www.frontedelportopadova.it/wp-content/uploads/2026/12/la-storia-infinita-1-768x432.jpg" width="768"/>
+             </div>
+             <div class="card-evento__corpo">
+              <div class="card-evento__principale">
+               <div class="card-evento__titolo-riga">
+                <h3 class="card-evento__titolo">
+                 <a class="evento-card-link" href="https://www.frontedelportopadova.it/eventi/la-storia-infinita/">
+                  La storia infinita
+                 </a>
+                </h3>
+                <div aria-hidden="true" class="evento-card-new-arrow">
+                 <span class="material-symbols-outlined">
+                  arrow_outward
+                 </span>
+                </div>
+               </div>
+               <p class="card-evento__caratteristica">
+                Fantastico, USA, 1984, 92'
+               </p>
+               <div class="card-evento__etichette">
+                <span class="categoria-label-prog">
+                 Cinema
+                </span>
+                <span class="particolarita-label-prog">
+                 ☺ per Bambini
+                </span>
+               </div>
+              </div>
+              <div class="card-evento__lato">
+               <p class="card-evento__ora">
+                H
+                <time datetime="2026-12-20T10:00">
+                 10:00
+                </time>
+               </p>
+               <div class="evento-card-new-prenota">
+                <div class="prenota-prog-wrap prenota-prog-wrap--has-prezzo prenota-prog-wrap--solo-prezzo">
+                 <button aria-expanded="false" class="btn-biglietto-prog" type="button">
+                  Biglietto
+                 </button>
+                 <div class="prenota-prog-prezzo" hidden="">
+                  €6,50 intero, €5,00 ridotto
+                 </div>
+                </div>
+               </div>
+              </div>
+             </div>
+             <a class="evento-rassegna-banner" href="https://www.frontedelportopadova.it/rassegne/fp-kids-proiezioni-per-famiglie/">
+              <span class="evento-rassegna-text">
+               Scopri di più sulla rassegna
+               <strong>
+                FP kids – proiezioni per famiglie
+               </strong>
+              </span>
+              <span aria-hidden="true" class="evento-rassegna-arrow">
+              </span>
+             </a>
+            </article>
             <article class="card-evento card-evento--rassegna" data-categorie="cinema" data-particolarita="" data-testo="the goonies commedia, usa, 1985, 114'">
              <div class="card-evento__immagine">
               <img alt="" class="attachment-medium_large size-medium_large wp-post-image" decoding="async" fetchpriority="auto" height="432" loading="lazy" src="https://www.frontedelportopadova.it/wp-content/uploads/2026/09/the-goonies-2-768x432.jpg" width="768"/>
@@ -1425,6 +1493,141 @@
                Scopri di più sulla rassegna
                <strong>
                 Personal Classics
+               </strong>
+              </span>
+              <span aria-hidden="true" class="evento-rassegna-arrow">
+              </span>
+             </a>
+            </article>
+           </div>
+          </div>
+          <div class="programmazione-data-gruppo" id="giorno-20261226">
+           <h2 class="programmazione-data-titolo">
+            SABATO, 26 DICEMBRE
+           </h2>
+           <div class="programmazione-lista-new programmazione-lista-card">
+            <article class="card-evento card-evento--rassegna" data-categorie="cinema" data-particolarita="" data-testo="the goonies commedia, usa, 1985, 114'">
+             <div class="card-evento__immagine">
+              <img alt="" class="attachment-medium_large size-medium_large wp-post-image" decoding="async" fetchpriority="auto" height="432" loading="lazy" src="https://www.frontedelportopadova.it/wp-content/uploads/2026/09/the-goonies-2-768x432.jpg" width="768"/>
+             </div>
+             <div class="card-evento__corpo">
+              <div class="card-evento__principale">
+               <div class="card-evento__titolo-riga">
+                <h3 class="card-evento__titolo">
+                 <a class="evento-card-link" href="https://www.frontedelportopadova.it/eventi/the-goonies/">
+                  The Goonies
+                 </a>
+                </h3>
+                <div aria-hidden="true" class="evento-card-new-arrow">
+                 <span class="material-symbols-outlined">
+                  arrow_outward
+                 </span>
+                </div>
+               </div>
+               <p class="card-evento__caratteristica">
+                Commedia, USA, 1985, 114'
+               </p>
+               <div class="card-evento__etichette">
+                <span class="categoria-label-prog">
+                 Cinema
+                </span>
+               </div>
+              </div>
+              <div class="card-evento__lato">
+               <p class="card-evento__ora">
+                H
+                <time datetime="2026-12-26T20:45">
+                 20:45
+                </time>
+               </p>
+               <div class="evento-card-new-prenota">
+                <div class="prenota-prog-wrap prenota-prog-wrap--has-prezzo">
+                 <div class="prenota-prog-main">
+                  <a aria-label="Prenota The Goonies (si apre in una nuova scheda)" class="btn-prenota-prog" href="https://www.liveticket.it/evento.aspx?Id=703943" rel="noopener" target="_blank">
+                   Prenota
+                  </a>
+                  <button aria-expanded="false" aria-label="Mostra prezzo di The Goonies" class="btn-prenota-prog-toggle" type="button">
+                  </button>
+                 </div>
+                 <div class="prenota-prog-prezzo" hidden="">
+                  €6,50 intero, €5,00 ridotto
+                 </div>
+                </div>
+               </div>
+              </div>
+             </div>
+             <a class="evento-rassegna-banner" href="https://www.frontedelportopadova.it/rassegne/personal-classics/">
+              <span class="evento-rassegna-text">
+               Scopri di più sulla rassegna
+               <strong>
+                Personal Classics
+               </strong>
+              </span>
+              <span aria-hidden="true" class="evento-rassegna-arrow">
+              </span>
+             </a>
+            </article>
+           </div>
+          </div>
+          <div class="programmazione-data-gruppo" id="giorno-20261227">
+           <h2 class="programmazione-data-titolo">
+            DOMENICA, 27 DICEMBRE
+           </h2>
+           <div class="programmazione-lista-new programmazione-lista-card">
+            <article class="card-evento card-evento--rassegna" data-categorie="cinema" data-particolarita="81" data-testo="la storia infinita fantastico, usa, 1984, 92'">
+             <div class="card-evento__immagine">
+              <img alt="" class="attachment-medium_large size-medium_large wp-post-image" decoding="async" fetchpriority="auto" height="432" loading="lazy" src="https://www.frontedelportopadova.it/wp-content/uploads/2026/12/la-storia-infinita-1-768x432.jpg" width="768"/>
+             </div>
+             <div class="card-evento__corpo">
+              <div class="card-evento__principale">
+               <div class="card-evento__titolo-riga">
+                <h3 class="card-evento__titolo">
+                 <a class="evento-card-link" href="https://www.frontedelportopadova.it/eventi/la-storia-infinita/">
+                  La storia infinita
+                 </a>
+                </h3>
+                <div aria-hidden="true" class="evento-card-new-arrow">
+                 <span class="material-symbols-outlined">
+                  arrow_outward
+                 </span>
+                </div>
+               </div>
+               <p class="card-evento__caratteristica">
+                Fantastico, USA, 1984, 92'
+               </p>
+               <div class="card-evento__etichette">
+                <span class="categoria-label-prog">
+                 Cinema
+                </span>
+                <span class="particolarita-label-prog">
+                 ☺ per Bambini
+                </span>
+               </div>
+              </div>
+              <div class="card-evento__lato">
+               <p class="card-evento__ora">
+                H
+                <time datetime="2026-12-27T18:30">
+                 18:30
+                </time>
+               </p>
+               <div class="evento-card-new-prenota">
+                <div class="prenota-prog-wrap prenota-prog-wrap--has-prezzo prenota-prog-wrap--solo-prezzo">
+                 <button aria-expanded="false" class="btn-biglietto-prog" type="button">
+                  Biglietto
+                 </button>
+                 <div class="prenota-prog-prezzo" hidden="">
+                  €6,50 intero, €5,00 ridotto
+                 </div>
+                </div>
+               </div>
+              </div>
+             </div>
+             <a class="evento-rassegna-banner" href="https://www.frontedelportopadova.it/rassegne/fp-kids-proiezioni-per-famiglie/">
+              <span class="evento-rassegna-text">
+               Scopri di più sulla rassegna
+               <strong>
+                FP kids – proiezioni per famiglie
                </strong>
               </span>
               <span aria-hidden="true" class="evento-rassegna-arrow">
@@ -1899,13 +2102,6 @@
              <span class="rassegna-arrow">
              </span>
             </a>
-            <a class="rassegna-item" href="https://www.frontedelportopadova.it/rassegne/in-cinema-2-farsela-in-braghe/">
-             <span class="rassegna-nome">
-              In CI(ne)MA 2 – Farsela in braghe
-             </span>
-             <span class="rassegna-arrow">
-             </span>
-            </a>
             <a class="rassegna-item" href="https://www.frontedelportopadova.it/rassegne/fp-kids-proiezioni-per-famiglie/">
              <span class="rassegna-nome">
               FP kids – proiezioni per famiglie
@@ -1916,6 +2112,13 @@
             <a class="rassegna-item" href="https://www.frontedelportopadova.it/rassegne/imagine-the-sound-2/">
              <span class="rassegna-nome">
               Imagine the Sound
+             </span>
+             <span class="rassegna-arrow">
+             </span>
+            </a>
+            <a class="rassegna-item" href="https://www.frontedelportopadova.it/rassegne/in-cinema-2-farsela-in-braghe/">
+             <span class="rassegna-nome">
+              In CI(ne)MA 2 – Farsela in braghe
              </span>
              <span class="rassegna-arrow">
              </span>
