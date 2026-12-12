@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T06:01:53.668880",
+  "generated_at": "2026-12-12T06:03:29.233715",
   "movies": [
     {
       "title": "Jumanji: Open World",
@@ -183,6 +183,30 @@
           "date_uncertain": false
         },
         {
+          "date": "2026-12-12",
+          "time": "19:10",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-12",
+          "time": "21:30",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-12",
+          "time": "23:55",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
           "date": "2026-12-13",
           "time": "10:45",
           "cinema": "Cineplex (Due Carrare)",
@@ -209,6 +233,14 @@
         {
           "date": "2026-12-13",
           "time": "18:45",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-13",
+          "time": "21:15",
           "cinema": "Cineplex (Due Carrare)",
           "price": null,
           "note": null,
@@ -820,6 +852,14 @@
         },
         {
           "date": "2026-12-13",
+          "time": "16:20",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-13",
           "time": "18:40",
           "cinema": "Cineplex (Due Carrare)",
           "price": null,
@@ -922,6 +962,14 @@
         {
           "date": "2026-12-12",
           "time": "16:10",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-12",
+          "time": "16:45",
           "cinema": "Cineplex (Due Carrare)",
           "price": null,
           "note": null,
@@ -1184,6 +1232,14 @@
         },
         {
           "date": "2026-12-13",
+          "time": "14:05",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-13",
           "time": "19:00",
           "cinema": "Cineplex (Due Carrare)",
           "price": null,
@@ -1293,6 +1349,14 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1287520",
       "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/172818",
       "showtimes": [
+        {
+          "date": "2026-12-12",
+          "time": "14:05",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
         {
           "date": "2026-12-12",
           "time": "18:35",
@@ -1998,7 +2062,7 @@
           "time": "17:30",
           "cinema": "Porto Astra",
           "price": null,
-          "note": null,
+          "note": "V.O.S",
           "date_uncertain": false
         },
         {
@@ -2587,6 +2651,14 @@
         },
         {
           "date": "2026-12-20",
+          "time": "14:45",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
           "time": "15:00",
           "cinema": "Cineplex (Due Carrare)",
           "price": null,
@@ -2619,6 +2691,14 @@
         },
         {
           "date": "2026-12-20",
+          "time": "17:00",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
           "time": "17:30",
           "cinema": "Cineplex (Due Carrare)",
           "price": null,
@@ -2629,6 +2709,14 @@
           "date": "2026-12-20",
           "time": "17:45",
           "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
+          "time": "18:00",
+          "cinema": "Porto Astra",
           "price": null,
           "note": null,
           "date_uncertain": false
@@ -2667,6 +2755,14 @@
         },
         {
           "date": "2026-12-20",
+          "time": "20:30",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
           "time": "21:00",
           "cinema": "Cineplex (Due Carrare)",
           "price": null,
@@ -2687,6 +2783,14 @@
           "cinema": "Cineplex (Due Carrare)",
           "price": null,
           "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
+          "time": "21:30",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": "V.O.S",
           "date_uncertain": false
         },
         {
@@ -3340,6 +3444,14 @@
         },
         {
           "date": "2026-12-13",
+          "time": "19:00",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-13",
           "time": "21:15",
           "cinema": "Cineplex (Due Carrare)",
           "price": null,
@@ -3389,19 +3501,19 @@
       ]
     },
     {
-      "title": "Il caso Marie-Claire",
-      "director": "Lauriane Escaffre, Yvo Muller",
-      "duration_min": 102,
-      "poster_url": "https://image.tmdb.org/t/p/w500/mpofe3PLhZNwrgoohnFg2TmbFxP.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=vAuHygZ9laE",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Il%20caso%20Marie-Claire%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/il%20caso%20marie-claire/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1003494",
+      "title": "I Swear - È più forte di me",
+      "director": "Kirk Jones",
+      "duration_min": 121,
+      "poster_url": "https://image.tmdb.org/t/p/w500/aEIT9GFMGYytuUFCiVSv21OhkWk.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=-6FO0xApovs",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=I%20Swear%20-%20%C3%88%20pi%C3%B9%20forte%20di%20me%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/i%20swear%20-%20%C3%A8%20pi%C3%B9%20forte%20di%20me/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1317149",
       "detail_url": null,
       "showtimes": [
         {
           "date": "2026-12-12",
-          "time": "15:30",
+          "time": "15:00",
           "cinema": "Multiastra",
           "price": null,
           "note": null,
@@ -3409,7 +3521,7 @@
         },
         {
           "date": "2026-12-12",
-          "time": "18:00",
+          "time": "17:30",
           "cinema": "Multiastra",
           "price": null,
           "note": null,
@@ -3417,38 +3529,30 @@
         },
         {
           "date": "2026-12-12",
-          "time": "20:30",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-13",
-          "time": "15:30",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-13",
-          "time": "18:00",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-13",
           "time": "20:00",
           "cinema": "Multiastra",
-          "price": "5,50 €",
+          "price": null,
           "note": null,
           "date_uncertain": false
         },
         {
-          "date": "2026-12-14",
+          "date": "2026-12-13",
+          "time": "15:00",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-13",
+          "time": "17:30",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-13",
           "time": "20:30",
           "cinema": "Multiastra",
           "price": null,
@@ -3456,27 +3560,27 @@
           "date_uncertain": false
         },
         {
-          "date": "2026-12-15",
-          "time": "17:30",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-16",
-          "time": "17:30",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-16",
+          "date": "2026-12-14",
           "time": "20:00",
           "cinema": "Multiastra",
           "price": null,
           "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-16",
+          "time": "17:00",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-16",
+          "time": "20:30",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": "V.O.S",
           "date_uncertain": false
         }
       ]
@@ -3731,23 +3835,31 @@
           "price": null,
           "note": null,
           "date_uncertain": false
+        },
+        {
+          "date": "2026-12-17",
+          "time": "21:15",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
         }
       ]
     },
     {
-      "title": "I Swear - È più forte di me",
-      "director": "Kirk Jones",
-      "duration_min": 121,
-      "poster_url": "https://image.tmdb.org/t/p/w500/aEIT9GFMGYytuUFCiVSv21OhkWk.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=-6FO0xApovs",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=I%20Swear%20-%20%C3%88%20pi%C3%B9%20forte%20di%20me%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/i%20swear%20-%20%C3%A8%20pi%C3%B9%20forte%20di%20me/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1317149",
+      "title": "Il caso Marie-Claire",
+      "director": "Lauriane Escaffre, Yvo Muller",
+      "duration_min": 102,
+      "poster_url": "https://image.tmdb.org/t/p/w500/mpofe3PLhZNwrgoohnFg2TmbFxP.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=vAuHygZ9laE",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Il%20caso%20Marie-Claire%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/il%20caso%20marie-claire/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1003494",
       "detail_url": null,
       "showtimes": [
         {
           "date": "2026-12-12",
-          "time": "15:00",
+          "time": "15:30",
           "cinema": "Multiastra",
           "price": null,
           "note": null,
@@ -3755,7 +3867,7 @@
         },
         {
           "date": "2026-12-12",
-          "time": "17:30",
+          "time": "18:00",
           "cinema": "Multiastra",
           "price": null,
           "note": null,
@@ -3763,58 +3875,66 @@
         },
         {
           "date": "2026-12-12",
-          "time": "20:00",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-13",
-          "time": "15:00",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-13",
-          "time": "17:30",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-13",
           "time": "20:30",
           "cinema": "Multiastra",
           "price": null,
-          "note": "V.O.S",
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-13",
+          "time": "15:30",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-13",
+          "time": "18:00",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-13",
+          "time": "20:00",
+          "cinema": "Multiastra",
+          "price": "5,50 €",
+          "note": null,
           "date_uncertain": false
         },
         {
           "date": "2026-12-14",
-          "time": "20:00",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-16",
-          "time": "17:00",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-16",
           "time": "20:30",
           "cinema": "Multiastra",
           "price": null,
           "note": "V.O.S",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-15",
+          "time": "17:30",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-16",
+          "time": "17:30",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-16",
+          "time": "20:00",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
           "date_uncertain": false
         }
       ]
@@ -3883,9 +4003,107 @@
       ]
     },
     {
+      "title": "Behemoth Un Vita. Da Ricomporre.",
+      "director": null,
+      "duration_min": null,
+      "poster_url": null,
+      "trailer_url": null,
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Behemoth%20Un%20Vita.%20Da%20Ricomporre.%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/behemoth%20un%20vita.%20da%20ricomporre./",
+      "tmdb_url": null,
+      "detail_url": null,
+      "showtimes": [
+        {
+          "date": "2026-12-12",
+          "time": "14:50",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-12",
+          "time": "22:30",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-13",
+          "time": "21:10",
+          "cinema": "Porto Astra",
+          "price": "6,50 €",
+          "note": null,
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "Il corsetto",
+      "director": "Louis Clichy",
+      "duration_min": 90,
+      "poster_url": "https://image.tmdb.org/t/p/w500/lPZw3Wi90kehMvcCzSFLgaS7PU2.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=RwqnXCS-SPE",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Il%20corsetto%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/il%20corsetto/",
+      "tmdb_url": "https://www.themoviedb.org/movie/947493",
+      "detail_url": null,
+      "showtimes": [
+        {
+          "date": "2026-12-12",
+          "time": "15:40",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-12",
+          "time": "20:15",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-13",
+          "time": "10:40",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-13",
+          "time": "15:40",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-13",
+          "time": "18:50",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-15",
+          "time": "18:45",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
       "title": "Fjord",
       "director": "Cristian Mungiu",
-      "duration_min": 146,
+      "duration_min": 147,
       "poster_url": "https://image.tmdb.org/t/p/w500/e6qR7qbqxe66vh2ONZ8d5pCphA6.jpg",
       "trailer_url": "https://www.youtube.com/watch?v=4L8XzvLxyuY",
       "trailer_search_url": "https://www.youtube.com/results?search_query=Fjord%20trailer",
@@ -4095,67 +4313,6 @@
       ]
     },
     {
-      "title": "Il corsetto",
-      "director": "Louis Clichy",
-      "duration_min": 90,
-      "poster_url": "https://image.tmdb.org/t/p/w500/lPZw3Wi90kehMvcCzSFLgaS7PU2.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=RwqnXCS-SPE",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Il%20corsetto%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/il%20corsetto/",
-      "tmdb_url": "https://www.themoviedb.org/movie/947493",
-      "detail_url": null,
-      "showtimes": [
-        {
-          "date": "2026-12-12",
-          "time": "15:40",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-12",
-          "time": "20:15",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-13",
-          "time": "10:40",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-13",
-          "time": "15:40",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-13",
-          "time": "18:50",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-15",
-          "time": "18:45",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
       "title": "Wild Horse Nine",
       "director": "Martin McDonagh",
       "duration_min": 117,
@@ -4203,43 +4360,6 @@
           "time": "21:00",
           "cinema": "Porto Astra",
           "price": null,
-          "note": null,
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
-      "title": "Behemoth Un Vita. Da Ricomporre.",
-      "director": null,
-      "duration_min": null,
-      "poster_url": null,
-      "trailer_url": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Behemoth%20Un%20Vita.%20Da%20Ricomporre.%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/behemoth%20un%20vita.%20da%20ricomporre./",
-      "tmdb_url": null,
-      "detail_url": null,
-      "showtimes": [
-        {
-          "date": "2026-12-12",
-          "time": "14:50",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-12",
-          "time": "22:30",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-13",
-          "time": "21:10",
-          "cinema": "Porto Astra",
-          "price": "6,50 €",
           "note": null,
           "date_uncertain": false
         }
@@ -4460,35 +4580,6 @@
       ]
     },
     {
-      "title": "L'essere amato",
-      "director": "Rodrigo Sorogoyen",
-      "duration_min": 135,
-      "poster_url": "https://www.movieconnection.it/wp-content/uploads/2026/11/lessere-amato-poster.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=WzXOP2Ta848",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=L%27essere%20amato%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/l%27essere%20amato/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1074074",
-      "detail_url": "https://www.movieconnection.it/proiezione/lessere-amato-rodrigo-sorogoyen-spagna-2026-135/2026-12-11/",
-      "showtimes": [
-        {
-          "date": "2026-12-12",
-          "time": "17:30",
-          "cinema": "Lux",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-13",
-          "time": "15:30",
-          "cinema": "Lux",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
       "title": "Mustang",
       "director": "Kasia Smutniak",
       "duration_min": 105,
@@ -4509,7 +4600,36 @@
         },
         {
           "date": "2026-12-13",
-          "time": "18:30",
+          "time": "18:00",
+          "cinema": "Lux",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "L'essere amato",
+      "director": "Rodrigo Sorogoyen",
+      "duration_min": 135,
+      "poster_url": "https://www.movieconnection.it/wp-content/uploads/2026/11/lessere-amato-poster.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=WzXOP2Ta848",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=L%27essere%20amato%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/l%27essere%20amato/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1074074",
+      "detail_url": "https://www.movieconnection.it/proiezione/lessere-amato-rodrigo-sorogoyen-spagna-2026-135/2026-12-12/",
+      "showtimes": [
+        {
+          "date": "2026-12-12",
+          "time": "17:30",
+          "cinema": "Lux",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-13",
+          "time": "15:00",
           "cinema": "Lux",
           "price": null,
           "note": null,
@@ -4539,35 +4659,6 @@
       ]
     },
     {
-      "title": "Look Back",
-      "director": "Kore’eda Hirokazu",
-      "duration_min": 100,
-      "poster_url": "https://www.movieconnection.it/wp-content/uploads/2026/11/look-back-poster.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=lXWUUWbzbW4",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Look%20Back%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/look%20back/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1244492",
-      "detail_url": "https://www.movieconnection.it/proiezione/look-back-koreeda-hirokazu-giappone-2026-100-3/",
-      "showtimes": [
-        {
-          "date": "2026-12-13",
-          "time": "20:30",
-          "cinema": "Lux",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-23",
-          "time": "21:00",
-          "cinema": "Piccolo Teatro",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
       "title": "You Can See Everything",
       "director": "N.Fielder, L. Oppenheim",
       "duration_min": 174,
@@ -4576,8 +4667,16 @@
       "trailer_search_url": "https://www.youtube.com/results?search_query=You%20Can%20See%20Everything%20trailer",
       "letterboxd_url": "https://letterboxd.com/search/films/you%20can%20see%20everything/",
       "tmdb_url": "https://www.themoviedb.org/movie/1765072",
-      "detail_url": "https://www.movieconnection.it/proiezione/you-can-see-everything-n-fielder-l-oppenheim-usa-2026-174/2026-12-14/",
+      "detail_url": "https://www.movieconnection.it/proiezione/you-can-see-everything-n-fielder-l-oppenheim-usa-2026-174/2026-12-13/",
       "showtimes": [
+        {
+          "date": "2026-12-13",
+          "time": "20:00",
+          "cinema": "Lux",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
         {
           "date": "2026-12-14",
           "time": "20:00",
@@ -4589,14 +4688,6 @@
         {
           "date": "2026-12-15",
           "time": "16:45",
-          "cinema": "Lux",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-16",
-          "time": "20:00",
           "cinema": "Lux",
           "price": null,
           "note": null,
@@ -4626,6 +4717,56 @@
       ]
     },
     {
+      "title": "Look Back",
+      "director": "Kore’eda Hirokazu",
+      "duration_min": 100,
+      "poster_url": "https://www.movieconnection.it/wp-content/uploads/2026/11/look-back-poster.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=lXWUUWbzbW4",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Look%20Back%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/look%20back/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1244492",
+      "detail_url": "https://www.movieconnection.it/proiezione/look-back-koreeda-hirokazu-giappone-2026-100-3/",
+      "showtimes": [
+        {
+          "date": "2026-12-16",
+          "time": "20:30",
+          "cinema": "Lux",
+          "price": null,
+          "note": "V.O.S.",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "21:00",
+          "cinema": "Piccolo Teatro",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "Pinocchio, il Bambino del Mondo",
+      "director": "Paolo Borraccetti",
+      "duration_min": 90,
+      "poster_url": "https://www.movieconnection.it/wp-content/uploads/2026/12/pinocchio-il-bambino-del-mondo-poster.jpg",
+      "trailer_url": null,
+      "trailer_search_url": "https://www.youtube.com/results?search_query=PINOCCHIO%2C%20IL%20BAMBINO%20DEL%20MONDO%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/pinocchio%2C%20il%20bambino%20del%20mondo/",
+      "tmdb_url": null,
+      "detail_url": "https://www.movieconnection.it/proiezione/pinocchio-il-bambino-del-mondo-paolo-borraccetti-italia-2026-90/",
+      "showtimes": [
+        {
+          "date": "2026-12-17",
+          "time": "20:30",
+          "cinema": "Lux",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
       "title": "Cleo dalle 5 alle 7",
       "director": "Agnès Varda",
       "duration_min": 90,
@@ -4641,7 +4782,7 @@
           "time": "20:45",
           "cinema": "Cinema Rex",
           "price": null,
-          "note": "Cineforum",
+          "note": "V.O.S. · Cineforum",
           "date_uncertain": false
         }
       ]

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cinema-scraper//IT
+BEGIN:VEVENT
+UID:4784222102347534565@cinema-scraper.local
+DTSTAMP:20261212T060329Z
+DTSTART:20261227T160000Z
+DTEND:20261227T173900Z
+SUMMARY:Kiki - Consegne a domicilio - Hayao Miyazaki
+LOCATION:Cinema Rex
+DESCRIPTION:https://www.cinemarex.it/evento?eventName=kiki___consegne_a_domicilio
+END:VEVENT
+END:VCALENDAR
