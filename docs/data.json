@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T04:48:58.413070",
+  "generated_at": "2026-12-13T04:50:43.565891",
   "movies": [
     {
       "title": "Jumanji: Open World",
@@ -620,14 +620,6 @@
       "showtimes": [
         {
           "date": "2026-12-13",
-          "time": "00:00",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-13",
           "time": "10:30",
           "cinema": "Cineplex (Due Carrare)",
           "price": null,
@@ -806,14 +798,6 @@
       "showtimes": [
         {
           "date": "2026-12-13",
-          "time": "00:30",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-13",
           "time": "11:00",
           "cinema": "Cineplex (Due Carrare)",
           "price": null,
@@ -942,14 +926,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1514026",
       "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/169585",
       "showtimes": [
-        {
-          "date": "2026-12-13",
-          "time": "00:20",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
         {
           "date": "2026-12-13",
           "time": "14:05",
@@ -1159,14 +1135,6 @@
       "tmdb_url": null,
       "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/172058",
       "showtimes": [
-        {
-          "date": "2026-12-13",
-          "time": "00:05",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
         {
           "date": "2026-12-13",
           "time": "19:10",
@@ -3491,72 +3459,6 @@
       ]
     },
     {
-      "title": "Behemoth Un Vita. Da Ricomporre.",
-      "director": null,
-      "duration_min": null,
-      "poster_url": null,
-      "trailer_url": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Behemoth%20Un%20Vita.%20Da%20Ricomporre.%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/behemoth%20un%20vita.%20da%20ricomporre./",
-      "tmdb_url": null,
-      "detail_url": null,
-      "showtimes": [
-        {
-          "date": "2026-12-13",
-          "time": "21:10",
-          "cinema": "Porto Astra",
-          "price": "6,50 €",
-          "note": null,
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
-      "title": "Il corsetto",
-      "director": "Louis Clichy",
-      "duration_min": 90,
-      "poster_url": "https://image.tmdb.org/t/p/w500/lPZw3Wi90kehMvcCzSFLgaS7PU2.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=RwqnXCS-SPE",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Il%20corsetto%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/il%20corsetto/",
-      "tmdb_url": "https://www.themoviedb.org/movie/947493",
-      "detail_url": null,
-      "showtimes": [
-        {
-          "date": "2026-12-13",
-          "time": "10:40",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-13",
-          "time": "15:40",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-13",
-          "time": "18:50",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-15",
-          "time": "18:45",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
       "title": "Fjord",
       "director": "Cristian Mungiu",
       "duration_min": 147,
@@ -3626,27 +3528,43 @@
       ]
     },
     {
-      "title": "Storie parallele",
-      "director": "Asghar Farhadi",
-      "duration_min": 139,
-      "poster_url": "https://image.tmdb.org/t/p/w500/sKa694GSjSMACf4VkW5364qUQPv.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=iSvWJaFBFIM",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Storie%20parallele%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/storie%20parallele/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1157869",
+      "title": "Il corsetto",
+      "director": "Louis Clichy",
+      "duration_min": 90,
+      "poster_url": "https://image.tmdb.org/t/p/w500/lPZw3Wi90kehMvcCzSFLgaS7PU2.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=RwqnXCS-SPE",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Il%20corsetto%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/il%20corsetto/",
+      "tmdb_url": "https://www.themoviedb.org/movie/947493",
       "detail_url": null,
       "showtimes": [
         {
           "date": "2026-12-13",
-          "time": "16:00",
+          "time": "10:40",
           "cinema": "Porto Astra",
           "price": null,
           "note": null,
           "date_uncertain": false
         },
         {
-          "date": "2026-12-14",
-          "time": "16:40",
+          "date": "2026-12-13",
+          "time": "15:40",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-13",
+          "time": "18:50",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-15",
+          "time": "18:45",
           "cinema": "Porto Astra",
           "price": null,
           "note": null,
@@ -3692,27 +3610,27 @@
       ]
     },
     {
-      "title": "Club Kid",
-      "director": "Jordan Firstman",
-      "duration_min": 122,
-      "poster_url": "https://image.tmdb.org/t/p/w500/bf6WZ3fxnI7wqr3cjHooEAzUrdE.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=51EPh6iX0E0",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Club%20Kid%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/club%20kid/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1585239",
+      "title": "Storie parallele",
+      "director": "Asghar Farhadi",
+      "duration_min": 139,
+      "poster_url": "https://image.tmdb.org/t/p/w500/sKa694GSjSMACf4VkW5364qUQPv.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=iSvWJaFBFIM",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Storie%20parallele%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/storie%20parallele/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1157869",
       "detail_url": null,
       "showtimes": [
         {
           "date": "2026-12-13",
-          "time": "21:40",
+          "time": "16:00",
           "cinema": "Porto Astra",
-          "price": "6,50 €",
+          "price": null,
           "note": null,
           "date_uncertain": false
         },
         {
           "date": "2026-12-14",
-          "time": "20:15",
+          "time": "16:40",
           "cinema": "Porto Astra",
           "price": null,
           "note": null,
@@ -3782,6 +3700,56 @@
           "cinema": "Porto Astra",
           "price": null,
           "note": "V.O.S",
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "Behemoth Un Vita. Da Ricomporre.",
+      "director": null,
+      "duration_min": null,
+      "poster_url": null,
+      "trailer_url": null,
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Behemoth%20Un%20Vita.%20Da%20Ricomporre.%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/behemoth%20un%20vita.%20da%20ricomporre./",
+      "tmdb_url": null,
+      "detail_url": null,
+      "showtimes": [
+        {
+          "date": "2026-12-13",
+          "time": "21:10",
+          "cinema": "Porto Astra",
+          "price": "6,50 €",
+          "note": null,
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "Club Kid",
+      "director": "Jordan Firstman",
+      "duration_min": 122,
+      "poster_url": "https://image.tmdb.org/t/p/w500/bf6WZ3fxnI7wqr3cjHooEAzUrdE.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=51EPh6iX0E0",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Club%20Kid%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/club%20kid/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1585239",
+      "detail_url": null,
+      "showtimes": [
+        {
+          "date": "2026-12-13",
+          "time": "21:40",
+          "cinema": "Porto Astra",
+          "price": "6,50 €",
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-14",
+          "time": "20:15",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
           "date_uncertain": false
         }
       ]
@@ -3964,27 +3932,6 @@
       ]
     },
     {
-      "title": "Mustang",
-      "director": "Kasia Smutniak",
-      "duration_min": 105,
-      "poster_url": "https://www.movieconnection.it/wp-content/uploads/2026/12/mustang-poster.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=OvtWr3NdrHg",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Mustang%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/mustang/",
-      "tmdb_url": "https://www.themoviedb.org/movie/336804",
-      "detail_url": "https://www.movieconnection.it/proiezione/mustang-kasia-smutniak-italia-2026-105/2026-12-12/",
-      "showtimes": [
-        {
-          "date": "2026-12-13",
-          "time": "18:00",
-          "cinema": "Lux",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
       "title": "L'essere amato",
       "director": "Rodrigo Sorogoyen",
       "duration_min": 135,
@@ -3993,11 +3940,32 @@
       "trailer_search_url": "https://www.youtube.com/results?search_query=L%27essere%20amato%20trailer",
       "letterboxd_url": "https://letterboxd.com/search/films/l%27essere%20amato/",
       "tmdb_url": "https://www.themoviedb.org/movie/1074074",
-      "detail_url": "https://www.movieconnection.it/proiezione/lessere-amato-rodrigo-sorogoyen-spagna-2026-135/2026-12-12/",
+      "detail_url": "https://www.movieconnection.it/proiezione/lessere-amato-rodrigo-sorogoyen-spagna-2026-135/2026-12-13/",
       "showtimes": [
         {
           "date": "2026-12-13",
           "time": "15:00",
+          "cinema": "Lux",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "Mustang",
+      "director": "Kasia Smutniak",
+      "duration_min": 105,
+      "poster_url": "https://www.movieconnection.it/wp-content/uploads/2026/12/mustang-poster.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=OvtWr3NdrHg",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Mustang%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/mustang/",
+      "tmdb_url": "https://www.themoviedb.org/movie/336804",
+      "detail_url": "https://www.movieconnection.it/proiezione/mustang-kasia-smutniak-italia-2026-105/2026-12-13/",
+      "showtimes": [
+        {
+          "date": "2026-12-13",
+          "time": "18:00",
           "cinema": "Lux",
           "price": null,
           "note": null,
