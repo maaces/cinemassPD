@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T03:56:31.658517",
+  "generated_at": "2026-12-14T03:58:04.775754",
   "movies": [
     {
       "title": "Jumanji: Open World",
@@ -146,38 +146,6 @@
           "date": "2026-12-16",
           "time": "13:50",
           "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-19",
-          "time": "18:45",
-          "cinema": "Piccolo Teatro",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-19",
-          "time": "21:00",
-          "cinema": "Piccolo Teatro",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-20",
-          "time": "18:45",
-          "cinema": "Piccolo Teatro",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-23",
-          "time": "18:00",
-          "cinema": "Piccolo Teatro",
           "price": null,
           "note": null,
           "date_uncertain": false
@@ -2747,7 +2715,7 @@
     },
     {
       "title": "Il caso Marie-Claire",
-      "director": "Lauriane Escaffre, Yvo Muller",
+      "director": "Yvo Muller, Lauriane Escaffre",
       "duration_min": 102,
       "poster_url": "https://image.tmdb.org/t/p/w500/mpofe3PLhZNwrgoohnFg2TmbFxP.jpg",
       "trailer_url": "https://www.youtube.com/watch?v=vAuHygZ9laE",
@@ -2899,19 +2867,19 @@
       ]
     },
     {
-      "title": "Il corsetto",
-      "director": "Louis Clichy",
-      "duration_min": 90,
-      "poster_url": "https://image.tmdb.org/t/p/w500/lPZw3Wi90kehMvcCzSFLgaS7PU2.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=RwqnXCS-SPE",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Il%20corsetto%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/il%20corsetto/",
-      "tmdb_url": "https://www.themoviedb.org/movie/947493",
+      "title": "Storie parallele",
+      "director": "Asghar Farhadi",
+      "duration_min": 139,
+      "poster_url": "https://image.tmdb.org/t/p/w500/sKa694GSjSMACf4VkW5364qUQPv.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=iSvWJaFBFIM",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Storie%20parallele%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/storie%20parallele/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1157869",
       "detail_url": null,
       "showtimes": [
         {
-          "date": "2026-12-15",
-          "time": "18:45",
+          "date": "2026-12-14",
+          "time": "16:40",
           "cinema": "Porto Astra",
           "price": null,
           "note": null,
@@ -2941,40 +2909,19 @@
       ]
     },
     {
-      "title": "Storie parallele",
-      "director": "Asghar Farhadi",
-      "duration_min": 139,
-      "poster_url": "https://image.tmdb.org/t/p/w500/sKa694GSjSMACf4VkW5364qUQPv.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=iSvWJaFBFIM",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Storie%20parallele%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/storie%20parallele/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1157869",
+      "title": "Club Kid",
+      "director": "Jordan Firstman",
+      "duration_min": 122,
+      "poster_url": "https://image.tmdb.org/t/p/w500/bf6WZ3fxnI7wqr3cjHooEAzUrdE.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=51EPh6iX0E0",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Club%20Kid%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/club%20kid/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1585239",
       "detail_url": null,
       "showtimes": [
         {
           "date": "2026-12-14",
-          "time": "16:40",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
-      "title": "Wild Horse Nine",
-      "director": "Martin McDonagh",
-      "duration_min": 117,
-      "poster_url": "https://image.tmdb.org/t/p/w500/og5qagWp4ZqVl28nbBwiBHZprJM.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=djscxQOf8bo",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Wild%20Horse%20Nine%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/wild%20horse%20nine/",
-      "tmdb_url": "https://www.themoviedb.org/movie/891621",
-      "detail_url": null,
-      "showtimes": [
-        {
-          "date": "2026-12-14",
-          "time": "21:00",
+          "time": "20:15",
           "cinema": "Porto Astra",
           "price": null,
           "note": null,
@@ -3004,19 +2951,19 @@
       ]
     },
     {
-      "title": "Club Kid",
-      "director": "Jordan Firstman",
-      "duration_min": 122,
-      "poster_url": "https://image.tmdb.org/t/p/w500/bf6WZ3fxnI7wqr3cjHooEAzUrdE.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=51EPh6iX0E0",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Club%20Kid%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/club%20kid/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1585239",
+      "title": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "duration_min": 117,
+      "poster_url": "https://image.tmdb.org/t/p/w500/og5qagWp4ZqVl28nbBwiBHZprJM.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=djscxQOf8bo",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Wild%20Horse%20Nine%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/wild%20horse%20nine/",
+      "tmdb_url": "https://www.themoviedb.org/movie/891621",
       "detail_url": null,
       "showtimes": [
         {
           "date": "2026-12-14",
-          "time": "20:15",
+          "time": "21:00",
           "cinema": "Porto Astra",
           "price": null,
           "note": null,
@@ -3083,6 +3030,27 @@
         {
           "date": "2026-12-15",
           "time": "17:20",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "Il corsetto",
+      "director": "Louis Clichy",
+      "duration_min": 90,
+      "poster_url": "https://image.tmdb.org/t/p/w500/lPZw3Wi90kehMvcCzSFLgaS7PU2.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=RwqnXCS-SPE",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Il%20corsetto%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/il%20corsetto/",
+      "tmdb_url": "https://www.themoviedb.org/movie/947493",
+      "detail_url": null,
+      "showtimes": [
+        {
+          "date": "2026-12-15",
+          "time": "18:45",
           "cinema": "Porto Astra",
           "price": null,
           "note": null,
@@ -3210,7 +3178,7 @@
       "trailer_search_url": "https://www.youtube.com/results?search_query=You%20Can%20See%20Everything%20trailer",
       "letterboxd_url": "https://letterboxd.com/search/films/you%20can%20see%20everything/",
       "tmdb_url": "https://www.themoviedb.org/movie/1765072",
-      "detail_url": "https://www.movieconnection.it/proiezione/you-can-see-everything-n-fielder-l-oppenheim-usa-2026-174/2026-12-13/",
+      "detail_url": "https://www.movieconnection.it/proiezione/you-can-see-everything-n-fielder-l-oppenheim-usa-2026-174/2026-12-14/",
       "showtimes": [
         {
           "date": "2026-12-14",
@@ -3269,14 +3237,6 @@
           "price": null,
           "note": "V.O.S.",
           "date_uncertain": false
-        },
-        {
-          "date": "2026-12-23",
-          "time": "21:00",
-          "cinema": "Piccolo Teatro",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
         }
       ]
     },
@@ -3297,6 +3257,27 @@
           "cinema": "Lux",
           "price": null,
           "note": null,
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "...Che Dio perdona a tutti",
+      "director": "Pif",
+      "duration_min": 113,
+      "poster_url": "https://image.tmdb.org/t/p/w500/tj7kgHJsIQIu9Ly4tsLLBER76BX.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=3UWOx-Q_q_E",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=...che%20Dio%20perdona%20a%20tutti%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/...che%20dio%20perdona%20a%20tutti/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1508701",
+      "detail_url": "https://www.cinemarex.it/evento?eventName=che_dio_perdona_a_tutti",
+      "showtimes": [
+        {
+          "date": "2026-12-21",
+          "time": "21:00",
+          "cinema": "Cinema Rex",
+          "price": null,
+          "note": "Ingresso libero",
           "date_uncertain": false
         }
       ]
@@ -3326,7 +3307,7 @@
       "title": "Dio ride",
       "director": "Giovanni Veronesi",
       "duration_min": 114,
-      "poster_url": "https://www.esperiapadova.it/data/img/910/locandina-6aab3d488d446d6050246d26d81804de.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/p5cuENoUviYoK6IBHg2FS4oTRGD.jpg",
       "trailer_url": "https://www.youtube.com/watch?v=GyQz-5xlIsc",
       "trailer_search_url": "https://www.youtube.com/results?search_query=Dio%20ride%20trailer",
       "letterboxd_url": "https://letterboxd.com/search/films/dio%20ride/",
@@ -3547,7 +3528,7 @@
       "title": "Minotaur - Nel labirinto del potere",
       "director": "Andrej Zvjagincev",
       "duration_min": 142,
-      "poster_url": "https://www.piccolo-padova.it/wp-content/uploads/minotaur-1-scaled-1-724x1024.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/gMPqcNmJaEmIArwxzvnuPI7H1Ob.jpg",
       "trailer_url": "https://www.youtube.com/watch?v=tNAeYB9yDSo",
       "trailer_search_url": "https://www.youtube.com/results?search_query=Minotaur%20-%20Nel%20labirinto%20del%20potere%20trailer",
       "letterboxd_url": "https://letterboxd.com/search/films/minotaur%20-%20nel%20labirinto%20del%20potere/",
@@ -3560,14 +3541,6 @@
           "cinema": "Cinema Rex",
           "price": null,
           "note": "V.O.S.",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-16",
-          "time": "21:00",
-          "cinema": "Piccolo Teatro",
-          "price": null,
-          "note": null,
           "date_uncertain": false
         }
       ]
@@ -3610,156 +3583,6 @@
           "cinema": "Cinema Rex",
           "price": null,
           "note": "V.O.S.",
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
-      "title": "Apettando il Krampus",
-      "director": null,
-      "duration_min": null,
-      "poster_url": "https://www.esperiapadova.it/data/img/908/aspettando-il-krampus-8e0578a3c4ed6b997d35b8f2706dbd2f.jpg",
-      "trailer_url": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Apettando%20il%20Krampus%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/apettando%20il%20krampus/",
-      "tmdb_url": null,
-      "detail_url": "https://www.esperiapadova.it/Post?postid=908",
-      "showtimes": [
-        {
-          "date": "2026-12-15",
-          "time": "21:00",
-          "cinema": "Cinema Esperia",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
-      "title": "Angelo - Il Principe del Vintage",
-      "director": "Francesca Zerbetto",
-      "duration_min": 105,
-      "poster_url": "https://www.esperiapadova.it/data/img/915/angelo-orizzontale-05b27a8bf5049ee3f2f858f5af0a0262.png",
-      "trailer_url": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Angelo%20-%20Il%20Principe%20del%20Vintage%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/angelo%20-%20il%20principe%20del%20vintage/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1720248",
-      "detail_url": "https://www.esperiapadova.it/Post?postid=915",
-      "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "21:00",
-          "cinema": "Cinema Esperia",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
-      "title": "Ippocrate - Una Scelta D′amore",
-      "director": null,
-      "duration_min": null,
-      "poster_url": "https://www.esperiapadova.it/data/img/907/ippocrate.jpeg",
-      "trailer_url": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Ippocrate%20-%20Una%20Scelta%20D%E2%80%B2amore%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/ippocrate%20-%20una%20scelta%20d%E2%80%B2amore/",
-      "tmdb_url": null,
-      "detail_url": "https://www.esperiapadova.it/Post?postid=907",
-      "showtimes": [
-        {
-          "date": "2026-12-20",
-          "time": "18:00",
-          "cinema": "Cinema Esperia",
-          "price": "13 € (rid. 11 €)",
-          "note": null,
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
-      "title": "Un tranquillo funerale di famiglia",
-      "director": "Massimiliano Bruno",
-      "duration_min": 98,
-      "poster_url": "https://www.piccolo-padova.it/wp-content/uploads/untranquillofuneraledifamiglia-1.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=B1KICaU-WgA",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Un%20tranquillo%20funerale%20di%20famiglia%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/un%20tranquillo%20funerale%20di%20famiglia/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1678120",
-      "detail_url": "https://www.piccolo-padova.it/un-tranquillo-funerale-di-famiglia/",
-      "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "18:00",
-          "cinema": "Piccolo Teatro",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
-      "title": "Fatherland",
-      "director": "Paweł Pawlikowski",
-      "duration_min": 82,
-      "poster_url": "https://www.piccolo-padova.it/wp-content/uploads/fatherland.png",
-      "trailer_url": "https://www.youtube.com/watch?v=OpYxGTTKA0s",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Fatherland%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/fatherland/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1437696",
-      "detail_url": "https://www.piccolo-padova.it/fatherland-vos/",
-      "showtimes": [
-        {
-          "date": "2026-12-20",
-          "time": "21:15",
-          "cinema": "Piccolo Teatro",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
-      "title": "Lucio",
-      "director": "Ambrogio Lo Giudice",
-      "duration_min": null,
-      "poster_url": "https://www.piccolo-padova.it/wp-content/uploads/LOCANDINA-LUCIO-FILM-1-pdf-724x1024.jpg",
-      "trailer_url": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Lucio%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/lucio/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1784603",
-      "detail_url": "https://www.piccolo-padova.it/lucio-dalla-film/",
-      "showtimes": [
-        {
-          "date": "2027-01-18",
-          "time": "17:00",
-          "cinema": "Piccolo Teatro",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-18",
-          "time": "21:15",
-          "cinema": "Piccolo Teatro",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-19",
-          "time": "17:00",
-          "cinema": "Piccolo Teatro",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-19",
-          "time": "21:15",
-          "cinema": "Piccolo Teatro",
-          "price": null,
-          "note": null,
           "date_uncertain": false
         }
       ]

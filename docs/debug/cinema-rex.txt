@@ -42,6 +42,47 @@
    ]
   },
   {
+   "titolo": "Che Dio perdona a tutti",
+   "autore": "Pif",
+   "link_esterno": "",
+   "durata": "113",
+   "descrizione": "Arturo è un agente immobiliare siciliano, solo, goloso e disilluso. La sua vita monotona trova finalmente una scintilla grazie alla sua unica, vera passione: la pasticceria siciliana. È proprio davanti a un vassoio di cannoli che incontra la sua anima gemella, Flora. Lei è tutto ciò che ha sempre sognato: bella, spiritosa e brillante. Come se non bastasse, è anche una pasticcera!  Tuttavia, tra i due si frappone un ostacolo divino: Dio.  Mentre Flora è una cattolica devota e fervente, Arturo ha abbandonato la fede quando era ancora un bambino. Nel disperato tentativo di non perdere la donna dei suoi sogni, decide di "fingere finché non diventa vero", spacciandosi per un uomo dalle profonde convinzioni religiose. Ad accompagnare Arturo in questo caotico viaggio verso la verità, la fede e il cuore di Flora, ci sarà un mentore e amico d'eccezione: Papa Francesco in persona.",
+   "categoria_film": "y",
+   "categoria_teatro": "n",
+   "categoria_musica": "n",
+   "categoria_teatroragazzi": "n",
+   "categoria_kids": "n",
+   "categoria_vos": "n",
+   "categoria_cineforum": "n",
+   "eventi": [
+    {
+     "id_orario_evento": "3247",
+     "inizio": 1797883200000,
+     "id_cinebot": "1238",
+     "tipo_prezzo_1": "Omaggio generico",
+     "valore_prezzo_1": "0",
+     "valore_prevendita_1": "0",
+     "tipo_prezzo_2": "",
+     "valore_prezzo_2": "0",
+     "valore_prevendita_2": "0",
+     "tipo_prezzo_3": "",
+     "valore_prezzo_3": "0",
+     "valore_prevendita_3": "0",
+     "tipo_prezzo_4": "",
+     "valore_prezzo_4": "0",
+     "valore_prevendita_4": "0",
+     "tipo_prezzo_5": "",
+     "valore_prezzo_5": "0",
+     "valore_prevendita_5": "0",
+     "fl_film_vos": "n",
+     "fl_cast": "n",
+     "fl_ospiti_in_sala": "n",
+     "fl_tessera_noi": "n",
+     "cast": "n"
+    }
+   ]
+  },
+  {
    "titolo": "Cleo dalle 5 alle 7",
    "autore": "Agnès Varda",
    "link_esterno": "",
@@ -96,31 +137,6 @@
    "categoria_vos": "n",
    "categoria_cineforum": "n",
    "eventi": [
-    {
-     "id_orario_evento": "3237",
-     "inizio": 1797183000000,
-     "id_cinebot": "1369",
-     "tipo_prezzo_1": "Ridotto generico",
-     "valore_prezzo_1": "6",
-     "valore_prevendita_1": "0.5",
-     "tipo_prezzo_2": "Intero",
-     "valore_prezzo_2": "7",
-     "valore_prevendita_2": "0.5",
-     "tipo_prezzo_3": "",
-     "valore_prezzo_3": "0",
-     "valore_prevendita_3": "0",
-     "tipo_prezzo_4": "",
-     "valore_prezzo_4": "0",
-     "valore_prevendita_4": "0",
-     "tipo_prezzo_5": "",
-     "valore_prezzo_5": "0",
-     "valore_prevendita_5": "0",
-     "fl_film_vos": "n",
-     "fl_cast": "n",
-     "fl_ospiti_in_sala": "n",
-     "fl_tessera_noi": "n",
-     "cast": "n"
-    },
     {
      "id_orario_evento": "3241",
      "inizio": 1797364800000,
@@ -541,31 +557,6 @@
    "categoria_cineforum": "n",
    "eventi": [
     {
-     "id_orario_evento": "3238",
-     "inizio": 1797192000000,
-     "id_cinebot": "1379",
-     "tipo_prezzo_1": "Ridotto generico",
-     "valore_prezzo_1": "6",
-     "valore_prevendita_1": "0.5",
-     "tipo_prezzo_2": "Intero",
-     "valore_prezzo_2": "7",
-     "valore_prevendita_2": "0.5",
-     "tipo_prezzo_3": "",
-     "valore_prezzo_3": "0",
-     "valore_prevendita_3": "0",
-     "tipo_prezzo_4": "",
-     "valore_prezzo_4": "0",
-     "valore_prevendita_4": "0",
-     "tipo_prezzo_5": "",
-     "valore_prezzo_5": "0",
-     "valore_prevendita_5": "0",
-     "fl_film_vos": "n",
-     "fl_cast": "n",
-     "fl_ospiti_in_sala": "n",
-     "fl_tessera_noi": "n",
-     "cast": "n"
-    },
-    {
      "id_orario_evento": "3240",
      "inizio": 1797357600000,
      "id_cinebot": "1379",
@@ -627,7 +618,7 @@
      "valore_prevendita_5": "0",
      "fl_film_vos": "n",
      "fl_cast": "n",
-     "fl_ospiti_in_sala": "n",
+     "fl_ospiti_in_sala": "y",
      "fl_tessera_noi": "n",
      "cast": "n"
     }
@@ -964,7 +955,7 @@
      "valore_prevendita_5": "0",
      "fl_film_vos": "n",
      "fl_cast": "n",
-     "fl_ospiti_in_sala": "n",
+     "fl_ospiti_in_sala": "y",
      "fl_tessera_noi": "n",
      "cast": "n"
     }
@@ -1005,7 +996,7 @@
      "valore_prevendita_5": "0",
      "fl_film_vos": "n",
      "fl_cast": "n",
-     "fl_ospiti_in_sala": "n",
+     "fl_ospiti_in_sala": "y",
      "fl_tessera_noi": "n",
      "cast": "n"
     }
