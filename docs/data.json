@@ -1,673 +1,6 @@
 {
-  "generated_at": "2026-12-16T06:04:05.134605",
+  "generated_at": "2026-12-16T06:05:25.037773",
   "movies": [
-    {
-      "title": "Jumanji: Open World",
-      "director": "Jake Kasdan",
-      "duration_min": 121,
-      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/173213/standard_51908572-52b5-401e-ba03-bb50edb54616.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=j1q8fiYrJ9c",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Jumanji%3A%20Open%20World%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/jumanji%3A%20open%20world/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1260649",
-      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/173213",
-      "showtimes": [
-        {
-          "date": "2026-12-25",
-          "time": "18:00",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-26",
-          "time": "18:00",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-27",
-          "time": "18:00",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-28",
-          "time": "18:00",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-29",
-          "time": "18:00",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-30",
-          "time": "18:00",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
-      "title": "La notte delle fragole",
-      "director": "Alessandro Genovesi",
-      "duration_min": 91,
-      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/169518/standard_3b12bece-952b-47dd-83f3-41183abaa255.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=BaevOlsiAjI",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=La%20notte%20delle%20fragole%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/la%20notte%20delle%20fragole/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1708090",
-      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/169518",
-      "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "10:40",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
-      "title": "Ti presento i Fotter",
-      "director": "John Hamburg",
-      "duration_min": 105,
-      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/169616/standard_8be07e4c-e611-42fc-b51a-9c55ebeade55.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=qtqQVu0ReCY",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Ti%20presento%20i%20Fotter%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/ti%20presento%20i%20fotter/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1400336",
-      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/169616",
-      "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "13:50",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-17",
-          "time": "22:25",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-18",
-          "time": "11:30",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-18",
-          "time": "22:25",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-19",
-          "time": "10:30",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-19",
-          "time": "18:45",
-          "cinema": "Piccolo Teatro",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-19",
-          "time": "20:55",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-19",
-          "time": "21:00",
-          "cinema": "Piccolo Teatro",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-20",
-          "time": "10:30",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-20",
-          "time": "18:45",
-          "cinema": "Piccolo Teatro",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-23",
-          "time": "18:00",
-          "cinema": "Piccolo Teatro",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
-      "title": "Hexe - Il regno delle streghe",
-      "director": "Jason Hand",
-      "duration_min": 103,
-      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/162224/standard_5261409a-0283-4d12-8a55-182bcb5989e4.jpeg",
-      "trailer_url": "https://www.youtube.com/watch?v=_FGDMkwxuHY",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Hexe%20-%20Il%20regno%20delle%20streghe%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/hexe%20-%20il%20regno%20delle%20streghe/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1538497",
-      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/162224",
-      "showtimes": [
-        {
-          "date": "2026-12-17",
-          "time": "10:59",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-17",
-          "time": "17:30",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-18",
-          "time": "10:55",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-18",
-          "time": "17:30",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-19",
-          "time": "12:45",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-19",
-          "time": "14:30",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-20",
-          "time": "11:00",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-20",
-          "time": "12:45",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-20",
-          "time": "14:30",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
-      "title": "Hunger Games - L'alba sulla mietitura",
-      "director": "Francis Lawrence",
-      "duration_min": 159,
-      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/100844/standard_1105ba9d-1c3f-4dd7-9167-3417373bb402.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=JHh7_klJXgk",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Hunger%20Games%20-%20L%27alba%20sulla%20mietitura%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/hunger%20games%20-%20l%27alba%20sulla%20mietitura/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1300968",
-      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/100844",
-      "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "19:00",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-17",
-          "time": "14:15",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-18",
-          "time": "10:45",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-18",
-          "time": "14:15",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-19",
-          "time": "17:40",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-20",
-          "time": "17:40",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
-      "title": "Un'altra notte violenta e silenziosa",
-      "director": "Tommy Wirkola",
-      "duration_min": 110,
-      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/172817/standard_8f8dd148-d696-4ddf-80db-29018f4cb0ee.jpeg",
-      "trailer_url": "https://www.youtube.com/watch?v=Wu8NsD0eMRg",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Un%27altra%20notte%20violenta%20e%20silenziosa%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/un%27altra%20notte%20violenta%20e%20silenziosa/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1078446",
-      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/172817",
-      "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "00:40",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-16",
-          "time": "23:05",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
-      "title": "Scrooge e gli spiriti del Natale",
-      "director": "Ti West",
-      "duration_min": 118,
-      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/162686/standard_8c3b6e03-be2c-445f-b5f2-be2fc8c1cb71.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=FATCofGu-6k",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Scrooge%20e%20gli%20spiriti%20del%20Natale%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/scrooge%20e%20gli%20spiriti%20del%20natale/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1567605",
-      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/162686",
-      "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "00:25",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-17",
-          "time": "19:55",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-18",
-          "time": "19:55",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-19",
-          "time": "10:30",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-19",
-          "time": "15:10",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-20",
-          "time": "10:30",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-20",
-          "time": "15:10",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
-      "title": "Il re dei re - La più grande storia mai raccontata",
-      "director": "Seong Ho Jang",
-      "duration_min": 102,
-      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/165953/standard_0bb89690-ea38-4d45-b1c0-0025cea0051f.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=uZpD3oRJIZY",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Il%20re%20dei%20re%20-%20La%20pi%C3%B9%20grande%20storia%20mai%20raccontata%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/il%20re%20dei%20re%20-%20la%20pi%C3%B9%20grande%20storia%20mai%20raccontata/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1181107",
-      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/165953",
-      "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "16:15",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
-      "title": "Shrek – 25TH Anniversary",
-      "director": "A. Adamson, V. Jenson",
-      "duration_min": null,
-      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/166712/standard_f39be7c0-88d8-46a6-a73a-5445dbf1b0ed.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=pO1iLXRGaZY",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=SHREK%20%E2%80%93%2025TH%20ANNIVERSARY%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/shrek%20%E2%80%93%2025th%20anniversary/",
-      "tmdb_url": null,
-      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/166712",
-      "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "18:35",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
-      "title": "Werwulf",
-      "director": "Robert Eggers",
-      "duration_min": 120,
-      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/174269/standard_f05a7ef6-e85f-41ba-a2f4-e0ac5a2cfef6.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=fjmWhgB4ZFk",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Werwulf%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/werwulf/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1421903",
-      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/174269",
-      "showtimes": [
-        {
-          "date": "2027-01-01",
-          "time": "21:30",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-02",
-          "time": "21:30",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-03",
-          "time": "21:30",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-04",
-          "time": "21:30",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-05",
-          "time": "21:30",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-06",
-          "time": "21:30",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
-      "title": "Buddy",
-      "director": "Casper Kelly",
-      "duration_min": 96,
-      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/169585/standard_5dafea85-2c6a-4bed-a9a1-2e5f37bb87c3.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=zVXAcqzZFy8",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Buddy%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/buddy/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1514026",
-      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/169585",
-      "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "00:30",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-16",
-          "time": "23:20",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
-      "title": "Bts World Tour 'Arirang' in Jakarta: Live Viewing",
-      "director": "Ha Jung Jae",
-      "duration_min": null,
-      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/168857/standard_188876a1-a733-4669-a91c-d5f80ffef4a6.jpg",
-      "trailer_url": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=BTS%20WORLD%20TOUR%20%27ARIRANG%27%20IN%20JAKARTA%3A%20LIVE%20VIEWING%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/bts%20world%20tour%20%27arirang%27%20in%20jakarta%3A%20live%20viewing/",
-      "tmdb_url": null,
-      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/168857",
-      "showtimes": [
-        {
-          "date": "2026-12-29",
-          "time": "12:45",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
-      "title": "Novembre 1963 - L'assassinio di J.F. Kennedy",
-      "director": "Roland Joffé",
-      "duration_min": 107,
-      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/172818/standard_b1a501cd-7aa9-43a5-ba42-b8034e16dcde.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=e2LvB9kOlEI",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Novembre%201963%20-%20L%E2%80%99assassinio%20di%20J.F.%20Kennedy%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/novembre%201963%20-%20l%27assassinio%20di%20j.f.%20kennedy/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1287520",
-      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/172818",
-      "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "10:55",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
-      "title": "Rocky sono io",
-      "director": "Peter Farrelly",
-      "duration_min": 128,
-      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/172157/standard_663534e5-ce19-4fee-a803-345e92e88b94.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=Z9LyVOPt9iM",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Rocky%20sono%20io%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/rocky%20sono%20io/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1286656",
-      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/172157",
-      "showtimes": [
-        {
-          "date": "2026-12-31",
-          "time": "15:00",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-31",
-          "time": "17:40",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-31",
-          "time": "20:20",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
-      "title": "Se domani non torno",
-      "director": "Paola Randi",
-      "duration_min": 106,
-      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/154172/standard_c8327e1f-43f6-4cb2-9045-d21254e84262.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=M4T73uO9VxQ",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Se%20domani%20non%20torno%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/se%20domani%20non%20torno/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1583853",
-      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/154172",
-      "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "11:10",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-16",
-          "time": "16:50",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        }
-      ]
-    },
     {
       "title": "Avengers: Doomsday",
       "director": "Joe Russo, Anthony Russo",
@@ -679,14 +12,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1003596",
       "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/100779",
       "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "00:01",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
         {
           "date": "2026-12-16",
           "time": "10:30",
@@ -1225,6 +550,14 @@
         },
         {
           "date": "2026-12-18",
+          "time": "17:30",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-18",
           "time": "17:45",
           "cinema": "Cineplex (Due Carrare)",
           "price": null,
@@ -1774,6 +1107,638 @@
           "price": null,
           "note": null,
           "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "10:30",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "10:45",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "11:00",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "11:45",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "12:15",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "13:00",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "14:15",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "14:20",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "15:00",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "15:15",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "15:45",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "16:20",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "17:00",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "17:35",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "17:45",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "17:45",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "18:20",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "18:35",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "19:15",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "20:00",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "20:30",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "21:00",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "21:00",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "21:15",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "21:40",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "21:55",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "22:35",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "10:30",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "10:45",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "11:00",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "11:45",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "12:15",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "13:00",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "14:15",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "14:20",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "15:00",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "15:15",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "15:45",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "16:20",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "17:00",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "17:35",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "17:45",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "17:45",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "18:20",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "18:35",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "19:15",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "20:00",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "20:30",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "21:00",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "21:00",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "21:15",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "21:40",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "21:55",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "22:35",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "10:30",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "10:45",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "11:00",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "11:45",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "12:15",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "13:00",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "14:15",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "14:20",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "15:15",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "15:45",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "15:55",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "16:20",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "17:00",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "17:30",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "17:35",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "17:45",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "18:35",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "19:15",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "20:00",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "20:30",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "21:00",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "21:00",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "21:15",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "21:55",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "22:35",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
         }
       ]
     },
@@ -1781,12 +1746,12 @@
       "title": "Dune - Parte tre",
       "director": "Denis Villeneuve",
       "duration_min": 150,
-      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/136517/standard_a3a8927a-422b-4406-b162-76f1646093c3.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=BlAyKxScwyk",
+      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/155327/standard_05356686-9b4b-41ca-94e9-ff65739504dc.jpeg",
+      "trailer_url": "https://www.youtube.com/watch?v=hqO8w77vMpE",
       "trailer_search_url": "https://www.youtube.com/results?search_query=Dune%20-%20Parte%20tre%20trailer",
       "letterboxd_url": "https://letterboxd.com/search/films/dune%20-%20parte%20tre/",
       "tmdb_url": "https://www.themoviedb.org/movie/1170608",
-      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/136517",
+      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/155327",
       "showtimes": [
         {
           "date": "2026-12-16",
@@ -2046,6 +2011,22 @@
         },
         {
           "date": "2026-12-18",
+          "time": "16:15",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-18",
+          "time": "17:15",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-18",
           "time": "17:20",
           "cinema": "Cineplex (Due Carrare)",
           "price": null,
@@ -2064,6 +2045,14 @@
           "date": "2026-12-18",
           "time": "20:10",
           "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-18",
+          "time": "20:15",
+          "cinema": "Porto Astra",
           "price": null,
           "note": null,
           "date_uncertain": false
@@ -2110,6 +2099,14 @@
         },
         {
           "date": "2026-12-19",
+          "time": "15:15",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-19",
           "time": "15:30",
           "cinema": "Cineplex (Due Carrare)",
           "price": null,
@@ -2126,6 +2123,14 @@
         },
         {
           "date": "2026-12-19",
+          "time": "18:15",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-19",
           "time": "18:30",
           "cinema": "Cineplex (Due Carrare)",
           "price": null,
@@ -2136,6 +2141,14 @@
           "date": "2026-12-19",
           "time": "20:10",
           "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-19",
+          "time": "20:50",
+          "cinema": "Porto Astra",
           "price": null,
           "note": null,
           "date_uncertain": false
@@ -2182,6 +2195,14 @@
         },
         {
           "date": "2026-12-20",
+          "time": "14:30",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
           "time": "15:30",
           "cinema": "Cineplex (Due Carrare)",
           "price": null,
@@ -2192,6 +2213,14 @@
           "date": "2026-12-20",
           "time": "17:20",
           "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
+          "time": "17:30",
+          "cinema": "Porto Astra",
           "price": null,
           "note": null,
           "date_uncertain": false
@@ -2214,28 +2243,849 @@
         },
         {
           "date": "2026-12-20",
+          "time": "20:50",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
           "time": "21:30",
           "cinema": "Cineplex (Due Carrare)",
           "price": null,
           "note": null,
           "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "10:45",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "11:05",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "14:05",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "14:30",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "17:15",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "17:20",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "17:30",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "20:20",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "20:30",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "20:45",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "10:45",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "11:05",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "14:05",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "14:30",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "17:15",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "17:20",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "17:30",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "20:20",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "20:30",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "20:45",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "10:45",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "11:05",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "14:05",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "14:30",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "16:15",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "17:15",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "17:30",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "20:30",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "20:45",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
         }
       ]
     },
     {
-      "title": "Spider-Man: Brand New Day",
-      "director": "D.D. Cretton",
-      "duration_min": 144,
-      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/168164/standard_90950b7d-3622-4f2e-abcb-8551d6a127e4.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=CIc5RY4quRI",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Spider-Man%3A%20Brand%20New%20Day%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/spider-man%3A%20brand%20new%20day/",
-      "tmdb_url": "https://www.themoviedb.org/movie/969681",
-      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/168164",
+      "title": "Nella gioia e nel dolore",
+      "director": "Ferzan özpetek",
+      "duration_min": 136,
+      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/178229/standard_75a9c7cc-2f2e-4363-bb27-171250822104.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=McvUAvR4bbg",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Nella%20gioia%20e%20nel%20dolore%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/nella%20gioia%20e%20nel%20dolore/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1632174",
+      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/178229",
       "showtimes": [
         {
-          "date": "2026-12-16",
-          "time": "00:15",
+          "date": "2026-12-17",
+          "time": "11:10",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-17",
+          "time": "16:30",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-17",
+          "time": "16:45",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-17",
+          "time": "17:00",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-17",
+          "time": "19:20",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-17",
+          "time": "19:45",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-17",
+          "time": "20:15",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-17",
+          "time": "22:10",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-17",
+          "time": "22:25",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-18",
+          "time": "16:30",
+          "cinema": "Multiastra",
+          "price": "4,50 €",
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-18",
+          "time": "16:45",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-18",
+          "time": "17:30",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-18",
+          "time": "19:20",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-18",
+          "time": "19:45",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-18",
+          "time": "20:00",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-18",
+          "time": "22:10",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-18",
+          "time": "22:25",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-19",
+          "time": "15:15",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-19",
+          "time": "16:45",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-19",
+          "time": "16:55",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-19",
+          "time": "17:10",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-19",
+          "time": "19:45",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-19",
+          "time": "19:45",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-19",
+          "time": "20:00",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-19",
+          "time": "22:25",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-19",
+          "time": "22:35",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
+          "time": "10:40",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
+          "time": "10:45",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
+          "time": "15:10",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
+          "time": "15:15",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
+          "time": "15:15",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
+          "time": "16:55",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
+          "time": "17:10",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
+          "time": "17:20",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
+          "time": "18:15",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
+          "time": "19:30",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
+          "time": "19:45",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
+          "time": "20:00",
+          "cinema": "Multiastra",
+          "price": "5,50 €",
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
+          "time": "20:40",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
+          "time": "21:45",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
+          "time": "22:35",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "10:50",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "16:20",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "16:50",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "19:15",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "20:00",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "20:00",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "22:10",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "10:50",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "16:20",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "16:50",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "17:15",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "19:15",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "20:00",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "20:00",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "22:10",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "10:50",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "16:20",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "16:45",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "17:00",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "19:15",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "19:45",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "20:00",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "22:10",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "22:20",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "22:25",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "Jumanji: Open World",
+      "director": "Jake Kasdan",
+      "duration_min": 121,
+      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/173213/standard_51908572-52b5-401e-ba03-bb50edb54616.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=j1q8fiYrJ9c",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Jumanji%3A%20Open%20World%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/jumanji%3A%20open%20world/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1260649",
+      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/173213",
+      "showtimes": [
+        {
+          "date": "2026-12-25",
+          "time": "18:00",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-26",
+          "time": "18:00",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-27",
+          "time": "18:00",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-28",
+          "time": "18:00",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-29",
+          "time": "18:00",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-30",
+          "time": "18:00",
           "cinema": "Cineplex (Due Carrare)",
           "price": null,
           "note": null,
@@ -2244,19 +3094,112 @@
       ]
     },
     {
-      "title": "Il grande Giaffa",
-      "director": "Marco Santi",
-      "duration_min": 100,
-      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/175721/standard_b80154bf-7f58-474a-b720-94436c58333a.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=3nMzqRT8c70",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Il%20grande%20Giaffa%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/il%20grande%20giaffa/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1620872",
-      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/175721",
+      "title": "Salute",
+      "director": "Riccardo Milani",
+      "duration_min": 119,
+      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/178263/standard_54a0cf56-f1e2-4677-84b4-326c0b8aedd5.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=bRp3Zu8dhA4",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Salute%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/salute/",
+      "tmdb_url": "https://www.themoviedb.org/movie/10467",
+      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/178263",
+      "showtimes": [
+        {
+          "date": "2026-12-23",
+          "time": "19:30",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": "CAST IN SALA!",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "20:15",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "Hunger Games - L'alba sulla mietitura",
+      "director": "Francis Lawrence",
+      "duration_min": 159,
+      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/100844/standard_1105ba9d-1c3f-4dd7-9167-3417373bb402.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=JHh7_klJXgk",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Hunger%20Games%20-%20L%27alba%20sulla%20mietitura%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/hunger%20games%20-%20l%27alba%20sulla%20mietitura/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1300968",
+      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/100844",
       "showtimes": [
         {
           "date": "2026-12-16",
-          "time": "13:40",
+          "time": "19:00",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-17",
+          "time": "14:15",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-18",
+          "time": "10:45",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-18",
+          "time": "14:15",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-19",
+          "time": "17:40",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
+          "time": "17:40",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "14:35",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "14:35",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "14:35",
           "cinema": "Cineplex (Due Carrare)",
           "price": null,
           "note": null,
@@ -2298,23 +3241,71 @@
           "price": null,
           "note": null,
           "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "20:30",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "22:45",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "20:30",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "22:45",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "20:30",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "22:45",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
         }
       ]
     },
     {
-      "title": "Nella gioia e nel dolore",
-      "director": "Ferzan özpetek",
-      "duration_min": 136,
-      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/178229/standard_9febe390-1b04-4322-b9b5-c229d4a7f0a6.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=McvUAvR4bbg",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Nella%20gioia%20e%20nel%20dolore%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/nella%20gioia%20e%20nel%20dolore/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1632174",
-      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/178229",
+      "title": "Hexe - Il regno delle streghe",
+      "director": "Jason Hand",
+      "duration_min": 103,
+      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/162224/standard_5261409a-0283-4d12-8a55-182bcb5989e4.jpeg",
+      "trailer_url": "https://www.youtube.com/watch?v=_FGDMkwxuHY",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Hexe%20-%20Il%20regno%20delle%20streghe%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/hexe%20-%20il%20regno%20delle%20streghe/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1538497",
+      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/162224",
       "showtimes": [
         {
           "date": "2026-12-17",
-          "time": "11:10",
+          "time": "10:59",
           "cinema": "Cineplex (Due Carrare)",
           "price": null,
           "note": null,
@@ -2322,48 +3313,16 @@
         },
         {
           "date": "2026-12-17",
-          "time": "16:30",
+          "time": "17:30",
           "cinema": "Cineplex (Due Carrare)",
           "price": null,
           "note": null,
           "date_uncertain": false
         },
         {
-          "date": "2026-12-17",
-          "time": "16:45",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-17",
-          "time": "19:20",
+          "date": "2026-12-18",
+          "time": "10:55",
           "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-17",
-          "time": "19:45",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-17",
-          "time": "22:10",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-17",
-          "time": "22:25",
-          "cinema": "Porto Astra",
           "price": null,
           "note": null,
           "date_uncertain": false
@@ -2377,16 +3336,8 @@
           "date_uncertain": false
         },
         {
-          "date": "2026-12-18",
-          "time": "19:20",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-18",
-          "time": "22:10",
+          "date": "2026-12-19",
+          "time": "12:45",
           "cinema": "Cineplex (Due Carrare)",
           "price": null,
           "note": null,
@@ -2394,7 +3345,7 @@
         },
         {
           "date": "2026-12-19",
-          "time": "16:55",
+          "time": "14:30",
           "cinema": "Cineplex (Due Carrare)",
           "price": null,
           "note": null,
@@ -2402,15 +3353,15 @@
         },
         {
           "date": "2026-12-19",
-          "time": "19:45",
-          "cinema": "Cineplex (Due Carrare)",
+          "time": "14:40",
+          "cinema": "Porto Astra",
           "price": null,
           "note": null,
           "date_uncertain": false
         },
         {
-          "date": "2026-12-19",
-          "time": "22:35",
+          "date": "2026-12-20",
+          "time": "11:00",
           "cinema": "Cineplex (Due Carrare)",
           "price": null,
           "note": null,
@@ -2418,7 +3369,15 @@
         },
         {
           "date": "2026-12-20",
-          "time": "16:55",
+          "time": "11:00",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
+          "time": "12:45",
           "cinema": "Cineplex (Due Carrare)",
           "price": null,
           "note": null,
@@ -2426,7 +3385,7 @@
         },
         {
           "date": "2026-12-20",
-          "time": "19:45",
+          "time": "14:30",
           "cinema": "Cineplex (Due Carrare)",
           "price": null,
           "note": null,
@@ -2434,7 +3393,55 @@
         },
         {
           "date": "2026-12-20",
-          "time": "22:35",
+          "time": "14:40",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "17:10",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "18:00",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "17:10",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "18:00",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "17:10",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "18:00",
           "cinema": "Cineplex (Due Carrare)",
           "price": null,
           "note": null,
@@ -2443,22 +3450,663 @@
       ]
     },
     {
-      "title": "Salute!",
-      "director": "Riccardo Milani",
-      "duration_min": 119,
-      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/178263/standard_54a0cf56-f1e2-4677-84b4-326c0b8aedd5.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=bRp3Zu8dhA4",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=SALUTE%21%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/salute%21/",
-      "tmdb_url": "https://www.themoviedb.org/movie/10467",
-      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/178263",
+      "title": "Scrooge e gli spiriti del Natale",
+      "director": "Ti West",
+      "duration_min": 118,
+      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/162686/standard_8c3b6e03-be2c-445f-b5f2-be2fc8c1cb71.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=FATCofGu-6k",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Scrooge%20e%20gli%20spiriti%20del%20Natale%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/scrooge%20e%20gli%20spiriti%20del%20natale/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1567605",
+      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/162686",
       "showtimes": [
         {
-          "date": "2026-12-23",
-          "time": "19:30",
+          "date": "2026-12-17",
+          "time": "19:55",
           "cinema": "Cineplex (Due Carrare)",
           "price": null,
-          "note": "CAST IN SALA!",
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-18",
+          "time": "19:55",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-19",
+          "time": "10:30",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-19",
+          "time": "15:10",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
+          "time": "10:30",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
+          "time": "15:10",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "19:40",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "19:40",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "19:40",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "Ti presento i Fotter",
+      "director": "John Hamburg",
+      "duration_min": 105,
+      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/169616/standard_8be07e4c-e611-42fc-b51a-9c55ebeade55.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=qtqQVu0ReCY",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Ti%20presento%20i%20Fotter%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/ti%20presento%20i%20fotter/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1400336",
+      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/169616",
+      "showtimes": [
+        {
+          "date": "2026-12-16",
+          "time": "13:50",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-17",
+          "time": "22:25",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-18",
+          "time": "11:30",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-18",
+          "time": "22:25",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-19",
+          "time": "10:30",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-19",
+          "time": "18:45",
+          "cinema": "Piccolo Teatro",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-19",
+          "time": "20:55",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-19",
+          "time": "21:00",
+          "cinema": "Piccolo Teatro",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
+          "time": "10:30",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
+          "time": "18:45",
+          "cinema": "Piccolo Teatro",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "11:30",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "13:50",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "22:15",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "11:30",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "11:30",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "18:00",
+          "cinema": "Piccolo Teatro",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "Un'altra notte violenta e silenziosa",
+      "director": "Tommy Wirkola",
+      "duration_min": 110,
+      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/172817/standard_8f8dd148-d696-4ddf-80db-29018f4cb0ee.jpeg",
+      "trailer_url": "https://www.youtube.com/watch?v=Wu8NsD0eMRg",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Un%27altra%20notte%20violenta%20e%20silenziosa%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/un%27altra%20notte%20violenta%20e%20silenziosa/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1078446",
+      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/172817",
+      "showtimes": [
+        {
+          "date": "2026-12-16",
+          "time": "23:15",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "Il grande Giaffa",
+      "director": "Marco Santi",
+      "duration_min": 100,
+      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/175721/standard_b80154bf-7f58-474a-b720-94436c58333a.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=3nMzqRT8c70",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Il%20grande%20Giaffa%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/il%20grande%20giaffa/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1620872",
+      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/175721",
+      "showtimes": [
+        {
+          "date": "2026-12-16",
+          "time": "13:40",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "Werwulf",
+      "director": "Robert Eggers",
+      "duration_min": 120,
+      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/174269/standard_f05a7ef6-e85f-41ba-a2f4-e0ac5a2cfef6.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=fjmWhgB4ZFk",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Werwulf%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/werwulf/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1421903",
+      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/174269",
+      "showtimes": [
+        {
+          "date": "2027-01-01",
+          "time": "21:30",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2027-01-02",
+          "time": "21:30",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2027-01-03",
+          "time": "21:30",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2027-01-04",
+          "time": "21:30",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2027-01-05",
+          "time": "21:30",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2027-01-06",
+          "time": "21:30",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "Bts World Tour 'Arirang' in Jakarta: Live Viewing",
+      "director": "Ha Jung Jae",
+      "duration_min": null,
+      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/168857/standard_188876a1-a733-4669-a91c-d5f80ffef4a6.jpg",
+      "trailer_url": null,
+      "trailer_search_url": "https://www.youtube.com/results?search_query=BTS%20WORLD%20TOUR%20%27ARIRANG%27%20IN%20JAKARTA%3A%20LIVE%20VIEWING%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/bts%20world%20tour%20%27arirang%27%20in%20jakarta%3A%20live%20viewing/",
+      "tmdb_url": null,
+      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/168857",
+      "showtimes": [
+        {
+          "date": "2026-12-29",
+          "time": "12:45",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "Rocky sono io",
+      "director": "Peter Farrelly",
+      "duration_min": 128,
+      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/172157/standard_663534e5-ce19-4fee-a803-345e92e88b94.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=Z9LyVOPt9iM",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Rocky%20sono%20io%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/rocky%20sono%20io/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1286656",
+      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/172157",
+      "showtimes": [
+        {
+          "date": "2026-12-31",
+          "time": "15:00",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-31",
+          "time": "17:40",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-31",
+          "time": "20:20",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "Il re dei re - La più grande storia mai raccontata",
+      "director": "Seong Ho Jang",
+      "duration_min": 102,
+      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/165953/standard_0bb89690-ea38-4d45-b1c0-0025cea0051f.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=uZpD3oRJIZY",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Il%20re%20dei%20re%20-%20La%20pi%C3%B9%20grande%20storia%20mai%20raccontata%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/il%20re%20dei%20re%20-%20la%20pi%C3%B9%20grande%20storia%20mai%20raccontata/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1181107",
+      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/165953",
+      "showtimes": [
+        {
+          "date": "2026-12-16",
+          "time": "16:15",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "Buddy",
+      "director": "Casper Kelly",
+      "duration_min": 96,
+      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/169585/standard_5dafea85-2c6a-4bed-a9a1-2e5f37bb87c3.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=zVXAcqzZFy8",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Buddy%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/buddy/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1514026",
+      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/169585",
+      "showtimes": [
+        {
+          "date": "2026-12-16",
+          "time": "23:20",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "Novembre 1963 - L'assassinio di J.F. Kennedy",
+      "director": "Roland Joffé",
+      "duration_min": 107,
+      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/172818/standard_b1a501cd-7aa9-43a5-ba42-b8034e16dcde.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=e2LvB9kOlEI",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Novembre%201963%20-%20L%E2%80%99assassinio%20di%20J.F.%20Kennedy%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/novembre%201963%20-%20l%27assassinio%20di%20j.f.%20kennedy/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1287520",
+      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/172818",
+      "showtimes": [
+        {
+          "date": "2026-12-16",
+          "time": "10:55",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "La notte delle fragole",
+      "director": "Alessandro Genovesi",
+      "duration_min": 91,
+      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/169518/standard_3b12bece-952b-47dd-83f3-41183abaa255.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=BaevOlsiAjI",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=La%20notte%20delle%20fragole%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/la%20notte%20delle%20fragole/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1708090",
+      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/169518",
+      "showtimes": [
+        {
+          "date": "2026-12-16",
+          "time": "10:40",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-19",
+          "time": "21:00",
+          "cinema": "Cinema Esperia",
+          "price": "6 € (rid. 5 €)",
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
+          "time": "21:00",
+          "cinema": "Cinema Esperia",
+          "price": "6 € (rid. 5 €)",
+          "note": null,
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "Shrek – 25TH Anniversary",
+      "director": "A. Adamson, V. Jenson",
+      "duration_min": null,
+      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/166712/standard_f39be7c0-88d8-46a6-a73a-5445dbf1b0ed.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=pO1iLXRGaZY",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=SHREK%20%E2%80%93%2025TH%20ANNIVERSARY%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/shrek%20%E2%80%93%2025th%20anniversary/",
+      "tmdb_url": null,
+      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/166712",
+      "showtimes": [
+        {
+          "date": "2026-12-16",
+          "time": "18:35",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "Se domani non torno",
+      "director": "Paola Randi",
+      "duration_min": 107,
+      "poster_url": "https://cdn.18tickets.net/impero/uploads/film/playbill/154172/standard_c8327e1f-43f6-4cb2-9045-d21254e84262.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=M4T73uO9VxQ",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Se%20domani%20non%20torno%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/se%20domani%20non%20torno/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1583853",
+      "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/154172",
+      "showtimes": [
+        {
+          "date": "2026-12-16",
+          "time": "11:10",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-16",
+          "time": "16:50",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-18",
+          "time": "20:30",
+          "cinema": "Lux",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
+          "time": "15:30",
+          "cinema": "Lux",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "I Swear - È più forte di me",
+      "director": "Kirk Jones",
+      "duration_min": 121,
+      "poster_url": "https://image.tmdb.org/t/p/w500/aEIT9GFMGYytuUFCiVSv21OhkWk.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=-6FO0xApovs",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=I%20Swear%20-%20%C3%88%20pi%C3%B9%20forte%20di%20me%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/i%20swear%20-%20%C3%A8%20pi%C3%B9%20forte%20di%20me/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1317149",
+      "detail_url": null,
+      "showtimes": [
+        {
+          "date": "2026-12-16",
+          "time": "17:00",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-16",
+          "time": "20:30",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": "V.O.S",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-17",
+          "time": "17:15",
+          "cinema": "Multiastra",
+          "price": "4,50 €",
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-18",
+          "time": "16:00",
+          "cinema": "Multiastra",
+          "price": "4,50 €",
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-18",
+          "time": "20:15",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-19",
+          "time": "17:45",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-19",
+          "time": "20:15",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
+          "time": "17:45",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
+          "time": "20:15",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": "V.O.S",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "20:15",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": "V.O.S",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "17:15",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "20:15",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": "V.O.S",
           "date_uncertain": false
         }
       ]
@@ -2516,9 +4164,25 @@
         },
         {
           "date": "2026-12-17",
-          "time": "17:15",
+          "time": "17:10",
           "cinema": "Porto Astra",
           "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-17",
+          "time": "17:20",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-17",
+          "time": "17:30",
+          "cinema": "Multiastra",
+          "price": "4,50 €",
           "note": null,
           "date_uncertain": false
         },
@@ -2542,6 +4206,302 @@
           "date": "2026-12-17",
           "time": "21:15",
           "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-18",
+          "time": "16:15",
+          "cinema": "Multiastra",
+          "price": "4,50 €",
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-18",
+          "time": "17:15",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-18",
+          "time": "17:20",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-18",
+          "time": "18:15",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-18",
+          "time": "20:00",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-18",
+          "time": "20:10",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-18",
+          "time": "20:30",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-18",
+          "time": "22:10",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-18",
+          "time": "22:20",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-19",
+          "time": "14:55",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-19",
+          "time": "15:00",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-19",
+          "time": "15:10",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-19",
+          "time": "17:10",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-19",
+          "time": "17:20",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-19",
+          "time": "18:00",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-19",
+          "time": "20:00",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-19",
+          "time": "20:10",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-19",
+          "time": "20:30",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-19",
+          "time": "22:10",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-19",
+          "time": "22:20",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
+          "time": "10:50",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
+          "time": "14:35",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
+          "time": "15:00",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
+          "time": "16:50",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
+          "time": "18:00",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
+          "time": "19:00",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
+          "time": "20:30",
+          "cinema": "Multiastra",
+          "price": "5,50 €",
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
+          "time": "21:20",
+          "cinema": "Porto Astra",
+          "price": "6,50 €",
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "17:10",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "20:10",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "20:30",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "17:30",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "20:15",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "17:15",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "17:30",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "20:10",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "20:30",
+          "cinema": "Multiastra",
           "price": null,
           "note": null,
           "date_uncertain": false
@@ -2574,22 +4534,46 @@
           "price": null,
           "note": null,
           "date_uncertain": false
+        },
+        {
+          "date": "2026-12-18",
+          "time": "18:10",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-19",
+          "time": "15:30",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
+          "time": "15:30",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
         }
       ]
     },
     {
-      "title": "I Swear - È più forte di me",
-      "director": "Kirk Jones",
-      "duration_min": 121,
-      "poster_url": "https://image.tmdb.org/t/p/w500/aEIT9GFMGYytuUFCiVSv21OhkWk.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=-6FO0xApovs",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=I%20Swear%20-%20%C3%88%20pi%C3%B9%20forte%20di%20me%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/i%20swear%20-%20%C3%A8%20pi%C3%B9%20forte%20di%20me/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1317149",
+      "title": "Scrooge E Gli Spiriti Del Nataleingresso A 4,00 €",
+      "director": null,
+      "duration_min": null,
+      "poster_url": null,
+      "trailer_url": null,
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Scrooge%20E%20Gli%20Spiriti%20Del%20Nataleingresso%20A%204%2C00%20%E2%82%AC%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/scrooge%20e%20gli%20spiriti%20del%20nataleingresso%20a%204%2C00%20%E2%82%AC/",
+      "tmdb_url": null,
       "detail_url": null,
       "showtimes": [
         {
-          "date": "2026-12-16",
+          "date": "2026-12-22",
           "time": "17:00",
           "cinema": "Multiastra",
           "price": null,
@@ -2597,7 +4581,7 @@
           "date_uncertain": false
         },
         {
-          "date": "2026-12-16",
+          "date": "2026-12-22",
           "time": "20:30",
           "cinema": "Multiastra",
           "price": null,
@@ -2677,6 +4661,155 @@
           "price": null,
           "note": "V.O.S",
           "date_uncertain": false
+        },
+        {
+          "date": "2026-12-18",
+          "time": "19:15",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-18",
+          "time": "22:15",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-19",
+          "time": "17:45",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-19",
+          "time": "21:15",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
+          "time": "17:45",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
+          "time": "21:15",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "17:30",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-21",
+          "time": "20:15",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "17:30",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "20:15",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "19:00",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "22:00",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "Fjord",
+      "director": "Cristian Mungiu",
+      "duration_min": 147,
+      "poster_url": "https://image.tmdb.org/t/p/w500/e6qR7qbqxe66vh2ONZ8d5pCphA6.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=4L8XzvLxyuY",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Fjord%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/fjord/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1401459",
+      "detail_url": null,
+      "showtimes": [
+        {
+          "date": "2026-12-19",
+          "time": "14:50",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
+          "time": "10:30",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
+          "time": "14:50",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "17:10",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "20:10",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
         }
       ]
     },
@@ -2697,6 +4830,38 @@
           "cinema": "Lux",
           "price": null,
           "note": "V.O.S.",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-18",
+          "time": "21:00",
+          "cinema": "Cinema Esperia",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
+          "time": "21:00",
+          "cinema": "Cinema Rex",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "21:00",
+          "cinema": "Cinema Rex",
+          "price": "4€",
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "21:00",
+          "cinema": "Cinema Esperia",
+          "price": null,
+          "note": null,
           "date_uncertain": false
         },
         {
@@ -2726,6 +4891,143 @@
           "cinema": "Lux",
           "price": null,
           "note": null,
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "Alice nel Paese dei Coloni",
+      "director": "Yanis Mhamdi",
+      "duration_min": 105,
+      "poster_url": "https://www.movieconnection.it/wp-content/uploads/2026/11/alice-nel-paese-dei-coloni-poster.jpg",
+      "trailer_url": null,
+      "trailer_search_url": "https://www.youtube.com/results?search_query=ALICE%20NEL%20PAESE%20DEI%20COLONI%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/alice%20nel%20paese%20dei%20coloni/",
+      "tmdb_url": null,
+      "detail_url": "https://www.movieconnection.it/proiezione/alice-nel-paese-dei-coloni-yanis-mhamdi-francia-2026-105-vos/",
+      "showtimes": [
+        {
+          "date": "2026-12-18",
+          "time": "18:15",
+          "cinema": "Lux",
+          "price": null,
+          "note": "V.O.S.",
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "Club Kid",
+      "director": "Jordan Firstman",
+      "duration_min": 121,
+      "poster_url": "https://www.movieconnection.it/wp-content/uploads/2026/12/club-kid-poster.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=51EPh6iX0E0",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Club%20Kid%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/club%20kid/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1585239",
+      "detail_url": "https://www.movieconnection.it/proiezione/club-kid-jordan-firstman-usa-2026-121/2026-12-19/",
+      "showtimes": [
+        {
+          "date": "2026-12-19",
+          "time": "15:15",
+          "cinema": "Lux",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
+          "time": "20:30",
+          "cinema": "Lux",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "18:00",
+          "cinema": "Lux",
+          "price": null,
+          "note": "V.O.S.",
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "L'essere amato",
+      "director": "Rodrigo Sorogoyen",
+      "duration_min": 135,
+      "poster_url": "https://www.movieconnection.it/wp-content/uploads/2026/11/lessere-amato-poster.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=WzXOP2Ta848",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=L%27essere%20amato%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/l%27essere%20amato/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1074074",
+      "detail_url": "https://www.movieconnection.it/proiezione/lessere-amato-rodrigo-sorogoyen-spagna-2026-135-3/2026-12-19/",
+      "showtimes": [
+        {
+          "date": "2026-12-19",
+          "time": "17:45",
+          "cinema": "Lux",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "Storie parallele",
+      "director": "Asghar Farhadi",
+      "duration_min": 139,
+      "poster_url": "https://www.movieconnection.it/wp-content/uploads/2026/12/storie-parallele-poster.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=iSvWJaFBFIM",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Storie%20parallele%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/storie%20parallele/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1157869",
+      "detail_url": "https://www.movieconnection.it/proiezione/storie-parallele-asghar-farhadi-francia-italia-belgio-2026-139/2026-12-19/",
+      "showtimes": [
+        {
+          "date": "2026-12-19",
+          "time": "20:30",
+          "cinema": "Lux",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-20",
+          "time": "17:45",
+          "cinema": "Lux",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "20:30",
+          "cinema": "Lux",
+          "price": null,
+          "note": "V.O.S.",
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "Aspettando Il Krampus",
+      "director": "S. Cremasco",
+      "duration_min": 67,
+      "poster_url": null,
+      "trailer_url": null,
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Aspettando%20Il%20Krampus%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/aspettando%20il%20krampus/",
+      "tmdb_url": null,
+      "detail_url": "https://www.cinemarex.it/evento?eventName=aspettando_il_krampus",
+      "showtimes": [
+        {
+          "date": "2026-12-22",
+          "time": "19:00",
+          "cinema": "Cinema Rex",
+          "price": "4€",
+          "note": "Regista in sala",
           "date_uncertain": false
         }
       ]
@@ -2767,7 +5069,7 @@
           "time": "20:45",
           "cinema": "Cinema Rex",
           "price": null,
-          "note": "V.O.S. · Cineforum",
+          "note": "Cineforum",
           "date_uncertain": false
         }
       ]
@@ -2776,7 +5078,7 @@
       "title": "Dio ride",
       "director": "Giovanni Veronesi",
       "duration_min": 114,
-      "poster_url": "https://www.esperiapadova.it/data/img/910/locandina-6aab3d488d446d6050246d26d81804de.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/p5cuENoUviYoK6IBHg2FS4oTRGD.jpg",
       "trailer_url": "https://www.youtube.com/watch?v=GyQz-5xlIsc",
       "trailer_search_url": "https://www.youtube.com/results?search_query=Dio%20ride%20trailer",
       "letterboxd_url": "https://letterboxd.com/search/films/dio%20ride/",
@@ -2981,6 +5283,27 @@
           "cinema": "Cinema Rex",
           "price": null,
           "note": "V.O.S.",
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "Il fuoco che ti porti dentro",
+      "director": "Edoardo De Angelis",
+      "duration_min": 93,
+      "poster_url": "https://www.esperiapadova.it/data/img/914/locandina-3-f08b13a19a6bdb9032f770068d9770ae.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=wkL5lY_Jm0Y",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Il%20fuoco%20che%20ti%20porti%20dentro%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/il%20fuoco%20che%20ti%20porti%20dentro/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1632188",
+      "detail_url": "https://www.esperiapadova.it/Post?postid=914",
+      "showtimes": [
+        {
+          "date": "2026-12-23",
+          "time": "21:00",
+          "cinema": "Cinema Esperia",
+          "price": null,
+          "note": null,
           "date_uncertain": false
         }
       ]

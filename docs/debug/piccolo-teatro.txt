@@ -438,7 +438,12 @@
              </p>
              <p>
               <strong>
-               **** INGRESSO GRATUITO ****
+               **** INGRESSO GRATUITO fino ad esaurimento posti ****
+              </strong>
+             </p>
+             <p>
+              <strong>
+               non si accettano prenotazioni né via mail né via telefono
               </strong>
              </p>
              <p>
@@ -642,18 +647,18 @@
              </strong>
             </p>
             <div class="mailpoet_paragraph">
-             <input aria-label="Email *" aria-required="true" autocomplete="email" class="mailpoet_text" data-automation-id="form_email" data-parsley-errors-container=".mailpoet_error_1at2h" data-parsley-maxlength="150" data-parsley-minlength="6" data-parsley-required="true" data-parsley-required-message="Questo campo è obbligatorio." data-parsley-type-message="Questo valore dovrebbe essere un indirizzo email valido." id="form_email_1" name="data[form_field_M2QyMTljODBhNzlmX2VtYWls]" placeholder="Email *" required="" title="Email" type="email" value=""/>
-             <span class="mailpoet_error_1at2h">
+             <input aria-label="Email *" aria-required="true" autocomplete="email" class="mailpoet_text" data-automation-id="form_email" data-parsley-errors-container=".mailpoet_error_1ar01" data-parsley-maxlength="150" data-parsley-minlength="6" data-parsley-required="true" data-parsley-required-message="Questo campo è obbligatorio." data-parsley-type-message="Questo valore dovrebbe essere un indirizzo email valido." id="form_email_1" name="data[form_field_M2QyMTljODBhNzlmX2VtYWls]" placeholder="Email *" required="" title="Email" type="email" value=""/>
+             <span class="mailpoet_error_1ar01">
              </span>
             </div>
             <div class="mailpoet_paragraph">
              <fieldset>
               <label class="mailpoet_checkbox_label" for="mailpoet_checkbox_1">
-               <input aria-required="true" class="mailpoet_checkbox" data-parsley-errors-container=".mailpoet_error_1topn" data-parsley-group="custom_field_1" data-parsley-required="true" data-parsley-required-message="Questo campo è obbligatorio." id="mailpoet_checkbox_1" name="data[cf_1]" required="" type="checkbox" value="1"/>
+               <input aria-required="true" class="mailpoet_checkbox" data-parsley-errors-container=".mailpoet_error_13r0c" data-parsley-group="custom_field_1" data-parsley-required="true" data-parsley-required-message="Questo campo è obbligatorio." id="mailpoet_checkbox_1" name="data[cf_1]" required="" type="checkbox" value="1"/>
                Autorizzo al trattamento dei dati personali ai sensi del regolamento UE 2016/679
               </label>
              </fieldset>
-             <span class="mailpoet_error_1topn">
+             <span class="mailpoet_error_13r0c">
              </span>
             </div>
             <div class="mailpoet_paragraph">
@@ -1034,8 +1039,8 @@ info@piccolo-padova.it
      </span>
     </h3>
     <div class="mailpoet_paragraph">
-     <input aria-label="Indirizzo email *" aria-required="true" autocomplete="email" class="mailpoet_text" data-automation-id="form_email" data-parsley-errors-container=".mailpoet_error_50pv0" data-parsley-maxlength="150" data-parsley-minlength="6" data-parsley-required="true" data-parsley-required-message="Questo campo è obbligatorio." data-parsley-type-message="Questo valore dovrebbe essere un indirizzo email valido." id="form_email_6" name="data[form_field_M2QyMTljODBhNzlmX2VtYWls]" placeholder="Indirizzo email *" required="" title="Indirizzo email" type="email" value=""/>
-     <span class="mailpoet_error_50pv0">
+     <input aria-label="Indirizzo email *" aria-required="true" autocomplete="email" class="mailpoet_text" data-automation-id="form_email" data-parsley-errors-container=".mailpoet_error_1t6nd" data-parsley-maxlength="150" data-parsley-minlength="6" data-parsley-required="true" data-parsley-required-message="Questo campo è obbligatorio." data-parsley-type-message="Questo valore dovrebbe essere un indirizzo email valido." id="form_email_6" name="data[form_field_M2QyMTljODBhNzlmX2VtYWls]" placeholder="Indirizzo email *" required="" title="Indirizzo email" type="email" value=""/>
+     <span class="mailpoet_error_1t6nd">
      </span>
     </div>
     <div class="mailpoet_paragraph">

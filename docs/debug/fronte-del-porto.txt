@@ -230,12 +230,6 @@
            ✕
           </span>
          </button>
-         <button aria-pressed="false" class="filtro-particolarita-btn" data-particolarita="78" data-particolarita-name="★ Autore in sala" type="button">
-          ★ Autore in sala
-          <span aria-hidden="true" class="filtro-pill-x">
-           ✕
-          </span>
-         </button>
          <button aria-pressed="false" class="filtro-particolarita-btn" data-particolarita="81" data-particolarita-name="☺ per Bambini" type="button">
           ☺ per Bambini
           <span aria-hidden="true" class="filtro-pill-x">
@@ -372,7 +366,7 @@
            <li>
             <a class="striscia-giorni__giorno" data-giorno="20261217" href="#giorno-20261217">
              <span class="striscia-giorni__nome">
-              Gio
+              Domani
              </span>
              <span class="striscia-giorni__numero">
               17
@@ -568,7 +562,7 @@
          <div class="programmazione-lista-grouped">
           <div class="programmazione-data-gruppo" id="giorno-20261217">
            <h2 class="programmazione-data-titolo">
-            GIOVEDì, 17 DICEMBRE
+            DOMANI
            </h2>
            <div class="programmazione-lista-new programmazione-lista-card">
             <article class="card-evento card-evento--rassegna" data-categorie="cinema" data-particolarita="" data-testo="the last act drammatico, iran, 2024, 86'">
@@ -822,7 +816,7 @@
               </span>
              </a>
             </article>
-            <article class="card-evento card-evento--rassegna" data-categorie="cinema" data-particolarita="78" data-testo="gli uccelli del monte qaf finzione, iran/norvegia/italia, 80', 2025">
+            <article class="card-evento card-evento--rassegna" data-categorie="cinema" data-particolarita="" data-testo="gli uccelli del monte qaf finzione, iran/norvegia/italia, 80', 2025">
              <div class="card-evento__immagine">
               <img alt="" class="attachment-medium_large size-medium_large wp-post-image" decoding="async" fetchpriority="auto" height="432" loading="lazy" src="https://www.frontedelportopadova.it/wp-content/uploads/2026/09/Gli-uccelli-del-monte-Qaf-4-768x432.jpg" width="768"/>
              </div>
@@ -846,9 +840,6 @@
                <div class="card-evento__etichette">
                 <span class="categoria-label-prog">
                  Cinema
-                </span>
-                <span class="particolarita-label-prog">
-                 ★ Autore in sala
                 </span>
                </div>
               </div>
