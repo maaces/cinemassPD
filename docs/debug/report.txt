@@ -1,11 +1,11 @@
-Report generato il 16/12/2026 07:04 (ora italiana)
+Report generato il 16/12/2026 22:20 (ora italiana)
 ============================================================
 
 ## Cineplex (Due Carrare)
 URL: https://pd.cineplexmoderno.cineplexmoderno.it/
 Scraper: tickets18
-Film trovati: 22
-Orari trovati: 351 (di cui con data non riconosciuta: 0)
+Film trovati: 15
+Orari trovati: 311 (di cui con data non riconosciuta: 0)
 Errore: nessuno
 HTML ripulito: https://maaces.github.io/cinemassPD/debug/cineplex-due-carrare.txt
 
@@ -13,15 +13,15 @@ HTML ripulito: https://maaces.github.io/cinemassPD/debug/cineplex-due-carrare.tx
 URL: https://multiastra.it/
 Scraper: wp_remotefilm
 Film trovati: 5
-Orari trovati: 52 (di cui con data non riconosciuta: 0)
+Orari trovati: 46 (di cui con data non riconosciuta: 0)
 Errore: nessuno
 HTML ripulito: https://maaces.github.io/cinemassPD/debug/multiastra.txt
 
 ## Porto Astra
 URL: https://portoastra.it/
 Scraper: wp_remotefilm
-Film trovati: 10
-Orari trovati: 147 (di cui con data non riconosciuta: 0)
+Film trovati: 9
+Orari trovati: 133 (di cui con data non riconosciuta: 0)
 Errore: nessuno
 HTML ripulito: https://maaces.github.io/cinemassPD/debug/porto-astra.txt
 
@@ -48,23 +48,23 @@ STATO: aggiornato in locale (run_space_only.py), 0 orari salvati
 ## Cinema Rex
 URL: https://www.cinemarex.it/
 Scraper: cinema_rex
-Film trovati: 13
-Orari trovati: 17 (di cui con data non riconosciuta: 0)
+Film trovati: 12
+Orari trovati: 15 (di cui con data non riconosciuta: 0)
 Errore: nessuno
 HTML ripulito: https://maaces.github.io/cinemassPD/debug/cinema-rex.txt
 
 ## Cinema Esperia
 URL: https://www.esperiapadova.it/Blog?category=1
 Scraper: esperia
-Film trovati: 6
-Orari trovati: 8 (di cui con data non riconosciuta: 0)
+Film trovati: 0
+Orari trovati: 0 (di cui con data non riconosciuta: 0)
 Errore: nessuno
 HTML ripulito: https://maaces.github.io/cinemassPD/debug/cinema-esperia.txt
 
 ## Piccolo Teatro
 URL: https://www.piccolo-padova.it/
 Scraper: piccolo
-Film trovati: 6
-Orari trovati: 12 (di cui con data non riconosciuta: 0)
+Film trovati: 0
+Orari trovati: 0 (di cui con data non riconosciuta: 0)
 Errore: nessuno
-HTML ripulito: https://maaces.github.io/cinemassPD/debug/piccolo-teatro.txt, https://maaces.github.io/cinemassPD/debug/piccolo-teatro-2.txt
+HTML ripulito: https://maaces.github.io/cinemassPD/debug/piccolo-teatro.txt, https://maaces.github.io/cinemassPD/debug/piccolo-teatro-2.txt, https://maaces.github.io/cinemassPD/debug/piccolo-teatro-3.txt, https://maaces.github.io/cinemassPD/debug/piccolo-teatro-4.txt, https://maaces.github.io/cinemassPD/debug/piccolo-teatro-5.txt, https://maaces.github.io/cinemassPD/debug/piccolo-teatro-6.txt
