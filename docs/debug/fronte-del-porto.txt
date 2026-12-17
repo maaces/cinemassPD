@@ -5,7 +5,7 @@
    Eventi - Fronte del Porto
   </title>
  </head>
- <body class="archive post-type-archive post-type-archive-evento wp-custom-logo wp-embed-responsive wp-theme-astra wp-child-theme-astra-child ast-desktop ast-page-builder-template ast-no-sidebar astra-4.14.4 ast-inherit-site-logo-transparent ast-hfb-header ast-full-width-primary-header" data-rsssl="1" itemscope="itemscope" itemtype="https://schema.org/Blog">
+ <body class="archive post-type-archive post-type-archive-evento wp-custom-logo wp-embed-responsive wp-theme-astra wp-child-theme-astra-child ast-header-break-point ast-page-builder-template ast-no-sidebar astra-4.14.4 ast-inherit-site-logo-transparent ast-hfb-header ast-full-width-primary-header" data-rsssl="1" itemscope="itemscope" itemtype="https://schema.org/Blog">
   <a class="skip-link screen-reader-text" href="#content">
    Vai al contenuto
   </a>
@@ -364,9 +364,9 @@
           </button>
           <ul class="striscia-giorni__lista">
            <li>
-            <a class="striscia-giorni__giorno" data-giorno="20261217" href="#giorno-20261217">
+            <a class="striscia-giorni__giorno striscia-giorni__giorno--oggi" data-giorno="20261217" href="#giorno-20261217">
              <span class="striscia-giorni__nome">
-              Domani
+              Oggi
              </span>
              <span class="striscia-giorni__numero">
               17
@@ -382,7 +382,7 @@
            <li>
             <a class="striscia-giorni__giorno" data-giorno="20261218" href="#giorno-20261218">
              <span class="striscia-giorni__nome">
-              Ven
+              Domani
              </span>
              <span class="striscia-giorni__numero">
               18
@@ -562,7 +562,7 @@
          <div class="programmazione-lista-grouped">
           <div class="programmazione-data-gruppo" id="giorno-20261217">
            <h2 class="programmazione-data-titolo">
-            DOMANI
+            OGGI
            </h2>
            <div class="programmazione-lista-new programmazione-lista-card">
             <article class="card-evento card-evento--rassegna" data-categorie="cinema" data-particolarita="" data-testo="the last act drammatico, iran, 2024, 86'">
@@ -681,7 +681,7 @@
           </div>
           <div class="programmazione-data-gruppo" id="giorno-20261218">
            <h2 class="programmazione-data-titolo">
-            VENERDì, 18 DICEMBRE
+            DOMANI
            </h2>
            <div class="programmazione-lista-new programmazione-lista-card">
             <article class="card-evento card-evento--rassegna" data-categorie="cinema" data-particolarita="87" data-testo="un anno di scuola drammatico, italia/francia, 2025, 102'">
