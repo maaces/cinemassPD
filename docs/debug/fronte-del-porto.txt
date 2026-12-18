@@ -299,13 +299,6 @@
          </span>
         </summary>
         <div class="rassegne-lista">
-         <a class="rassegna-item" href="https://www.frontedelportopadova.it/rassegne/altrove-iran/">
-          <span class="rassegna-nome">
-           Altrove: Iran
-          </span>
-          <span class="rassegna-arrow">
-          </span>
-         </a>
          <a class="rassegna-item" href="https://www.frontedelportopadova.it/rassegne/questioni-di-classe/">
           <span class="rassegna-nome">
            Questioni di classe?
@@ -316,6 +309,13 @@
          <a class="rassegna-item" href="https://www.frontedelportopadova.it/rassegne/cineforum-cif/">
           <span class="rassegna-nome">
            Cineforum CIF
+          </span>
+          <span class="rassegna-arrow">
+          </span>
+         </a>
+         <a class="rassegna-item" href="https://www.frontedelportopadova.it/rassegne/altrove-iran/">
+          <span class="rassegna-nome">
+           Altrove: Iran
           </span>
           <span class="rassegna-arrow">
           </span>
@@ -364,25 +364,9 @@
           </button>
           <ul class="striscia-giorni__lista">
            <li>
-            <a class="striscia-giorni__giorno striscia-giorni__giorno--oggi" data-giorno="20261217" href="#giorno-20261217">
+            <a class="striscia-giorni__giorno striscia-giorni__giorno--oggi" data-giorno="20261218" href="#giorno-20261218">
              <span class="striscia-giorni__nome">
               Oggi
-             </span>
-             <span class="striscia-giorni__numero">
-              17
-             </span>
-             <span aria-hidden="true" class="striscia-giorni__mese">
-              Dic
-             </span>
-             <span class="screen-reader-text">
-              dicembre
-             </span>
-            </a>
-           </li>
-           <li>
-            <a class="striscia-giorni__giorno" data-giorno="20261218" href="#giorno-20261218">
-             <span class="striscia-giorni__nome">
-              Domani
              </span>
              <span class="striscia-giorni__numero">
               18
@@ -398,7 +382,7 @@
            <li>
             <a class="striscia-giorni__giorno" data-giorno="20261219" href="#giorno-20261219">
              <span class="striscia-giorni__nome">
-              Sab
+              Domani
              </span>
              <span class="striscia-giorni__numero">
               19
@@ -560,75 +544,14 @@
           </button>
          </nav>
          <div class="programmazione-lista-grouped">
-          <div class="programmazione-data-gruppo" id="giorno-20261217">
+          <div class="programmazione-data-gruppo" id="giorno-20261218">
            <h2 class="programmazione-data-titolo">
             OGGI
            </h2>
            <div class="programmazione-lista-new programmazione-lista-card">
-            <article class="card-evento card-evento--rassegna" data-categorie="cinema" data-particolarita="" data-testo="the last act drammatico, iran, 2024, 86'">
-             <div class="card-evento__immagine">
-              <img alt="" class="attachment-medium_large size-medium_large wp-post-image" decoding="async" fetchpriority="high" height="348" loading="eager" src="https://www.frontedelportopadova.it/wp-content/uploads/2026/10/the-last-act-1-e1796233324169-768x348.jpg" width="768"/>
-             </div>
-             <div class="card-evento__corpo">
-              <div class="card-evento__principale">
-               <div class="card-evento__titolo-riga">
-                <h3 class="card-evento__titolo">
-                 <a class="evento-card-link" href="https://www.frontedelportopadova.it/eventi/the-last-act/">
-                  The last act
-                 </a>
-                </h3>
-                <div aria-hidden="true" class="evento-card-new-arrow">
-                 <span class="material-symbols-outlined">
-                  arrow_outward
-                 </span>
-                </div>
-               </div>
-               <p class="card-evento__caratteristica">
-                Drammatico, Iran, 2024, 86'
-               </p>
-               <div class="card-evento__etichette">
-                <span class="categoria-label-prog">
-                 Cinema
-                </span>
-               </div>
-              </div>
-              <div class="card-evento__lato">
-               <p class="card-evento__ora">
-                H
-                <time datetime="2026-12-17T18:30">
-                 18:30
-                </time>
-               </p>
-               <div class="evento-card-new-prenota">
-                <div class="prenota-prog-wrap prenota-prog-wrap--has-prezzo">
-                 <div class="prenota-prog-main">
-                  <a aria-label="Prenota The last act (si apre in una nuova scheda)" class="btn-prenota-prog" href="https://www.liveticket.it/frontedelporto" rel="noopener" target="_blank">
-                   Prenota
-                  </a>
-                  <button aria-expanded="false" aria-label="Mostra prezzo di The last act" class="btn-prenota-prog-toggle" type="button">
-                  </button>
-                 </div>
-                 <div class="prenota-prog-prezzo" hidden="">
-                  €6,50 intero, €5,00 ridotto
-                 </div>
-                </div>
-               </div>
-              </div>
-             </div>
-             <a class="evento-rassegna-banner" href="https://www.frontedelportopadova.it/rassegne/altrove-iran/">
-              <span class="evento-rassegna-text">
-               Scopri di più sulla rassegna
-               <strong>
-                Altrove: Iran
-               </strong>
-              </span>
-              <span aria-hidden="true" class="evento-rassegna-arrow">
-              </span>
-             </a>
-            </article>
             <article class="card-evento" data-categorie="cinema" data-particolarita="" data-testo="il fuoco che ti porti dentro drammatico, italia, 2026, 93'">
              <div class="card-evento__immagine">
-              <img alt="" class="attachment-medium_large size-medium_large wp-post-image" decoding="async" fetchpriority="auto" height="432" loading="lazy" src="https://www.frontedelportopadova.it/wp-content/uploads/2026/12/il-fuoco-che-ti-porti-dentro-1-768x432.jpg" width="768"/>
+              <img alt="" class="attachment-medium_large size-medium_large wp-post-image" decoding="async" fetchpriority="high" height="432" loading="eager" src="https://www.frontedelportopadova.it/wp-content/uploads/2026/12/il-fuoco-che-ti-porti-dentro-1-768x432.jpg" width="768"/>
              </div>
              <div class="card-evento__corpo">
               <div class="card-evento__principale">
@@ -656,8 +579,8 @@
               <div class="card-evento__lato">
                <p class="card-evento__ora">
                 H
-                <time datetime="2026-12-17T20:45">
-                 20:45
+                <time datetime="2026-12-18T18:30">
+                 18:30
                 </time>
                </p>
                <div class="evento-card-new-prenota">
@@ -677,13 +600,6 @@
               </div>
              </div>
             </article>
-           </div>
-          </div>
-          <div class="programmazione-data-gruppo" id="giorno-20261218">
-           <h2 class="programmazione-data-titolo">
-            DOMANI
-           </h2>
-           <div class="programmazione-lista-new programmazione-lista-card">
             <article class="card-evento card-evento--rassegna" data-categorie="cinema" data-particolarita="87" data-testo="un anno di scuola drammatico, italia/francia, 2025, 102'">
              <div class="card-evento__immagine">
               <img alt="" class="attachment-medium_large size-medium_large wp-post-image" decoding="async" fetchpriority="auto" height="432" loading="lazy" src="https://www.frontedelportopadova.it/wp-content/uploads/2026/09/un-anno-di-scuola-1-768x432.jpg" width="768"/>
@@ -752,7 +668,7 @@
           </div>
           <div class="programmazione-data-gruppo" id="giorno-20261219">
            <h2 class="programmazione-data-titolo">
-            SABATO, 19 DICEMBRE
+            DOMANI
            </h2>
            <div class="programmazione-lista-new programmazione-lista-card">
             <article class="card-evento card-evento--rassegna" data-categorie="cinema" data-particolarita="" data-testo="l’estate di cleo finzione, francia, 2023, 84'">
@@ -815,6 +731,57 @@
               <span aria-hidden="true" class="evento-rassegna-arrow">
               </span>
              </a>
+            </article>
+            <article class="card-evento" data-categorie="cinema" data-particolarita="" data-testo="il fuoco che ti porti dentro drammatico, italia, 2026, 93'">
+             <div class="card-evento__immagine">
+              <img alt="" class="attachment-medium_large size-medium_large wp-post-image" decoding="async" fetchpriority="auto" height="432" loading="lazy" src="https://www.frontedelportopadova.it/wp-content/uploads/2026/12/il-fuoco-che-ti-porti-dentro-1-768x432.jpg" width="768"/>
+             </div>
+             <div class="card-evento__corpo">
+              <div class="card-evento__principale">
+               <div class="card-evento__titolo-riga">
+                <h3 class="card-evento__titolo">
+                 <a class="evento-card-link" href="https://www.frontedelportopadova.it/eventi/il-fuoco-che-ti-porti-dentro/">
+                  Il fuoco che ti porti dentro
+                 </a>
+                </h3>
+                <div aria-hidden="true" class="evento-card-new-arrow">
+                 <span class="material-symbols-outlined">
+                  arrow_outward
+                 </span>
+                </div>
+               </div>
+               <p class="card-evento__caratteristica">
+                Drammatico, Italia, 2026, 93'
+               </p>
+               <div class="card-evento__etichette">
+                <span class="categoria-label-prog">
+                 Cinema
+                </span>
+               </div>
+              </div>
+              <div class="card-evento__lato">
+               <p class="card-evento__ora">
+                H
+                <time datetime="2026-12-19T18:30">
+                 18:30
+                </time>
+               </p>
+               <div class="evento-card-new-prenota">
+                <div class="prenota-prog-wrap prenota-prog-wrap--has-prezzo">
+                 <div class="prenota-prog-main">
+                  <a aria-label="Prenota Il fuoco che ti porti dentro (si apre in una nuova scheda)" class="btn-prenota-prog" href="https://www.liveticket.it/frontedelporto" rel="noopener" target="_blank">
+                   Prenota
+                  </a>
+                  <button aria-expanded="false" aria-label="Mostra prezzo di Il fuoco che ti porti dentro" class="btn-prenota-prog-toggle" type="button">
+                  </button>
+                 </div>
+                 <div class="prenota-prog-prezzo" hidden="">
+                  €6,50 intero, €5,00 ridotto
+                 </div>
+                </div>
+               </div>
+              </div>
+             </div>
             </article>
             <article class="card-evento card-evento--rassegna" data-categorie="cinema" data-particolarita="" data-testo="gli uccelli del monte qaf finzione, iran/norvegia/italia, 80', 2025">
              <div class="card-evento__immagine">
@@ -1609,13 +1576,6 @@
             </span>
            </summary>
            <div class="rassegne-lista">
-            <a class="rassegna-item" href="https://www.frontedelportopadova.it/rassegne/altrove-iran/">
-             <span class="rassegna-nome">
-              Altrove: Iran
-             </span>
-             <span class="rassegna-arrow">
-             </span>
-            </a>
             <a class="rassegna-item" href="https://www.frontedelportopadova.it/rassegne/questioni-di-classe/">
              <span class="rassegna-nome">
               Questioni di classe?
@@ -1626,6 +1586,13 @@
             <a class="rassegna-item" href="https://www.frontedelportopadova.it/rassegne/cineforum-cif/">
              <span class="rassegna-nome">
               Cineforum CIF
+             </span>
+             <span class="rassegna-arrow">
+             </span>
+            </a>
+            <a class="rassegna-item" href="https://www.frontedelportopadova.it/rassegne/altrove-iran/">
+             <span class="rassegna-nome">
+              Altrove: Iran
              </span>
              <span class="rassegna-arrow">
              </span>
