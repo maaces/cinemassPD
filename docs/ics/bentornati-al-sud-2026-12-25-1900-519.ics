@@ -1,13 +1,13 @@
-BEGIN:VCALENDAR
-VERSION:2.0
-PRODID:-//cinema-scraper//IT
-BEGIN:VEVENT
-UID:7499437998293902884@cinema-scraper.local
-DTSTAMP:20261221T090336Z
-DTSTART:20261225T180000Z
-DTEND:20261225T200000Z
-SUMMARY:Bentornati al Sud
-LOCATION:The Space (Limena)
-DESCRIPTION:Prezzo: da 9\,99 €\nProiezione LASER 4K\nDurata non nota: evento impostato a 2h di default\, verifica sul sito del cinema.\nhttps://www.thespacecinema.it/film/bentornati-al-sud
-END:VEVENT
-END:VCALENDAR
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cinema-scraper//IT
+BEGIN:VEVENT
+UID:4992063363920697829@cinema-scraper.local
+DTSTAMP:20261221T090811Z
+DTSTART:20261225T180000Z
+DTEND:20261225T200000Z
+SUMMARY:Bentornati al Sud
+LOCATION:The Space (Limena)
+DESCRIPTION:Prezzo: da 9\,99 €\nProiezione LASER 4K\nDurata non nota: evento impostato a 2h di default\, verifica sul sito del cinema.\nhttps://www.thespacecinema.it/film/bentornati-al-sud
+END:VEVENT
+END:VCALENDAR

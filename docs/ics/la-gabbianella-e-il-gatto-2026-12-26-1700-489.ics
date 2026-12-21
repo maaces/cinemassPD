@@ -1,13 +1,13 @@
-BEGIN:VCALENDAR
-VERSION:2.0
-PRODID:-//cinema-scraper//IT
-BEGIN:VEVENT
-UID:3433592608189921868@cinema-scraper.local
-DTSTAMP:20261221T090336Z
-DTSTART:20261226T160000Z
-DTEND:20261226T171500Z
-SUMMARY:La gabbianella e il gatto - Enzo D&#039\;Alò
-LOCATION:Cinema Rex
-DESCRIPTION:https://www.cinemarex.it/evento?eventName=la_gabbianella_e_il_gatto
-END:VEVENT
-END:VCALENDAR
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cinema-scraper//IT
+BEGIN:VEVENT
+UID:5858715962953606904@cinema-scraper.local
+DTSTAMP:20261221T090811Z
+DTSTART:20261226T160000Z
+DTEND:20261226T171500Z
+SUMMARY:La gabbianella e il gatto - Enzo D&#039\;Alò
+LOCATION:Cinema Rex
+DESCRIPTION:https://www.cinemarex.it/evento?eventName=la_gabbianella_e_il_gatto
+END:VEVENT
+END:VCALENDAR

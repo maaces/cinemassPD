@@ -1,13 +1,13 @@
-BEGIN:VCALENDAR
-VERSION:2.0
-PRODID:-//cinema-scraper//IT
-BEGIN:VEVENT
-UID:6453751553417487451@cinema-scraper.local
-DTSTAMP:20261221T090336Z
-DTSTART:20261230T170000Z
-DTEND:20261230T185300Z
-SUMMARY:Il rumore delle cose nuove - Paolo Genovese
-LOCATION:Piccolo Teatro
-DESCRIPTION:https://www.cinemarex.it/evento?eventName=il_rumore_delle_cose_nuove
-END:VEVENT
-END:VCALENDAR
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cinema-scraper//IT
+BEGIN:VEVENT
+UID:422396880097366574@cinema-scraper.local
+DTSTAMP:20261221T090811Z
+DTSTART:20261230T170000Z
+DTEND:20261230T185300Z
+SUMMARY:Il rumore delle cose nuove - Paolo Genovese
+LOCATION:Piccolo Teatro
+DESCRIPTION:https://www.cinemarex.it/evento?eventName=il_rumore_delle_cose_nuove
+END:VEVENT
+END:VCALENDAR

@@ -1,13 +1,13 @@
-BEGIN:VCALENDAR
-VERSION:2.0
-PRODID:-//cinema-scraper//IT
-BEGIN:VEVENT
-UID:7551963353779282045@cinema-scraper.local
-DTSTAMP:20261221T090336Z
-DTSTART:20261222T191000Z
-DTEND:20261222T211000Z
-SUMMARY:Fjordingresso A 4\,00 €
-LOCATION:Porto Astra
-DESCRIPTION:Durata non nota: evento impostato a 2h di default\, verifica sul sito del cinema.
-END:VEVENT
-END:VCALENDAR
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cinema-scraper//IT
+BEGIN:VEVENT
+UID:6148941821867695956@cinema-scraper.local
+DTSTAMP:20261221T090811Z
+DTSTART:20261222T191000Z
+DTEND:20261222T211000Z
+SUMMARY:Fjordingresso A 4\,00 €
+LOCATION:Porto Astra
+DESCRIPTION:Durata non nota: evento impostato a 2h di default\, verifica sul sito del cinema.
+END:VEVENT
+END:VCALENDAR
