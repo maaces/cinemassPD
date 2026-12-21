@@ -373,54 +373,12 @@
            </div>
           </div>
          </details>
-         <article class="post-24838 post type-post status-publish format-standard has-post-thumbnail hentry category-musica" id="post-24838" itemscope="" itemtype="https://schema.org/BlogPosting">
-          <div class="row">
-           <div class="col-md-5 post-image-container">
-            <div class="imghoverclass img-margin-center" itemprop="image" itemscope="" itemtype="https://schema.org/ImageObject">
-             <a href="https://www.piccolo-padova.it/giselle-gratuito/" title="GISELLE (GRATUITO)">
-              <img alt="" class="img-responsive wp-post-image" decoding="async" fetchpriority="high" height="1024" src="https://www.piccolo-padova.it/wp-content/uploads/LOCANDINA-GISELLE-2026-pdf-724x1024.jpg" width="724"/>
-             </a>
-            </div>
-           </div>
-           <div class="col-md-7 post-text-container postcontent">
-            <div class="postmeta updated color_gray">
-            </div>
-            <header>
-             <a href="https://www.piccolo-padova.it/giselle-gratuito/">
-              <h2 class="entry-title" itemprop="name headline">
-               GISELLE (GRATUITO)
-              </h2>
-             </a>
-             <div class="data-evento">
-              <p>
-               martedì 29 dicembre – ore 20.30 (ingresso gratuito)
-              </p>
-             </div>
-            </header>
-            <div class="entry-content" itemprop="description">
-             <p>
-              Sono Nicoletta Manni e Timofej Andrijashenko i grandi protagonisti di uno dei più celebri balletti del repertorio romantico, “Giselle”, in scena a ottobre al Teatro alla Scala di Milano, che il Piccolo Teatro propone e proietterà martedì 29 gennaio alle …
-              <a href="https://www.piccolo-padova.it/giselle-gratuito/">
-               Continua
-              </a>
-             </p>
-            </div>
-            <footer>
-             <div class="cast">
-              <p>
-               balletto in differita dal Teatro alla Scala di Milano – con Nicoletta Manni e Timofej Andrijashenko
-              </p>
-             </div>
-            </footer>
-           </div>
-          </div>
-         </article>
          <article class="post-23375 post type-post status-publish format-standard has-post-thumbnail hentry category-teatro" id="post-23375" itemscope="" itemtype="https://schema.org/BlogPosting">
           <div class="row">
            <div class="col-md-5 post-image-container">
             <div class="imghoverclass img-margin-center" itemprop="image" itemscope="" itemtype="https://schema.org/ImageObject">
              <a href="https://www.piccolo-padova.it/rassegna-una-poltona-per-due/" title="Rassegna “Una poltrona per due” 2027 – Abbonamenti dal 14 dicembre">
-              <img alt="" class="img-responsive wp-post-image" decoding="async" height="671" src="https://www.piccolo-padova.it/wp-content/uploads/LOGO-POLTRONA-2027.png" width="731"/>
+              <img alt="" class="img-responsive wp-post-image" decoding="async" fetchpriority="high" height="671" src="https://www.piccolo-padova.it/wp-content/uploads/LOGO-POLTRONA-2027.png" width="731"/>
              </a>
             </div>
            </div>
@@ -509,7 +467,7 @@
            <div class="col-md-5 post-image-container">
             <div class="imghoverclass img-margin-center" itemprop="image" itemscope="" itemtype="https://schema.org/ImageObject">
              <a href="https://www.piccolo-padova.it/lucio-dalla-film/" title="LUCIO">
-              <img alt="" class="lazyload img-responsive wp-post-image" data-src="https://www.piccolo-padova.it/wp-content/uploads/LOCANDINA-LUCIO-FILM-1-pdf-724x1024.jpg" decoding="async" height="1024" src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20724%201024%22%3E%3C/svg%3E" width="724"/>
+              <img alt="" class="img-responsive wp-post-image" decoding="async" height="1024" src="https://www.piccolo-padova.it/wp-content/uploads/LOCANDINA-LUCIO-FILM-1-pdf-724x1024.jpg" width="724"/>
              </a>
             </div>
            </div>
@@ -846,18 +804,18 @@
              </strong>
             </p>
             <div class="mailpoet_paragraph">
-             <input aria-label="Email *" aria-required="true" autocomplete="email" class="mailpoet_text" data-automation-id="form_email" data-parsley-errors-container=".mailpoet_error_tu7e2" data-parsley-maxlength="150" data-parsley-minlength="6" data-parsley-required="true" data-parsley-required-message="Questo campo è obbligatorio." data-parsley-type-message="Questo valore dovrebbe essere un indirizzo email valido." id="form_email_1" name="data[form_field_M2QyMTljODBhNzlmX2VtYWls]" placeholder="Email *" required="" title="Email" type="email" value=""/>
-             <span class="mailpoet_error_tu7e2">
+             <input aria-label="Email *" aria-required="true" autocomplete="email" class="mailpoet_text" data-automation-id="form_email" data-parsley-errors-container=".mailpoet_error_iiupo" data-parsley-maxlength="150" data-parsley-minlength="6" data-parsley-required="true" data-parsley-required-message="Questo campo è obbligatorio." data-parsley-type-message="Questo valore dovrebbe essere un indirizzo email valido." id="form_email_1" name="data[form_field_M2QyMTljODBhNzlmX2VtYWls]" placeholder="Email *" required="" title="Email" type="email" value=""/>
+             <span class="mailpoet_error_iiupo">
              </span>
             </div>
             <div class="mailpoet_paragraph">
              <fieldset>
               <label class="mailpoet_checkbox_label" for="mailpoet_checkbox_1">
-               <input aria-required="true" class="mailpoet_checkbox" data-parsley-errors-container=".mailpoet_error_11xvt" data-parsley-group="custom_field_1" data-parsley-required="true" data-parsley-required-message="Questo campo è obbligatorio." id="mailpoet_checkbox_1" name="data[cf_1]" required="" type="checkbox" value="1"/>
+               <input aria-required="true" class="mailpoet_checkbox" data-parsley-errors-container=".mailpoet_error_r7xsl" data-parsley-group="custom_field_1" data-parsley-required="true" data-parsley-required-message="Questo campo è obbligatorio." id="mailpoet_checkbox_1" name="data[cf_1]" required="" type="checkbox" value="1"/>
                Autorizzo al trattamento dei dati personali ai sensi del regolamento UE 2016/679
               </label>
              </fieldset>
-             <span class="mailpoet_error_11xvt">
+             <span class="mailpoet_error_r7xsl">
              </span>
             </div>
             <div class="mailpoet_paragraph">
@@ -1238,8 +1196,8 @@ info@piccolo-padova.it
      </span>
     </h3>
     <div class="mailpoet_paragraph">
-     <input aria-label="Indirizzo email *" aria-required="true" autocomplete="email" class="mailpoet_text" data-automation-id="form_email" data-parsley-errors-container=".mailpoet_error_g8xlw" data-parsley-maxlength="150" data-parsley-minlength="6" data-parsley-required="true" data-parsley-required-message="Questo campo è obbligatorio." data-parsley-type-message="Questo valore dovrebbe essere un indirizzo email valido." id="form_email_6" name="data[form_field_M2QyMTljODBhNzlmX2VtYWls]" placeholder="Indirizzo email *" required="" title="Indirizzo email" type="email" value=""/>
-     <span class="mailpoet_error_g8xlw">
+     <input aria-label="Indirizzo email *" aria-required="true" autocomplete="email" class="mailpoet_text" data-automation-id="form_email" data-parsley-errors-container=".mailpoet_error_152j5" data-parsley-maxlength="150" data-parsley-minlength="6" data-parsley-required="true" data-parsley-required-message="Questo campo è obbligatorio." data-parsley-type-message="Questo valore dovrebbe essere un indirizzo email valido." id="form_email_6" name="data[form_field_M2QyMTljODBhNzlmX2VtYWls]" placeholder="Indirizzo email *" required="" title="Indirizzo email" type="email" value=""/>
+     <span class="mailpoet_error_152j5">
      </span>
     </div>
     <div class="mailpoet_paragraph">

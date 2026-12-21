@@ -373,84 +373,12 @@
            </div>
           </div>
          </details>
-         <article class="post-24902 post type-post status-publish format-standard has-post-thumbnail hentry category-cinema" id="post-24902" itemscope="" itemtype="https://schema.org/BlogPosting">
-          <div class="row">
-           <div class="col-md-5 post-image-container">
-            <div class="imghoverclass img-margin-center" itemprop="image" itemscope="" itemtype="https://schema.org/ImageObject">
-             <a href="https://www.piccolo-padova.it/ti-presento-i-fotter/" title="Ti presento i Fotter">
-              <img alt="" class="img-responsive wp-post-image" decoding="async" fetchpriority="high" height="935" src="https://www.piccolo-padova.it/wp-content/uploads/tipresentoifotter-1.jpg" width="591"/>
-             </a>
-            </div>
-           </div>
-           <div class="col-md-7 post-text-container postcontent">
-            <div class="postmeta updated color_gray">
-            </div>
-            <header>
-             <a href="https://www.piccolo-padova.it/ti-presento-i-fotter/">
-              <h2 class="entry-title" itemprop="name headline">
-               Ti presento i Fotter
-              </h2>
-             </a>
-             <div class="data-evento">
-              <p>
-               sabato 19 dicembre ore 18.45 e 21.15
-               <br/>
-               domenica 20 dicembre ore 18.45
-               <br/>
-               mercoledì 23 dicembre ore 18.00
-              </p>
-             </div>
-            </header>
-            <div class="entry-content" itemprop="description">
-             <p>
-              Greg Fotter, ormai padre, diffida di Olivia, la fidanzata del figlio Henry. Henry vuole sposarla, e Greg si ritrova a fare il suocero sospettoso come faceva Jack Byrnes con lui nel primo film. Tra gag, equivoci e scontri tra le due famiglie, alla fine si chiarisce tutto in nome della fiducia, e Greg accetta Olivia.
-             </p>
-            </div>
-            <footer>
-            </footer>
-           </div>
-          </div>
-         </article>
-         <article class="post-24697 post type-post status-publish format-standard has-post-thumbnail hentry category-cinema" id="post-24697" itemscope="" itemtype="https://schema.org/BlogPosting">
-          <div class="row">
-           <div class="col-md-5 post-image-container">
-            <div class="imghoverclass img-margin-center" itemprop="image" itemscope="" itemtype="https://schema.org/ImageObject">
-             <a href="https://www.piccolo-padova.it/fatherland-vos/" title="Fatherland">
-              <img alt="" class="img-responsive wp-post-image" decoding="async" height="1024" src="https://www.piccolo-padova.it/wp-content/uploads/fatherland.png" width="691"/>
-             </a>
-            </div>
-           </div>
-           <div class="col-md-7 post-text-container postcontent">
-            <div class="postmeta updated color_gray">
-            </div>
-            <header>
-             <a href="https://www.piccolo-padova.it/fatherland-vos/">
-              <h2 class="entry-title" itemprop="name headline">
-               Fatherland
-              </h2>
-             </a>
-             <div class="data-evento">
-              <p>
-               domenica 20 dicembre ore 21.15
-              </p>
-             </div>
-            </header>
-            <div class="entry-content" itemprop="description">
-             <p>
-              Nell’estate del 1949, all’inizio della Guerra Fredda, Thomas Mann torna in Germania dopo sedici anni di esilio negli Stati Uniti per ricevere il premio Goethe. Insieme alla figlia Erika attraversa il Paese a bordo di una Buick nera, spostandosi dalla Francoforte sotto influenza statunitense fino a Weimar, nell’area controllata dall’Unione Sovietica.
-             </p>
-            </div>
-            <footer>
-            </footer>
-           </div>
-          </div>
-         </article>
          <article class="post-24933 post type-post status-publish format-standard has-post-thumbnail hentry category-cinema" id="post-24933" itemscope="" itemtype="https://schema.org/BlogPosting">
           <div class="row">
            <div class="col-md-5 post-image-container">
             <div class="imghoverclass img-margin-center" itemprop="image" itemscope="" itemtype="https://schema.org/ImageObject">
              <a href="https://www.piccolo-padova.it/il-sale-della-terra-gratis/" title="Il sale della terra (gratis)">
-              <img alt="" class="img-responsive wp-post-image" decoding="async" height="268" src="https://www.piccolo-padova.it/wp-content/uploads/sale-1.jpg" width="188"/>
+              <img alt="" class="img-responsive wp-post-image" decoding="async" fetchpriority="high" height="268" src="https://www.piccolo-padova.it/wp-content/uploads/sale-1.jpg" width="188"/>
              </a>
             </div>
            </div>
@@ -500,12 +428,46 @@
            </div>
           </div>
          </article>
+         <article class="post-24902 post type-post status-publish format-standard has-post-thumbnail hentry category-cinema" id="post-24902" itemscope="" itemtype="https://schema.org/BlogPosting">
+          <div class="row">
+           <div class="col-md-5 post-image-container">
+            <div class="imghoverclass img-margin-center" itemprop="image" itemscope="" itemtype="https://schema.org/ImageObject">
+             <a href="https://www.piccolo-padova.it/ti-presento-i-fotter/" title="Ti presento i Fotter">
+              <img alt="" class="img-responsive wp-post-image" decoding="async" height="935" src="https://www.piccolo-padova.it/wp-content/uploads/tipresentoifotter-1.jpg" width="591"/>
+             </a>
+            </div>
+           </div>
+           <div class="col-md-7 post-text-container postcontent">
+            <div class="postmeta updated color_gray">
+            </div>
+            <header>
+             <a href="https://www.piccolo-padova.it/ti-presento-i-fotter/">
+              <h2 class="entry-title" itemprop="name headline">
+               Ti presento i Fotter
+              </h2>
+             </a>
+             <div class="data-evento">
+              <p>
+               mercoledì 23 dicembre ore 18.00
+              </p>
+             </div>
+            </header>
+            <div class="entry-content" itemprop="description">
+             <p>
+              Greg Fotter, ormai padre, diffida di Olivia, la fidanzata del figlio Henry. Henry vuole sposarla, e Greg si ritrova a fare il suocero sospettoso come faceva Jack Byrnes con lui nel primo film. Tra gag, equivoci e scontri tra le due famiglie, alla fine si chiarisce tutto in nome della fiducia, e Greg accetta Olivia.
+             </p>
+            </div>
+            <footer>
+            </footer>
+           </div>
+          </div>
+         </article>
          <article class="post-24920 post type-post status-publish format-standard has-post-thumbnail hentry category-cinema" id="post-24920" itemscope="" itemtype="https://schema.org/BlogPosting">
           <div class="row">
            <div class="col-md-5 post-image-container">
             <div class="imghoverclass img-margin-center" itemprop="image" itemscope="" itemtype="https://schema.org/ImageObject">
              <a href="https://www.piccolo-padova.it/look-back/" title="Look back">
-              <img alt="" class="lazyload img-responsive wp-post-image" data-sizes="(max-width: 465px) 100vw, 465px" data-src="https://www.piccolo-padova.it/wp-content/uploads/lookback.jpg" decoding="async" height="659" src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20465%20659%22%3E%3C/svg%3E" width="465"/>
+              <img alt="" class="img-responsive wp-post-image" decoding="async" height="659" src="https://www.piccolo-padova.it/wp-content/uploads/lookback.jpg" width="465"/>
              </a>
             </div>
            </div>
@@ -768,6 +730,48 @@
            </div>
           </div>
          </article>
+         <article class="post-24838 post type-post status-publish format-standard has-post-thumbnail hentry category-musica" id="post-24838" itemscope="" itemtype="https://schema.org/BlogPosting">
+          <div class="row">
+           <div class="col-md-5 post-image-container">
+            <div class="imghoverclass img-margin-center" itemprop="image" itemscope="" itemtype="https://schema.org/ImageObject">
+             <a href="https://www.piccolo-padova.it/giselle-gratuito/" title="GISELLE (GRATUITO)">
+              <img alt="" class="lazyload img-responsive wp-post-image" data-src="https://www.piccolo-padova.it/wp-content/uploads/LOCANDINA-GISELLE-2026-pdf-724x1024.jpg" decoding="async" height="1024" src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20724%201024%22%3E%3C/svg%3E" width="724"/>
+             </a>
+            </div>
+           </div>
+           <div class="col-md-7 post-text-container postcontent">
+            <div class="postmeta updated color_gray">
+            </div>
+            <header>
+             <a href="https://www.piccolo-padova.it/giselle-gratuito/">
+              <h2 class="entry-title" itemprop="name headline">
+               GISELLE (GRATUITO)
+              </h2>
+             </a>
+             <div class="data-evento">
+              <p>
+               martedì 29 dicembre – ore 20.30 (ingresso gratuito)
+              </p>
+             </div>
+            </header>
+            <div class="entry-content" itemprop="description">
+             <p>
+              Sono Nicoletta Manni e Timofej Andrijashenko i grandi protagonisti di uno dei più celebri balletti del repertorio romantico, “Giselle”, in scena a ottobre al Teatro alla Scala di Milano, che il Piccolo Teatro propone e proietterà martedì 29 gennaio alle …
+              <a href="https://www.piccolo-padova.it/giselle-gratuito/">
+               Continua
+              </a>
+             </p>
+            </div>
+            <footer>
+             <div class="cast">
+              <p>
+               balletto in differita dal Teatro alla Scala di Milano – con Nicoletta Manni e Timofej Andrijashenko
+              </p>
+             </div>
+            </footer>
+           </div>
+          </div>
+         </article>
          <div class="wp-pagenavi">
           <nav aria-label="Paginazione degli articoli" class="navigation pagination">
            <h2 class="screen-reader-text">
@@ -822,18 +826,18 @@
              </strong>
             </p>
             <div class="mailpoet_paragraph">
-             <input aria-label="Email *" aria-required="true" autocomplete="email" class="mailpoet_text" data-automation-id="form_email" data-parsley-errors-container=".mailpoet_error_1iimh" data-parsley-maxlength="150" data-parsley-minlength="6" data-parsley-required="true" data-parsley-required-message="Questo campo è obbligatorio." data-parsley-type-message="Questo valore dovrebbe essere un indirizzo email valido." id="form_email_1" name="data[form_field_M2QyMTljODBhNzlmX2VtYWls]" placeholder="Email *" required="" title="Email" type="email" value=""/>
-             <span class="mailpoet_error_1iimh">
+             <input aria-label="Email *" aria-required="true" autocomplete="email" class="mailpoet_text" data-automation-id="form_email" data-parsley-errors-container=".mailpoet_error_1et59" data-parsley-maxlength="150" data-parsley-minlength="6" data-parsley-required="true" data-parsley-required-message="Questo campo è obbligatorio." data-parsley-type-message="Questo valore dovrebbe essere un indirizzo email valido." id="form_email_1" name="data[form_field_M2QyMTljODBhNzlmX2VtYWls]" placeholder="Email *" required="" title="Email" type="email" value=""/>
+             <span class="mailpoet_error_1et59">
              </span>
             </div>
             <div class="mailpoet_paragraph">
              <fieldset>
               <label class="mailpoet_checkbox_label" for="mailpoet_checkbox_1">
-               <input aria-required="true" class="mailpoet_checkbox" data-parsley-errors-container=".mailpoet_error_16t9b" data-parsley-group="custom_field_1" data-parsley-required="true" data-parsley-required-message="Questo campo è obbligatorio." id="mailpoet_checkbox_1" name="data[cf_1]" required="" type="checkbox" value="1"/>
+               <input aria-required="true" class="mailpoet_checkbox" data-parsley-errors-container=".mailpoet_error_1i8fq" data-parsley-group="custom_field_1" data-parsley-required="true" data-parsley-required-message="Questo campo è obbligatorio." id="mailpoet_checkbox_1" name="data[cf_1]" required="" type="checkbox" value="1"/>
                Autorizzo al trattamento dei dati personali ai sensi del regolamento UE 2016/679
               </label>
              </fieldset>
-             <span class="mailpoet_error_16t9b">
+             <span class="mailpoet_error_1i8fq">
              </span>
             </div>
             <div class="mailpoet_paragraph">
@@ -1214,8 +1218,8 @@ info@piccolo-padova.it
      </span>
     </h3>
     <div class="mailpoet_paragraph">
-     <input aria-label="Indirizzo email *" aria-required="true" autocomplete="email" class="mailpoet_text" data-automation-id="form_email" data-parsley-errors-container=".mailpoet_error_m0l8g" data-parsley-maxlength="150" data-parsley-minlength="6" data-parsley-required="true" data-parsley-required-message="Questo campo è obbligatorio." data-parsley-type-message="Questo valore dovrebbe essere un indirizzo email valido." id="form_email_6" name="data[form_field_M2QyMTljODBhNzlmX2VtYWls]" placeholder="Indirizzo email *" required="" title="Indirizzo email" type="email" value=""/>
-     <span class="mailpoet_error_m0l8g">
+     <input aria-label="Indirizzo email *" aria-required="true" autocomplete="email" class="mailpoet_text" data-automation-id="form_email" data-parsley-errors-container=".mailpoet_error_34sta" data-parsley-maxlength="150" data-parsley-minlength="6" data-parsley-required="true" data-parsley-required-message="Questo campo è obbligatorio." data-parsley-type-message="Questo valore dovrebbe essere un indirizzo email valido." id="form_email_6" name="data[form_field_M2QyMTljODBhNzlmX2VtYWls]" placeholder="Indirizzo email *" required="" title="Indirizzo email" type="email" value=""/>
+     <span class="mailpoet_error_34sta">
      </span>
     </div>
     <div class="mailpoet_paragraph">

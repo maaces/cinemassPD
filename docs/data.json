@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T09:08:11.637691",
+  "generated_at": "2026-12-21T09:10:11.212775",
   "movies": [
     {
       "title": "Avengers: Doomsday",
@@ -3937,27 +3937,6 @@
       ]
     },
     {
-      "title": "Storie parallele",
-      "director": "Asghar Farhadi",
-      "duration_min": 139,
-      "poster_url": "https://www.movieconnection.it/wp-content/uploads/2026/12/storie-parallele-poster.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=iSvWJaFBFIM",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Storie%20parallele%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/storie%20parallele/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1157869",
-      "detail_url": "https://www.movieconnection.it/proiezione/storie-parallele-asghar-farhadi-francia-italia-belgio-2026-139/2026-12-20/",
-      "showtimes": [
-        {
-          "date": "2026-12-22",
-          "time": "20:30",
-          "cinema": "Lux",
-          "price": null,
-          "note": "V.O.S.",
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
       "title": "Club Kid",
       "director": "Jordan Firstman",
       "duration_min": 121,
@@ -3966,11 +3945,32 @@
       "trailer_search_url": "https://www.youtube.com/results?search_query=Club%20Kid%20trailer",
       "letterboxd_url": "https://letterboxd.com/search/films/club%20kid/",
       "tmdb_url": "https://www.themoviedb.org/movie/1585239",
-      "detail_url": "https://www.movieconnection.it/proiezione/club-kid-jordan-firstman-usa-2026-121/2026-12-20/",
+      "detail_url": "https://www.movieconnection.it/proiezione/club-kid-jordan-firstman-usa-2026-121-vos/",
       "showtimes": [
         {
           "date": "2026-12-22",
           "time": "18:00",
+          "cinema": "Lux",
+          "price": null,
+          "note": "V.O.S.",
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "Storie parallele",
+      "director": "Asghar Farhadi",
+      "duration_min": 139,
+      "poster_url": "https://www.movieconnection.it/wp-content/uploads/2026/12/storie-parallele-poster.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=iSvWJaFBFIM",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Storie%20parallele%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/storie%20parallele/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1157869",
+      "detail_url": "https://www.movieconnection.it/proiezione/storie-parallele-asghar-farhadi-francia-italia-belgio-2026-139-vos/",
+      "showtimes": [
+        {
+          "date": "2026-12-22",
+          "time": "20:30",
           "cinema": "Lux",
           "price": null,
           "note": "V.O.S.",
@@ -4211,6 +4211,313 @@
       ]
     },
     {
+      "title": "Fjord",
+      "director": "Cristian Mungiu",
+      "duration_min": 146,
+      "poster_url": "https://www.movieconnection.it/wp-content/uploads/2026/12/fjord-poster.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=4L8XzvLxyuY",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Fjord%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/fjord/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1401459",
+      "detail_url": "https://www.movieconnection.it/proiezione/fjord-cristian-mungiu-norv-rom-svezia-finl-dan-francia-2026-146-vos/",
+      "showtimes": [
+        {
+          "date": "2026-12-28",
+          "time": "20:30",
+          "cinema": "Lux",
+          "price": null,
+          "note": "V.O.S.",
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "Jumpers - Un salto tra gli animali",
+      "director": "Daniel Chong",
+      "duration_min": 104,
+      "poster_url": "https://www.movieconnection.it/wp-content/uploads/2026/12/jumpers-poster.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=2uY7k1iStq4",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Jumpers%20-%20Un%20salto%20tra%20gli%20animali%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/jumpers%20-%20un%20salto%20tra%20gli%20animali/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1327819",
+      "detail_url": "https://www.movieconnection.it/proiezione/jumpers-un-salto-tra-gli-animali-daniel-chong-usa-2026-104/",
+      "showtimes": [
+        {
+          "date": "2026-12-29",
+          "time": "10:30",
+          "cinema": "Lux",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "La notte delle fragole",
+      "director": "Alessandro Genovesi",
+      "duration_min": 91,
+      "poster_url": "https://www.esperiapadova.it/data/img/919/locandina-jpgfragoe-40fdc669a1888163583ec0bdfec59fa5.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=BaevOlsiAjI",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=La%20notte%20delle%20fragole%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/la%20notte%20delle%20fragole/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1708090",
+      "detail_url": "https://www.esperiapadova.it/Post?postid=919",
+      "showtimes": [
+        {
+          "date": "2026-12-21",
+          "time": "14:00",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER 4K",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "00:05",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER 4K · Dopo mezzanotte (serata del 21/12)",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-22",
+          "time": "14:00",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER 4K",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "10:25",
+          "cinema": "The Space (Limena)",
+          "price": "da 7,99 €",
+          "note": "Proiezione LASER 4K",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-23",
+          "time": "13:05",
+          "cinema": "The Space (Limena)",
+          "price": "da 7,99 €",
+          "note": "Proiezione LASER",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-24",
+          "time": "01:15",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER 4K · Dopo mezzanotte (serata del 23/12)",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-24",
+          "time": "10:25",
+          "cinema": "The Space (Limena)",
+          "price": "da 7,99 €",
+          "note": "Proiezione LASER 4K",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-24",
+          "time": "13:05",
+          "cinema": "The Space (Limena)",
+          "price": "da 7,99 €",
+          "note": "Proiezione LASER",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-25",
+          "time": "00:25",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER 4K · Dopo mezzanotte (serata del 24/12)",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-26",
+          "time": "21:15",
+          "cinema": "Piccolo Teatro",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "Il re dei re - La più grande storia mai raccontata",
+      "director": "장성호",
+      "duration_min": 104,
+      "poster_url": "https://image.tmdb.org/t/p/w500/7DHrQ1Ad8ozibrc8kdboruclHey.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=XevRk94SJss",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Il%20Re%20dei%20Re.%20la%20Pi%C3%B9%20Grande%20Storia%20Mai%20Raccontata%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/il%20re%20dei%20re.%20la%20pi%C3%B9%20grande%20storia%20mai%20raccontata/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1181107",
+      "detail_url": "https://www.thespacecinema.it/film/il-re-dei-re-la-piu-grande-storia-mai-raccontata",
+      "showtimes": [
+        {
+          "date": "2026-12-23",
+          "time": "10:35",
+          "cinema": "The Space (Limena)",
+          "price": "da 8,99 €",
+          "note": "Extra · Proiezione LASER",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-24",
+          "time": "10:35",
+          "cinema": "The Space (Limena)",
+          "price": "da 8,99 €",
+          "note": "Extra · Proiezione LASER",
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "Il corsetto",
+      "director": "Louis Clichy",
+      "duration_min": 90,
+      "poster_url": "https://image.tmdb.org/t/p/w500/lPZw3Wi90kehMvcCzSFLgaS7PU2.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=RwqnXCS-SPE",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Il%20Corsetto%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/il%20corsetto/",
+      "tmdb_url": "https://www.themoviedb.org/movie/947493",
+      "detail_url": "https://www.thespacecinema.it/film/il-corsetto",
+      "showtimes": [
+        {
+          "date": "2026-12-23",
+          "time": "10:30",
+          "cinema": "The Space (Limena)",
+          "price": "da 7,99 €",
+          "note": "Proiezione LASER 4K",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-24",
+          "time": "10:30",
+          "cinema": "The Space (Limena)",
+          "price": "da 7,99 €",
+          "note": "Proiezione LASER 4K",
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "Bentornati al Sud",
+      "director": "Luca Miniero",
+      "duration_min": 105,
+      "poster_url": "https://image.tmdb.org/t/p/w500/9SLszcveyXSQZoaoX0XLhd0306R.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=1-Wb7cnJSN8",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Bentornati%20al%20Sud%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/bentornati%20al%20sud/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1493004",
+      "detail_url": "https://www.thespacecinema.it/film/bentornati-al-sud",
+      "showtimes": [
+        {
+          "date": "2026-12-25",
+          "time": "00:05",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER 4K · ANTEPRIMA · Dopo mezzanotte (serata del 24/12)",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-25",
+          "time": "16:20",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER 4K",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-25",
+          "time": "19:00",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER 4K",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-25",
+          "time": "21:40",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER 4K",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-26",
+          "time": "16:20",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER 4K",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-26",
+          "time": "19:00",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER 4K",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-26",
+          "time": "21:40",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER 4K",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-27",
+          "time": "16:20",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER 4K",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-27",
+          "time": "19:00",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER 4K",
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-27",
+          "time": "21:40",
+          "cinema": "The Space (Limena)",
+          "price": "da 9,99 €",
+          "note": "Proiezione LASER 4K",
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "Oceania",
+      "director": "Thomas Kail",
+      "duration_min": 116,
+      "poster_url": "https://image.tmdb.org/t/p/w500/qGBsnlY3I4oCralPHjWfiZXXvWX.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=gYHPyURAMig",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Oceania%20%28live%20Action%202026%29%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/oceania/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1108427",
+      "detail_url": "https://www.thespacecinema.it/film/oceania-live-action-2026",
+      "showtimes": [
+        {
+          "date": "2026-12-27",
+          "time": "10:30",
+          "cinema": "The Space (Limena)",
+          "price": "da 3,99 €",
+          "note": "Cinemapark · Proiezione LASER 4K",
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
       "title": "Look Back",
       "director": "Kore’eda Hirokazu",
       "duration_min": 100,
@@ -4311,35 +4618,6 @@
       ]
     },
     {
-      "title": "Il rumore delle cose nuove",
-      "director": "Paolo Genovese",
-      "duration_min": 113,
-      "poster_url": "https://image.tmdb.org/t/p/w500/2Wq59OquoiAmgs1A86FfJcnzxfs.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=KKWO4jLB24U",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Il%20rumore%20delle%20cose%20nuove%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/il%20rumore%20delle%20cose%20nuove/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1544126",
-      "detail_url": "https://www.cinemarex.it/evento?eventName=il_rumore_delle_cose_nuove",
-      "showtimes": [
-        {
-          "date": "2026-12-27",
-          "time": "21:15",
-          "cinema": "Piccolo Teatro",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-30",
-          "time": "18:00",
-          "cinema": "Piccolo Teatro",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
       "title": "L&#039;innocenza",
       "director": "H. Kore-eda",
       "duration_min": 125,
@@ -4424,99 +4702,6 @@
       ]
     },
     {
-      "title": "La notte delle fragole",
-      "director": "Alessandro Genovesi",
-      "duration_min": 91,
-      "poster_url": "https://www.esperiapadova.it/data/img/919/locandina-jpgfragoe-40fdc669a1888163583ec0bdfec59fa5.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=BaevOlsiAjI",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=La%20notte%20delle%20fragole%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/la%20notte%20delle%20fragole/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1708090",
-      "detail_url": "https://www.esperiapadova.it/Post?postid=919",
-      "showtimes": [
-        {
-          "date": "2026-12-21",
-          "time": "14:00",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-22",
-          "time": "00:05",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K · Dopo mezzanotte (serata del 21/12)",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-22",
-          "time": "14:00",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-23",
-          "time": "10:25",
-          "cinema": "The Space (Limena)",
-          "price": "da 7,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-23",
-          "time": "13:05",
-          "cinema": "The Space (Limena)",
-          "price": "da 7,99 €",
-          "note": "Proiezione LASER",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-24",
-          "time": "01:15",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K · Dopo mezzanotte (serata del 23/12)",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-24",
-          "time": "10:25",
-          "cinema": "The Space (Limena)",
-          "price": "da 7,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-24",
-          "time": "13:05",
-          "cinema": "The Space (Limena)",
-          "price": "da 7,99 €",
-          "note": "Proiezione LASER",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-25",
-          "time": "00:25",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K · Dopo mezzanotte (serata del 24/12)",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-26",
-          "time": "21:15",
-          "cinema": "Piccolo Teatro",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
       "title": "Il fuoco che ti porti dentro",
       "director": "Edoardo De Angelis",
       "duration_min": 93,
@@ -4596,6 +4781,35 @@
       ]
     },
     {
+      "title": "Il rumore delle cose nuove",
+      "director": "Paolo Genovese",
+      "duration_min": 113,
+      "poster_url": "https://www.piccolo-padova.it/wp-content/uploads/rumore-718x1024.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=KKWO4jLB24U",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Il%20rumore%20delle%20cose%20nuove%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/il%20rumore%20delle%20cose%20nuove/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1544126",
+      "detail_url": "https://www.piccolo-padova.it/il-rumore-delle-cose-nuove/",
+      "showtimes": [
+        {
+          "date": "2026-12-27",
+          "time": "21:15",
+          "cinema": "Piccolo Teatro",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2026-12-30",
+          "time": "18:00",
+          "cinema": "Piccolo Teatro",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
       "title": "Behemoth! - Una vita. Da ricomporre.",
       "director": "Tony Gilroy",
       "duration_min": 127,
@@ -4665,178 +4879,6 @@
           "cinema": "Piccolo Teatro",
           "price": null,
           "note": null,
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
-      "title": "Il Re dei Re. la Più Grande Storia Mai Raccontata",
-      "director": null,
-      "duration_min": 104,
-      "poster_url": null,
-      "trailer_url": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Il%20Re%20dei%20Re.%20la%20Pi%C3%B9%20Grande%20Storia%20Mai%20Raccontata%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/il%20re%20dei%20re.%20la%20pi%C3%B9%20grande%20storia%20mai%20raccontata/",
-      "tmdb_url": null,
-      "detail_url": "https://www.thespacecinema.it/film/il-re-dei-re-la-piu-grande-storia-mai-raccontata",
-      "showtimes": [
-        {
-          "date": "2026-12-23",
-          "time": "10:35",
-          "cinema": "The Space (Limena)",
-          "price": "da 8,99 €",
-          "note": "Extra · Proiezione LASER",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-24",
-          "time": "10:35",
-          "cinema": "The Space (Limena)",
-          "price": "da 8,99 €",
-          "note": "Extra · Proiezione LASER",
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
-      "title": "Il Corsetto",
-      "director": null,
-      "duration_min": 90,
-      "poster_url": null,
-      "trailer_url": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Il%20Corsetto%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/il%20corsetto/",
-      "tmdb_url": null,
-      "detail_url": "https://www.thespacecinema.it/film/il-corsetto",
-      "showtimes": [
-        {
-          "date": "2026-12-23",
-          "time": "10:30",
-          "cinema": "The Space (Limena)",
-          "price": "da 7,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-24",
-          "time": "10:30",
-          "cinema": "The Space (Limena)",
-          "price": "da 7,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
-      "title": "Bentornati al Sud",
-      "director": null,
-      "duration_min": null,
-      "poster_url": null,
-      "trailer_url": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Bentornati%20al%20Sud%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/bentornati%20al%20sud/",
-      "tmdb_url": null,
-      "detail_url": "https://www.thespacecinema.it/film/bentornati-al-sud",
-      "showtimes": [
-        {
-          "date": "2026-12-25",
-          "time": "00:05",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K · ANTEPRIMA · Dopo mezzanotte (serata del 24/12)",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-25",
-          "time": "16:20",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-25",
-          "time": "19:00",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-25",
-          "time": "21:40",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-26",
-          "time": "16:20",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-26",
-          "time": "19:00",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-26",
-          "time": "21:40",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-27",
-          "time": "16:20",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-27",
-          "time": "19:00",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2026-12-27",
-          "time": "21:40",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
-      "title": "Oceania (live Action 2026)",
-      "director": null,
-      "duration_min": 116,
-      "poster_url": null,
-      "trailer_url": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Oceania%20%28live%20Action%202026%29%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/oceania/",
-      "tmdb_url": null,
-      "detail_url": "https://www.thespacecinema.it/film/oceania-live-action-2026",
-      "showtimes": [
-        {
-          "date": "2026-12-27",
-          "time": "10:30",
-          "cinema": "The Space (Limena)",
-          "price": "da 3,99 €",
-          "note": "Cinemapark · Proiezione LASER 4K",
           "date_uncertain": false
         }
       ]
