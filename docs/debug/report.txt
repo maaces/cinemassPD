@@ -1,11 +1,11 @@
-Report generato il 21/12/2026 22:16 (ora italiana)
+Report generato il 22/12/2026 20:34 (ora italiana)
 ============================================================
 
 ## Cineplex (Due Carrare)
 URL: https://pd.cineplexmoderno.cineplexmoderno.it/
 Scraper: tickets18
 Film trovati: 15
-Orari trovati: 383 (di cui con data non riconosciuta: 0)
+Orari trovati: 351 (di cui con data non riconosciuta: 0)
 Errore: nessuno
 HTML ripulito: https://maaces.github.io/cinemassPD/debug/cineplex-due-carrare.txt
 
@@ -13,22 +13,22 @@ HTML ripulito: https://maaces.github.io/cinemassPD/debug/cineplex-due-carrare.tx
 URL: https://multiastra.it/
 Scraper: wp_remotefilm
 Film trovati: 4
-Orari trovati: 12 (di cui con data non riconosciuta: 0)
+Orari trovati: 8 (di cui con data non riconosciuta: 0)
 Errore: nessuno
 HTML ripulito: https://maaces.github.io/cinemassPD/debug/multiastra.txt
 
 ## Porto Astra
 URL: https://portoastra.it/
 Scraper: wp_remotefilm
-Film trovati: 7
-Orari trovati: 31 (di cui con data non riconosciuta: 0)
+Film trovati: 9
+Orari trovati: 195 (di cui con data non riconosciuta: 0)
 Errore: nessuno
 HTML ripulito: https://maaces.github.io/cinemassPD/debug/porto-astra.txt
 
 ## Lux
 URL: https://www.movieconnection.it/lux/
 Scraper: movieconnection
-Film trovati: 10
+Film trovati: 9
 Orari trovati: 12 (di cui con data non riconosciuta: 0)
 Errore: nessuno
 HTML ripulito: https://maaces.github.io/cinemassPD/debug/lux.txt
@@ -43,16 +43,16 @@ HTML ripulito: https://maaces.github.io/cinemassPD/debug/fronte-del-porto.txt
 
 ## The Space (Limena)
 URL: https://www.thespacecinema.it/cinema/limena/al-cinema
-STATO: aggiornato in locale (run_space_only.py), 279 orari salvati
+STATO: aggiornato in locale (run_space_only.py), 235 orari salvati
 
 ## Cinema Rex
 URL: https://www.cinemarex.it/
 Scraper: cinema_rex
-Film trovati: 9
-Orari trovati: 10 (di cui con data non riconosciuta: 0)
-Errore: TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.
+Film trovati: 8
+Orari trovati: 8 (di cui con data non riconosciuta: 0)
+Errore: TimeoutError: Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - waiting for locator("#day-content div.movie") to be visible
+  - navigating to "https://www.cinemarex.it/", waiting until "domcontentloaded"
  (orari presi dall'ultimo aggiornamento riuscito)
 HTML ripulito: non disponibile
 
