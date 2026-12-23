@@ -1,27 +1,27 @@
-Report generato il 22/12/2026 20:34 (ora italiana)
+Report generato il 23/12/2026 20:14 (ora italiana)
 ============================================================
 
 ## Cineplex (Due Carrare)
 URL: https://pd.cineplexmoderno.cineplexmoderno.it/
 Scraper: tickets18
 Film trovati: 15
-Orari trovati: 351 (di cui con data non riconosciuta: 0)
+Orari trovati: 311 (di cui con data non riconosciuta: 0)
 Errore: nessuno
 HTML ripulito: https://maaces.github.io/cinemassPD/debug/cineplex-due-carrare.txt
 
 ## Multiastra
 URL: https://multiastra.it/
 Scraper: wp_remotefilm
-Film trovati: 4
-Orari trovati: 8 (di cui con data non riconosciuta: 0)
+Film trovati: 7
+Orari trovati: 69 (di cui con data non riconosciuta: 0)
 Errore: nessuno
 HTML ripulito: https://maaces.github.io/cinemassPD/debug/multiastra.txt
 
 ## Porto Astra
 URL: https://portoastra.it/
 Scraper: wp_remotefilm
-Film trovati: 9
-Orari trovati: 195 (di cui con data non riconosciuta: 0)
+Film trovati: 8
+Orari trovati: 179 (di cui con data non riconosciuta: 0)
 Errore: nessuno
 HTML ripulito: https://maaces.github.io/cinemassPD/debug/porto-astra.txt
 
@@ -43,16 +43,16 @@ HTML ripulito: https://maaces.github.io/cinemassPD/debug/fronte-del-porto.txt
 
 ## The Space (Limena)
 URL: https://www.thespacecinema.it/cinema/limena/al-cinema
-STATO: aggiornato in locale (run_space_only.py), 235 orari salvati
+STATO: aggiornato in locale (run_space_only.py), 189 orari salvati
 
 ## Cinema Rex
 URL: https://www.cinemarex.it/
 Scraper: cinema_rex
-Film trovati: 8
-Orari trovati: 8 (di cui con data non riconosciuta: 0)
-Errore: TimeoutError: Page.goto: Timeout 60000ms exceeded.
+Film trovati: 6
+Orari trovati: 6 (di cui con data non riconosciuta: 0)
+Errore: TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.
 Call log:
-  - navigating to "https://www.cinemarex.it/", waiting until "domcontentloaded"
+  - waiting for locator("#day-content div.movie") to be visible
  (orari presi dall'ultimo aggiornamento riuscito)
 HTML ripulito: non disponibile
 
@@ -60,7 +60,7 @@ HTML ripulito: non disponibile
 URL: https://www.esperiapadova.it/Blog?category=1
 Scraper: esperia
 Film trovati: 5
-Orari trovati: 7 (di cui con data non riconosciuta: 0)
+Orari trovati: 5 (di cui con data non riconosciuta: 0)
 Errore: nessuno
 HTML ripulito: https://maaces.github.io/cinemassPD/debug/cinema-esperia.txt
 
