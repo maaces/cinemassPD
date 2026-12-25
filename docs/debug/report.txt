@@ -1,11 +1,11 @@
-Report generato il 24/12/2026 20:08 (ora italiana)
+Report generato il 25/12/2026 19:56 (ora italiana)
 ============================================================
 
 ## Cineplex (Due Carrare)
 URL: https://pd.cineplexmoderno.cineplexmoderno.it/
 Scraper: tickets18
-Film trovati: 13
-Orari trovati: 270 (di cui con data non riconosciuta: 0)
+Film trovati: 12
+Orari trovati: 250 (di cui con data non riconosciuta: 0)
 Errore: nessuno
 HTML ripulito: https://maaces.github.io/cinemassPD/debug/cineplex-due-carrare.txt
 
@@ -13,15 +13,15 @@ HTML ripulito: https://maaces.github.io/cinemassPD/debug/cineplex-due-carrare.tx
 URL: https://multiastra.it/
 Scraper: wp_remotefilm
 Film trovati: 7
-Orari trovati: 63 (di cui con data non riconosciuta: 0)
+Orari trovati: 57 (di cui con data non riconosciuta: 0)
 Errore: nessuno
 HTML ripulito: https://maaces.github.io/cinemassPD/debug/multiastra.txt
 
 ## Porto Astra
 URL: https://portoastra.it/
 Scraper: wp_remotefilm
-Film trovati: 8
-Orari trovati: 159 (di cui con data non riconosciuta: 0)
+Film trovati: 6
+Orari trovati: 135 (di cui con data non riconosciuta: 0)
 Errore: nessuno
 HTML ripulito: https://maaces.github.io/cinemassPD/debug/porto-astra.txt
 
@@ -43,7 +43,7 @@ HTML ripulito: non disponibile
 
 ## The Space (Limena)
 URL: https://www.thespacecinema.it/cinema/limena/al-cinema
-STATO: aggiornato in locale (run_space_only.py), 129 orari salvati
+STATO: aggiornato in locale (run_space_only.py), 70 orari salvati
 
 ## Cinema Rex
 URL: https://www.cinemarex.it/
