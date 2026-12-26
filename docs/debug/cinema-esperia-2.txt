@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="it">
+ <head>
+ </head>
+ <body>
+  <div class="shadowbox" id="shadowbox" name="shadowbox">
+   <div class="shadow_commandbox">
+    <div class="shadow_closeshadowbox" id="closeshadowbox">
+    </div>
+   </div>
+   <div class="shadow_centralbox" id="centralbox">
+   </div>
+  </div>
+  <div class="messagebox" id="messagebox" name="messagebox">
+   <div class="messagetextbox" id="messagetextbox">
+   </div>
+  </div>
+  <div class="topbarwrapper" id="topbarhiddennavibar">
+   <div class="topbartitlebox" id="topbartitlebox">
+    <div class="topbarlogo">
+     <div class="topbarlogodiv" id="logopage">
+     </div>
+    </div>
+    <div class="topbarmenu">
+     <div class="topbartopbar_social" id="topbar_social">
+      <div class="topbarsocialslinks">
+      </div>
+      <div class="topbarplugin" id="plugin">
+      </div>
+     </div>
+     <div class="topbartopbar_menu">
+      <div class="topbarvoice">
+       <a class="topbara-link" href="https://www.esperiapadova.it/">
+        Home
+       </a>
+      </div>
+     </div>
+    </div>
+    <div class="topbarhamburger" data-op="false">
+    </div>
+   </div>
+  </div>
+  <div class="topbarupperspace">
+  </div>
+  <div class="topbarwrapperdown" mainwrapper="">
+   <div class="anchor" id="#ChiSiamo">
+   </div>
+   <div class="Bstrip">
+    <div class="Bcentral">
+     <div class="blog_control">
+      <div class="Bfotoblog">
+      </div>
+      <div class="Bsearchbox">
+       <div class="Bboxestitle">
+        Ricerca libera
+       </div>
+       <form class="search_tbox">
+        <input class="search_text" name="blog-search" placeholder="cerca..." type="text" value=""/>
+        <input class="search_button" type="submit" value=""/>
+       </form>
+      </div>
+      <div class="Bselectsearchbox">
+       <div class="Bboxestitle">
+        Categorie
+       </div>
+       <div class="wrapper_section_content">
+        <a href="?category=">
+         <div class="Bcategorylist">
+          Tutti
+         </div>
+        </a>
+        <a href="?category=1">
+         <div class="Bcategorylist">
+          Programmazione cinematografica (13)
+         </div>
+        </a>
+        <a href="?category=2">
+         <div class="Bcategorylist">
+          Rappresentazioni teatrali (1)
+         </div>
+        </a>
+       </div>
+      </div>
+     </div>
+     <div class="blog_view">
+      <div id="post_table">
+       <div class="blog_post">
+        <a class="show" href="./Post?postid=916">
+         <img class="Bfotopost" src="data/img/916/promozione-natalizia-8bcbc1f07edc3fdeb738e25994340b57.jpg"/>
+        </a>
+        <a href="?category=1">
+         <div class="Bcategorybutton">
+          Programmazione cinematografica
+         </div>
+        </a>
+        <div class="news_article">
+         <a class="show" href="./Post?postid=916">
+          <div class="Btitle">
+           BABBO NATALE ANCHE QUEST′ANNO
+          </div>
+          <div class="Bsubtitle">
+           Dal 18 dicembre al 31 gennaio: Paghi tre e vedi quattro
+          </div>
+         </a>
+         <a class="show" href="./Post?postid=916">
+          <div class="readmore-content" data-truncated-length="300">
+           <div class="Btext">
+            Anche per il prossimo periodo natalizio riproponiamo la promozione che è stata molto gradita l′anno scorso allungando un po′ i tempi.
+            <br/>
+            Ogni TRE film visti dal 18 dicembre 2026 al 31 gennaio 2027 da...
+           </div>
+          </div>
+         </a>
+         <div class="news_date">
+          <div class="news_date_icon">
+          </div>
+          <div class="Btext">
+           15-12-2026
+          </div>
+         </div>
+         <div class="Bsocial">
+          <a href="http://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.esperiapadova.it%2F./Post%3Fpostid%3D916" target="_blank">
+           <img class="Bsocialicon" src="https://www.esperiapadova.it/img/Facebook.svg.php?Color=0,0,0"/>
+          </a>
+          <a href="http://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fwww.esperiapadova.it%2F./Post%3Fpostid%3D916" target="_blank">
+           <img class="Bsocialicon" src="https://www.esperiapadova.it/img/Linkedin.svg.php?Color=0,0,0"/>
+          </a>
+          <a href="https://twitter.com/share?url=https%3A%2F%2Fwww.esperiapadova.it%2F./Post%3Fpostid%3D916" target="_blank">
+           <img class="Bsocialicon" src="https://www.esperiapadova.it/img/Twitter.svg.php?Color=0,0,0"/>
+          </a>
+         </div>
+        </div>
+       </div>
+       <div class="blog_post">
+        <a class="show" href="./Post?postid=899">
+         <img class="Bfotopost" src="data/img/899/1793784117870.jpg"/>
+        </a>
+        <a href="?category=1">
+         <div class="Bcategorybutton">
+          Programmazione cinematografica
+         </div>
+        </a>
+        <div class="news_article">
+         <a class="show" href="./Post?postid=899">
+          <div class="Btitle">
+           CINEMA ESPERIA PER LA SCUOLA
+          </div>
+          <div class="Bsubtitle">
+          </div>
+         </a>
+         <a class="show" href="./Post?postid=899">
+          <div class="readmore-content" data-truncated-length="300">
+           <div class="Btext">
+            Anche il Cinema Esperia il 3 novembre ha partecipato con l′IT "Belzoni" all′eccezionale anteprima nazionale del film
+            <br/>
+            SE DOMANI NON TORNO
+            <br/>
+            Altre classi dello stesso istituto hanno partecipato all...
+           </div>
+          </div>
+         </a>
+         <div class="news_date">
+          <div class="news_date_icon">
+          </div>
+          <div class="Btext">
+           03-12-2026
+          </div>
+         </div>
+         <div class="Bsocial">
+          <a href="http://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.esperiapadova.it%2F./Post%3Fpostid%3D899" target="_blank">
+           <img class="Bsocialicon" src="https://www.esperiapadova.it/img/Facebook.svg.php?Color=0,0,0"/>
+          </a>
+          <a href="http://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fwww.esperiapadova.it%2F./Post%3Fpostid%3D899" target="_blank">
+           <img class="Bsocialicon" src="https://www.esperiapadova.it/img/Linkedin.svg.php?Color=0,0,0"/>
+          </a>
+          <a href="https://twitter.com/share?url=https%3A%2F%2Fwww.esperiapadova.it%2F./Post%3Fpostid%3D899" target="_blank">
+           <img class="Bsocialicon" src="https://www.esperiapadova.it/img/Twitter.svg.php?Color=0,0,0"/>
+          </a>
+         </div>
+        </div>
+       </div>
+       <div class="blog_post">
+        <a class="show" href="./Post?postid=465">
+         <img class="Bfotopost" src=""/>
+        </a>
+        <a href="?category=1">
+         <div class="Bcategorybutton">
+          Programmazione cinematografica
+         </div>
+        </a>
+        <div class="news_article">
+         <a class="show" href="./Post?postid=465">
+          <div class="Btitle">
+           CONTATTI TELEFONICI
+          </div>
+          <div class="Bsubtitle">
+           per contattare telefonicamente la sala si prega di utilizzare il numero 049 872 2711 che risponde negli orari di apertura. Grazie
+          </div>
+         </a>
+         <a class="show" href="./Post?postid=465">
+          <div class="readmore-content" data-truncated-length="300">
+           <div class="Btext">
+            ...
+           </div>
+          </div>
+         </a>
+         <div class="news_date">
+          <div class="news_date_icon">
+          </div>
+          <div class="Btext">
+           27-01-2026
+          </div>
+         </div>
+         <div class="Bsocial">
+          <a href="http://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.esperiapadova.it%2F./Post%3Fpostid%3D465" target="_blank">
+           <img class="Bsocialicon" src="https://www.esperiapadova.it/img/Facebook.svg.php?Color=0,0,0"/>
+          </a>
+          <a href="http://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fwww.esperiapadova.it%2F./Post%3Fpostid%3D465" target="_blank">
+           <img class="Bsocialicon" src="https://www.esperiapadova.it/img/Linkedin.svg.php?Color=0,0,0"/>
+          </a>
+          <a href="https://twitter.com/share?url=https%3A%2F%2Fwww.esperiapadova.it%2F./Post%3Fpostid%3D465" target="_blank">
+           <img class="Bsocialicon" src="https://www.esperiapadova.it/img/Twitter.svg.php?Color=0,0,0"/>
+          </a>
+         </div>
+        </div>
+       </div>
+      </div>
+      <div class="w3-bar">
+       <a class="w3-button" href="#">
+        «
+       </a>
+       <a class="pagingbutton" href="?pagination=1&amp;category=1&amp;blog-search=">
+        1
+       </a>
+       <a class="pagingbutton" href="?pagination=2&amp;category=1&amp;blog-search=">
+        2
+       </a>
+       <a class="w3-button" href="#">
+        »
+       </a>
+      </div>
+     </div>
+    </div>
+   </div>
+   <div class="footer_bottom">
+    <div class="footer_bottom_wrapper">
+     <div class="copyright">
+      <p class="contrast">
+       © - Adjectives -
+       <a href="https://www.bdfcommunication.it">
+        BDF communication
+       </a>
+       - 2026 -
+       <a class="contrast" href="./Privacy" target="new">
+        <b>
+         Privacy Policy
+        </b>
+       </a>
+      </p>
+     </div>
+     <div align="right" class="poweredby">
+      <img src="https://www.esperiapadova.it/img/googlecloud.svg.php?Color=212,4,36"/>
+     </div>
+     <br/>
+    </div>
+    <div id="owa-tracker-post-container">
+    </div>
+   </div>
+  </div>
+ </body>
+</html>

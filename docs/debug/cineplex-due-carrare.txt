@@ -70,6 +70,16 @@
         </div>
        </li>
        <li class="nav-item dropdown">
+        <a aria-expanded="false" aria-haspopup="true" class="nav-link dropdown-toggle" data-toggle="dropdown" href="#" id="info-e-regolamento" role="button">
+         INFO E REGOLAMENTO
+        </a>
+        <div aria-labelledby="info-e-regolamento" class="dropdown-menu">
+         <a class="dropdown-item" href="/p/info-e-regolamento-03651aff-c92d-4202-85bf-4c2c03b14128" target="_self">
+          Regolamento
+         </a>
+        </div>
+       </li>
+       <li class="nav-item dropdown">
         <a aria-expanded="false" aria-haspopup="true" class="nav-link dropdown-toggle" data-toggle="dropdown" href="#" id="cerchiamo-te" role="button">
          CERCHIAMO TE!
         </a>
@@ -1185,22 +1195,9 @@
           </li>
           <li class="" data-slide-to="5" data-target="#carousel-homepage">
           </li>
-          <li class="" data-slide-to="6" data-target="#carousel-homepage">
-          </li>
          </ol>
          <div class="carousel-inner">
           <div class="carousel-item item active">
-           <a href="https://pd.cineplexmoderno.cineplexmoderno.it/film/173213" target="_self">
-            <img class="w-100" src="https://cdn.18tickets.net/impero/uploads/cms/carousel/image/26038/pd-prev-jumanji-open-world-aperte-slider-900x500.png"/>
-           </a>
-           <div class="carousel-caption d-none d-md-block">
-            <h5>
-            </h5>
-            <p>
-            </p>
-           </div>
-          </div>
-          <div class="carousel-item item">
            <a href="https://pd.cineplexmoderno.cineplexmoderno.it/film/174269" target="_self">
             <img class="w-100" src="https://cdn.18tickets.net/impero/uploads/cms/carousel/image/26039/pd-prev-werwulf-aperte-slider-900x500.png"/>
            </a>
@@ -1317,19 +1314,6 @@
           <div class="splide splide-index" id="splide-events-date">
            <div class="splide__track">
             <ul class="splide__list">
-             <li class="splide__slide">
-              <div class="m18-day-elem select-date" data-target="2026-12-25">
-               <div class="m18-day-line-1">
-                25
-               </div>
-               <div class="m18-day-line-2">
-                Dicembre
-               </div>
-               <div class="m18-day-line-3">
-                Venerdì
-               </div>
-              </div>
-             </li>
              <li class="splide__slide">
               <div class="m18-day-elem select-date" data-target="2026-12-26">
                <div class="m18-day-line-1">
@@ -1558,50 +1542,6 @@
                 <div class="time-select__place">
                  <i class="fa fa-calendar">
                  </i>
-                 Venerdì 25/12/2026
-                 <br/>
-                 <a href="http://maps.google.com/?q=Via Antonio de Curtis, 14, 35020, Due Carrare, PD" rel="tooltip" target="_blank" title="Via Antonio de Curtis, 14, 35020, Due Carrare, PD">
-                  <i class="fa fa-map-marker fa-lg">
-                  </i>
-                 </a>
-                 Cineplex Moderno Due Carrare Padova
-                </div>
-               </div>
-               <div class="col-lg-12 col-sm-8">
-                <ul class="d-flex flex-wrap pl-0 mb-0">
-                 <a data-time="1798227000000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/33f38c92-78a2-4c8f-9222-2fac0bc2febf#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   20:30
-                   <br/>
-                   Sala 1
-                  </li>
-                 </a>
-                 <a data-time="1798228800000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/921e1f23-6d05-4d10-8e6d-995a32694f3c#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   21:00
-                   <br/>
-                   Sala 2
-                  </li>
-                 </a>
-                 <a data-time="1798230600000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/f386930d-bc34-4678-af80-a5c253ff1b25#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   21:30
-                   <br/>
-                   Sala 3
-                  </li>
-                 </a>
-                </ul>
-               </div>
-               <div class="col-lg-12 col-sm-4">
-                <div class="time-select__place">
-                 <i class="fa fa-calendar">
-                 </i>
                  Sabato 26/12/2026
                  <br/>
                  <a href="http://maps.google.com/?q=Via Antonio de Curtis, 14, 35020, Due Carrare, PD" rel="tooltip" target="_blank" title="Via Antonio de Curtis, 14, 35020, Due Carrare, PD">
@@ -1613,96 +1553,6 @@
                </div>
                <div class="col-lg-12 col-sm-8">
                 <ul class="d-flex flex-wrap pl-0 mb-0">
-                 <a data-time="1798277400000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/26705394-5838-4237-8f2b-6f88f869c812#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   10:30
-                   <br/>
-                   Sala 1
-                  </li>
-                 </a>
-                 <a data-time="1798279200000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/6eb07287-aa38-4431-9975-053ae4c4f130#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   11:00
-                   <br/>
-                   Sala 2
-                  </li>
-                 </a>
-                 <a data-time="1798285500000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/9b9291d2-f22f-4688-a597-f45798af521f#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   12:45
-                   <br/>
-                   Sala 7
-                  </li>
-                 </a>
-                 <a data-time="1798289400000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/84af9ad6-60df-4c84-9000-9f9ff370afbb#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   13:50
-                   <br/>
-                   Sala 1
-                  </li>
-                 </a>
-                 <a data-time="1798291200000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/78301fe3-21fe-406b-a837-5611c8c744ef#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   14:20
-                   <br/>
-                   Sala 2
-                  </li>
-                 </a>
-                 <a data-time="1798293000000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/5d6065d3-e8ad-4ae0-86bb-354cf10bf4a4#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   14:50
-                   <br/>
-                   Sala 3
-                  </li>
-                 </a>
-                 <a data-time="1798297800000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/70a4ea2d-b007-4afd-92be-2bfc311d8c34#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   16:10
-                   <br/>
-                   Sala 7
-                  </li>
-                 </a>
-                 <a data-time="1798301400000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/c34675fd-ceeb-435b-af9a-e3bb25a0cdbb#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   17:10
-                   <br/>
-                   Sala 1
-                  </li>
-                 </a>
-                 <a data-time="1798303200000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/413cffec-3561-43af-b797-6065227e6f5a#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   17:40
-                   <br/>
-                   Sala 2
-                  </li>
-                 </a>
-                 <a data-time="1798305000000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/857bfd9a-cb0e-4259-8dc1-e535e40b4c5b#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   18:10
-                   <br/>
-                   Sala 3
-                  </li>
-                 </a>
                  <a data-time="1798309200000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/ecece4fe-c096-4bca-91da-cca74746d3cb#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
@@ -2369,41 +2219,6 @@
                 <div class="time-select__place">
                  <i class="fa fa-calendar">
                  </i>
-                 Venerdì 25/12/2026
-                 <br/>
-                 <a href="http://maps.google.com/?q=Via Antonio de Curtis, 14, 35020, Due Carrare, PD" rel="tooltip" target="_blank" title="Via Antonio de Curtis, 14, 35020, Due Carrare, PD">
-                  <i class="fa fa-map-marker fa-lg">
-                  </i>
-                 </a>
-                 Cineplex Moderno Due Carrare Padova
-                </div>
-               </div>
-               <div class="col-lg-12 col-sm-8">
-                <ul class="d-flex flex-wrap pl-0 mb-0">
-                 <a data-time="1798225200000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/155327/cdf1ed06-27f1-410f-95d8-11f988c183cf#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   20:00
-                   <br/>
-                   Sala 10
-                  </li>
-                 </a>
-                 <a data-time="1798236000000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/155327/c132e0c7-85ab-4d41-9d00-e06da75f80b8#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   23:00
-                   <br/>
-                   Sala 10
-                  </li>
-                 </a>
-                </ul>
-               </div>
-               <div class="col-lg-12 col-sm-4">
-                <div class="time-select__place">
-                 <i class="fa fa-calendar">
-                 </i>
                  Sabato 26/12/2026
                  <br/>
                  <a href="http://maps.google.com/?q=Via Antonio de Curtis, 14, 35020, Due Carrare, PD" rel="tooltip" target="_blank" title="Via Antonio de Curtis, 14, 35020, Due Carrare, PD">
@@ -2415,33 +2230,6 @@
                </div>
                <div class="col-lg-12 col-sm-8">
                 <ul class="d-flex flex-wrap pl-0 mb-0">
-                 <a data-time="1798279800000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/155327/4c81144f-43ec-497a-8431-53e690fa6a49#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   11:10
-                   <br/>
-                   Sala 10
-                  </li>
-                 </a>
-                 <a data-time="1798293300000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/155327/a8fa22a1-6104-47e1-a70f-97cf6128228d#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   14:55
-                   <br/>
-                   Sala 10
-                  </li>
-                 </a>
-                 <a data-time="1798304400000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/155327/e0710ac9-2e5b-4f89-8d7f-f479c82b6fa0#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   18:00
-                   <br/>
-                   Sala 10
-                  </li>
-                 </a>
                  <a data-time="1798315800000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/155327/c0fa0f75-956c-4f21-a6b9-346a2be00801#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
@@ -2449,6 +2237,15 @@
                    21:10
                    <br/>
                    Sala 10
+                  </li>
+                 </a>
+                 <a data-time="1798323600000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/155327/d0a257cc-b157-4e56-aea5-3b6af4a6f06d#theater-init">
+                  <li class="btn btn-md btn--warning">
+                   <i class="fas fa-ticket-alt">
+                   </i>
+                   23:20
+                   <br/>
+                   Sala 8
                   </li>
                  </a>
                 </ul>
@@ -2733,32 +2530,6 @@
                 <div class="time-select__place">
                  <i class="fa fa-calendar">
                  </i>
-                 Venerdì 25/12/2026
-                 <br/>
-                 <a href="http://maps.google.com/?q=Via Antonio de Curtis, 14, 35020, Due Carrare, PD" rel="tooltip" target="_blank" title="Via Antonio de Curtis, 14, 35020, Due Carrare, PD">
-                  <i class="fa fa-map-marker fa-lg">
-                  </i>
-                 </a>
-                 Cineplex Moderno Due Carrare Padova
-                </div>
-               </div>
-               <div class="col-lg-12 col-sm-8">
-                <ul class="d-flex flex-wrap pl-0 mb-0">
-                 <a data-time="1798225200000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/178229/60930159-128d-41a1-b2b6-b02bcc358ba5#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   20:00
-                   <br/>
-                   Sala 5
-                  </li>
-                 </a>
-                </ul>
-               </div>
-               <div class="col-lg-12 col-sm-4">
-                <div class="time-select__place">
-                 <i class="fa fa-calendar">
-                 </i>
                  Sabato 26/12/2026
                  <br/>
                  <a href="http://maps.google.com/?q=Via Antonio de Curtis, 14, 35020, Due Carrare, PD" rel="tooltip" target="_blank" title="Via Antonio de Curtis, 14, 35020, Due Carrare, PD">
@@ -2770,15 +2541,6 @@
                </div>
                <div class="col-lg-12 col-sm-8">
                 <ul class="d-flex flex-wrap pl-0 mb-0">
-                 <a data-time="1798301700000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/178229/2fd216f0-87b5-4b17-8982-0acf8bc7bbed#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   17:15
-                   <br/>
-                   Sala 5
-                  </li>
-                 </a>
                  <a data-time="1798312500000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/178229/38c890a2-6371-4a27-b65c-e76ed8290db6#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
@@ -2998,59 +2760,6 @@
                 <div class="time-select__place">
                  <i class="fa fa-calendar">
                  </i>
-                 Venerdì 25/12/2026
-                 <br/>
-                 <a href="http://maps.google.com/?q=Via Antonio de Curtis, 14, 35020, Due Carrare, PD" rel="tooltip" target="_blank" title="Via Antonio de Curtis, 14, 35020, Due Carrare, PD">
-                  <i class="fa fa-map-marker fa-lg">
-                  </i>
-                 </a>
-                 Cineplex Moderno Due Carrare Padova
-                </div>
-               </div>
-               <div class="col-lg-12 col-sm-8">
-                <ul class="d-flex flex-wrap pl-0 mb-0">
-                 <a data-time="1798227300000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/173213/e3915efc-7e1b-4d79-9969-a35ce509ee89#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   20:35
-                   <br/>
-                   Sala 8
-                  </li>
-                 </a>
-                 <a data-time="1798228800000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/173213/f8b2d177-a32e-4fce-87cc-3dbb813de00e#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   21:00
-                   <br/>
-                   Sala 7
-                  </li>
-                 </a>
-                 <a data-time="1798233600000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/173213/e2dbb9b9-1514-4e50-932b-db825c2212a6#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   22:20
-                   <br/>
-                   Sala 4
-                  </li>
-                 </a>
-                 <a data-time="1798235700000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/173213/acb2003c-c6f2-463e-9b0c-73b22e7bd0d5#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   22:55
-                   <br/>
-                   Sala 5
-                  </li>
-                 </a>
-                </ul>
-               </div>
-               <div class="col-lg-12 col-sm-4">
-                <div class="time-select__place">
-                 <i class="fa fa-calendar">
-                 </i>
                  Sabato 26/12/2026
                  <br/>
                  <a href="http://maps.google.com/?q=Via Antonio de Curtis, 14, 35020, Due Carrare, PD" rel="tooltip" target="_blank" title="Via Antonio de Curtis, 14, 35020, Due Carrare, PD">
@@ -3062,60 +2771,6 @@
                </div>
                <div class="col-lg-12 col-sm-8">
                 <ul class="d-flex flex-wrap pl-0 mb-0">
-                 <a data-time="1798281300000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/173213/48b0a0b7-44cb-48d1-986d-5926e13fca5b#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   11:35
-                   <br/>
-                   Sala 4
-                  </li>
-                 </a>
-                 <a data-time="1798285800000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/173213/f924d9df-8d3a-4e45-be47-4110c9f5e500#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   12:50
-                   <br/>
-                   Sala 8
-                  </li>
-                 </a>
-                 <a data-time="1798291200000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/173213/6bc417d0-9369-4959-a7a9-64705992d3b7#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   14:20
-                   <br/>
-                   Sala 4
-                  </li>
-                 </a>
-                 <a data-time="1798295100000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/173213/f77e2fa7-9d47-400a-9f8a-f056854ee5ae#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   15:25
-                   <br/>
-                   Sala 8
-                  </li>
-                 </a>
-                 <a data-time="1798300800000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/173213/489d2405-db3a-4a70-ac6b-da334b04eebd#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   17:00
-                   <br/>
-                   Sala 4
-                  </li>
-                 </a>
-                 <a data-time="1798304400000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/173213/46cd25ff-7a9a-445e-b84b-5828133aa5b4#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   18:00
-                   <br/>
-                   Sala 8
-                  </li>
-                 </a>
                  <a data-time="1798310400000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/173213/206d01a2-7593-4c0c-97f4-c065e44f71f7#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
@@ -3141,6 +2796,15 @@
                    22:20
                    <br/>
                    Sala 4
+                  </li>
+                 </a>
+                 <a data-time="1798323300000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/173213/359c57c8-0049-4485-8c05-ea6ef053fe8d#theater-init">
+                  <li class="btn btn-md btn--warning">
+                   <i class="fas fa-ticket-alt">
+                   </i>
+                   23:15
+                   <br/>
+                   Sala 5
                   </li>
                  </a>
                 </ul>
@@ -3605,41 +3269,6 @@
                 <div class="time-select__place">
                  <i class="fa fa-calendar">
                  </i>
-                 Venerdì 25/12/2026
-                 <br/>
-                 <a href="http://maps.google.com/?q=Via Antonio de Curtis, 14, 35020, Due Carrare, PD" rel="tooltip" target="_blank" title="Via Antonio de Curtis, 14, 35020, Due Carrare, PD">
-                  <i class="fa fa-map-marker fa-lg">
-                  </i>
-                 </a>
-                 Cineplex Moderno Due Carrare Padova
-                </div>
-               </div>
-               <div class="col-lg-12 col-sm-8">
-                <ul class="d-flex flex-wrap pl-0 mb-0">
-                 <a data-time="1798232100000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/178263/bb2d22e6-3080-494e-b7c5-cb8da258da15#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   21:55
-                   <br/>
-                   Sala 6
-                  </li>
-                 </a>
-                 <a data-time="1798237200000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/178263/f08d181a-c50a-40ac-94dd-9b65cad0e559#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   23:20
-                   <br/>
-                   Sala 8
-                  </li>
-                 </a>
-                </ul>
-               </div>
-               <div class="col-lg-12 col-sm-4">
-                <div class="time-select__place">
-                 <i class="fa fa-calendar">
-                 </i>
                  Sabato 26/12/2026
                  <br/>
                  <a href="http://maps.google.com/?q=Via Antonio de Curtis, 14, 35020, Due Carrare, PD" rel="tooltip" target="_blank" title="Via Antonio de Curtis, 14, 35020, Due Carrare, PD">
@@ -3651,33 +3280,6 @@
                </div>
                <div class="col-lg-12 col-sm-8">
                 <ul class="d-flex flex-wrap pl-0 mb-0">
-                 <a data-time="1798280400000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/178263/13306e57-98f7-4518-aa9b-8206695a2477#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   11:20
-                   <br/>
-                   Sala 6
-                  </li>
-                 </a>
-                 <a data-time="1798290600000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/178263/ceb542ba-e113-4e1e-9e6b-f461a17d50d9#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   14:10
-                   <br/>
-                   Sala 6
-                  </li>
-                 </a>
-                 <a data-time="1798299000000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/178263/9d27c3d6-57c4-462e-961c-1c157db63f3f#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   16:30
-                   <br/>
-                   Sala 6
-                  </li>
-                 </a>
                  <a data-time="1798307700000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/178263/bd0291d4-95af-4e9e-af2d-92d97896fe25#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
@@ -3692,6 +3294,15 @@
                    <i class="fas fa-ticket-alt">
                    </i>
                    21:15
+                   <br/>
+                   Sala 6
+                  </li>
+                 </a>
+                 <a data-time="1798324500000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/178263/1a548ebb-fe36-4e3a-a3ca-1dc15dd79585#theater-init">
+                  <li class="btn btn-md btn--warning">
+                   <i class="fas fa-ticket-alt">
+                   </i>
+                   23:35
                    <br/>
                    Sala 6
                   </li>
@@ -4010,41 +3621,6 @@
             <div class="occupations mt-3">
              <div class="schedule-section-show pb-8" id="schedule-162224">
               <div class="row">
-               <div class="col-lg-12 col-sm-4">
-                <div class="time-select__place">
-                 <i class="fa fa-calendar">
-                 </i>
-                 Sabato 26/12/2026
-                 <br/>
-                 <a href="http://maps.google.com/?q=Via Antonio de Curtis, 14, 35020, Due Carrare, PD" rel="tooltip" target="_blank" title="Via Antonio de Curtis, 14, 35020, Due Carrare, PD">
-                  <i class="fa fa-map-marker fa-lg">
-                  </i>
-                 </a>
-                 Cineplex Moderno Due Carrare Padova
-                </div>
-               </div>
-               <div class="col-lg-12 col-sm-8">
-                <ul class="d-flex flex-wrap pl-0 mb-0">
-                 <a data-time="1798280100000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/162224/97498b8c-15e0-45e7-a5d0-6ce4a13f0ce5#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   11:15
-                   <br/>
-                   Sala 5
-                  </li>
-                 </a>
-                 <a data-time="1798292400000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/162224/f1383d73-de4b-487a-abac-d79db2c23cf3#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   14:40
-                   <br/>
-                   Sala 5
-                  </li>
-                 </a>
-                </ul>
-               </div>
                <div class="col-lg-12 col-sm-4">
                 <div class="time-select__place">
                  <i class="fa fa-calendar">
@@ -4678,41 +4254,6 @@
                 <div class="time-select__place">
                  <i class="fa fa-calendar">
                  </i>
-                 Venerdì 25/12/2026
-                 <br/>
-                 <a href="http://maps.google.com/?q=Via Antonio de Curtis, 14, 35020, Due Carrare, PD" rel="tooltip" target="_blank" title="Via Antonio de Curtis, 14, 35020, Due Carrare, PD">
-                  <i class="fa fa-map-marker fa-lg">
-                  </i>
-                 </a>
-                 Cineplex Moderno Due Carrare Padova
-                </div>
-               </div>
-               <div class="col-lg-12 col-sm-8">
-                <ul class="d-flex flex-wrap pl-0 mb-0">
-                 <a data-time="1798232400000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/180902/66d92a8c-1149-4e42-bc61-a0d88434e0aa#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   22:00
-                   <br/>
-                   Sala 9
-                  </li>
-                 </a>
-                 <a data-time="1798238100000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/180902/5efc8ae1-cb8b-45d8-b77a-4e6abea39dc5#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   23:35
-                   <br/>
-                   Sala 7
-                  </li>
-                 </a>
-                </ul>
-               </div>
-               <div class="col-lg-12 col-sm-4">
-                <div class="time-select__place">
-                 <i class="fa fa-calendar">
-                 </i>
                  Sabato 26/12/2026
                  <br/>
                  <a href="http://maps.google.com/?q=Via Antonio de Curtis, 14, 35020, Due Carrare, PD" rel="tooltip" target="_blank" title="Via Antonio de Curtis, 14, 35020, Due Carrare, PD">
@@ -4724,42 +4265,6 @@
                </div>
                <div class="col-lg-12 col-sm-8">
                 <ul class="d-flex flex-wrap pl-0 mb-0">
-                 <a data-time="1798277400000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/180902/216e15ce-d5e8-458e-a27c-3db447ba07e9#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   10:30
-                   <br/>
-                   Sala 9
-                  </li>
-                 </a>
-                 <a data-time="1798281000000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/180902/3fd31ada-f374-4a3d-99d6-1aed0e3b55f6#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   11:30
-                   <br/>
-                   Sala 3
-                  </li>
-                 </a>
-                 <a data-time="1798289700000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/180902/d4be39ed-2ebc-45df-ac83-a53a520d3f63#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   13:55
-                   <br/>
-                   Sala 9
-                  </li>
-                 </a>
-                 <a data-time="1798298700000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/180902/0cd4830b-e21e-40df-a339-6ed1c3395d7e#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   16:25
-                   <br/>
-                   Sala 9
-                  </li>
-                 </a>
                  <a data-time="1798308000000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/180902/74c4096a-1047-4bd4-a906-f54e608a7ee2#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
@@ -4774,6 +4279,22 @@
                    <i class="fas fa-ticket-alt">
                    </i>
                    21:30
+                   <br/>
+                   Sala 9
+                  </li>
+                 </a>
+                </ul>
+                <div class="after-midnight-divider d-flex align-items-center my-0">
+                 <span class="after-midnight-divider__label">
+                  Dopo mezzanotte · Dom 27/12/2026
+                 </span>
+                </div>
+                <ul class="d-flex flex-wrap pl-0 mb-0">
+                 <a data-time="1798326300000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/180902/2a83908d-edc5-4f11-ba8b-262ef5aad5b2#theater-init">
+                  <li class="btn btn-md btn--warning">
+                   <i class="fas fa-ticket-alt">
+                   </i>
+                   00:05
                    <br/>
                    Sala 9
                   </li>

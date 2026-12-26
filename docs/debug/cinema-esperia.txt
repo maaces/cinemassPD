@@ -1,21 +1,661 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="it">
  <head>
-  <title>
-   Un momento, per favoreâ¦
-  </title>
  </head>
  <body>
-  <div id="outer-container">
-   <div id="container">
-    <div class="throbber">
+  <div class="shadowbox" id="shadowbox" name="shadowbox">
+   <div class="shadow_commandbox">
+    <div class="shadow_closeshadowbox" id="closeshadowbox">
     </div>
-    <div id="text">
-     Attendi che la tua richiesta venga verificataâ¦
+   </div>
+   <div class="shadow_centralbox" id="centralbox">
+   </div>
+  </div>
+  <div class="messagebox" id="messagebox" name="messagebox">
+   <div class="messagetextbox" id="messagetextbox">
+   </div>
+  </div>
+  <div class="topbarwrapper" id="topbarhiddennavibar">
+   <div class="topbartitlebox" id="topbartitlebox">
+    <div class="topbarlogo">
+     <div class="topbarlogodiv" id="logopage">
+     </div>
+    </div>
+    <div class="topbarmenu">
+     <div class="topbartopbar_social" id="topbar_social">
+      <div class="topbarsocialslinks">
+      </div>
+      <div class="topbarplugin" id="plugin">
+      </div>
+     </div>
+     <div class="topbartopbar_menu">
+      <div class="topbarvoice">
+       <a class="topbara-link" href="https://www.esperiapadova.it/">
+        Home
+       </a>
+      </div>
+     </div>
+    </div>
+    <div class="topbarhamburger" data-op="false">
     </div>
    </div>
   </div>
-  <div id="kf5on90nfeeh">
+  <div class="topbarupperspace">
+  </div>
+  <div class="topbarwrapperdown" mainwrapper="">
+   <div class="anchor" id="#ChiSiamo">
+   </div>
+   <div class="Bstrip">
+    <div class="Bcentral">
+     <div class="blog_control">
+      <div class="Bfotoblog">
+      </div>
+      <div class="Bsearchbox">
+       <div class="Bboxestitle">
+        Ricerca libera
+       </div>
+       <form class="search_tbox">
+        <input class="search_text" name="blog-search" placeholder="cerca..." type="text" value=""/>
+        <input class="search_button" type="submit" value=""/>
+       </form>
+      </div>
+      <div class="Bselectsearchbox">
+       <div class="Bboxestitle">
+        Categorie
+       </div>
+       <div class="wrapper_section_content">
+        <a href="?category=">
+         <div class="Bcategorylist">
+          Tutti
+         </div>
+        </a>
+        <a href="?category=1">
+         <div class="Bcategorylist">
+          Programmazione cinematografica (13)
+         </div>
+        </a>
+        <a href="?category=2">
+         <div class="Bcategorylist">
+          Rappresentazioni teatrali (1)
+         </div>
+        </a>
+       </div>
+      </div>
+     </div>
+     <div class="blog_view">
+      <div id="post_table">
+       <div class="blog_post">
+        <a class="show" href="./Post?postid=923">
+         <img class="Bfotopost" src="data/img/923/sedomaninontorno-cce6701d71bf39ce1c70767bd60c5bc4.jpg"/>
+        </a>
+        <a href="?category=1">
+         <div class="Bcategorybutton">
+          Programmazione cinematografica
+         </div>
+        </a>
+        <div class="news_article">
+         <a class="show" href="./Post?postid=923">
+          <div class="Btitle">
+           SE DOMANI NON TORNO
+          </div>
+          <div class="Bsubtitle">
+           Venerdì 25 dicembre ore 18:30, Sabato 26 dicembre ore 21, Domenica 27 dicembre ore 21. Biglietti interi 6 euro, ridotti 5 euro
+          </div>
+         </a>
+         <a class="show" href="./Post?postid=923">
+          <div class="readmore-content" data-truncated-length="300">
+           <div class="Btext">
+            <p align="center">
+             <br/>
+             <strong>
+              <a href="https://www.2tickets.it/Biglietto/esercizio/titoli/1633" target="_blank">
+               ACQUISTA BIGLIETTO INTERO ONLINE
+              </a>
+             </strong>
+            </p>
+            <br/>
+            <br/>
+            Di Paola Randi con Tom...
+           </div>
+          </div>
+         </a>
+         <div class="news_date">
+          <div class="news_date_icon">
+          </div>
+          <div class="Btext">
+           24-12-2026
+          </div>
+         </div>
+         <div class="Bsocial">
+          <a href="http://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.esperiapadova.it%2F./Post%3Fpostid%3D923" target="_blank">
+           <img class="Bsocialicon" src="https://www.esperiapadova.it/img/Facebook.svg.php?Color=0,0,0"/>
+          </a>
+          <a href="http://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fwww.esperiapadova.it%2F./Post%3Fpostid%3D923" target="_blank">
+           <img class="Bsocialicon" src="https://www.esperiapadova.it/img/Linkedin.svg.php?Color=0,0,0"/>
+          </a>
+          <a href="https://twitter.com/share?url=https%3A%2F%2Fwww.esperiapadova.it%2F./Post%3Fpostid%3D923" target="_blank">
+           <img class="Bsocialicon" src="https://www.esperiapadova.it/img/Twitter.svg.php?Color=0,0,0"/>
+          </a>
+         </div>
+        </div>
+       </div>
+       <div class="blog_post">
+        <a class="show" href="./Post?postid=910">
+         <img class="Bfotopost" src="data/img/910/locandina-6aab3d488d446d6050246d26d81804de.jpg"/>
+        </a>
+        <a href="?category=1">
+         <div class="Bcategorybutton">
+          Programmazione cinematografica
+         </div>
+        </a>
+        <div class="news_article">
+         <a class="show" href="./Post?postid=910">
+          <div class="Btitle">
+           DIO RIDE
+          </div>
+          <div class="Bsubtitle">
+           Venerdì 25 Dicembre ore 21.00 - Biglietto intero 6 euro, ridotto 5 euro
+          </div>
+         </a>
+         <a class="show" href="./Post?postid=910">
+          <div class="readmore-content" data-truncated-length="300">
+           <div class="Btext">
+            <br/>
+            <strong>
+             <a href="http://www.2tickets.it/titoliese.aspx?ide=1633&amp;set=c" target="_blank">
+              ACQUISTA BIGLIETTO INTERO ONLINE
+             </a>
+            </strong>
+            <br/>
+            <br/>
+            Regia di Giovanni Veronesi. Con Pierfrancesco Favino, Silvi...
+           </div>
+          </div>
+         </a>
+         <div class="news_date">
+          <div class="news_date_icon">
+          </div>
+          <div class="Btext">
+           24-12-2026
+          </div>
+         </div>
+         <div class="Bsocial">
+          <a href="http://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.esperiapadova.it%2F./Post%3Fpostid%3D910" target="_blank">
+           <img class="Bsocialicon" src="https://www.esperiapadova.it/img/Facebook.svg.php?Color=0,0,0"/>
+          </a>
+          <a href="http://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fwww.esperiapadova.it%2F./Post%3Fpostid%3D910" target="_blank">
+           <img class="Bsocialicon" src="https://www.esperiapadova.it/img/Linkedin.svg.php?Color=0,0,0"/>
+          </a>
+          <a href="https://twitter.com/share?url=https%3A%2F%2Fwww.esperiapadova.it%2F./Post%3Fpostid%3D910" target="_blank">
+           <img class="Bsocialicon" src="https://www.esperiapadova.it/img/Twitter.svg.php?Color=0,0,0"/>
+          </a>
+         </div>
+        </div>
+       </div>
+       <div class="blog_post">
+        <a class="show" href="./Post?postid=920">
+         <img class="Bfotopost" src="data/img/920/il-re-dei-re-8d7ad967c48992e2ea1402b553332b68.jpg"/>
+        </a>
+        <a href="?category=1">
+         <div class="Bcategorybutton">
+          Programmazione cinematografica
+         </div>
+        </a>
+        <div class="news_article">
+         <a class="show" href="./Post?postid=920">
+          <div class="Btitle">
+           IL RE DEI RE. LA PIÚ GRANDE STORIA MAI RACCONTATA
+          </div>
+          <div class="Bsubtitle">
+           SABATO 26 dicembre - ore 16.00 - biglietto unico: 5 euro, merenda offerta
+          </div>
+         </a>
+         <a class="show" href="./Post?postid=920">
+          <div class="readmore-content" data-truncated-length="300">
+           <div class="Btext">
+            <p align="center">
+             <br/>
+             <strong>
+              <a href="https://www.2tickets.it/Biglietto/esercizio/titoli/1633" target="_blank">
+               ACQUISTA BIGLIETTO INTERO ONLINE
+              </a>
+             </strong>
+            </p>
+            <br/>
+            Un film di Seongho Jang, con...
+           </div>
+          </div>
+         </a>
+         <div class="news_date">
+          <div class="news_date_icon">
+          </div>
+          <div class="Btext">
+           24-12-2026
+          </div>
+         </div>
+         <div class="Bsocial">
+          <a href="http://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.esperiapadova.it%2F./Post%3Fpostid%3D920" target="_blank">
+           <img class="Bsocialicon" src="https://www.esperiapadova.it/img/Facebook.svg.php?Color=0,0,0"/>
+          </a>
+          <a href="http://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fwww.esperiapadova.it%2F./Post%3Fpostid%3D920" target="_blank">
+           <img class="Bsocialicon" src="https://www.esperiapadova.it/img/Linkedin.svg.php?Color=0,0,0"/>
+          </a>
+          <a href="https://twitter.com/share?url=https%3A%2F%2Fwww.esperiapadova.it%2F./Post%3Fpostid%3D920" target="_blank">
+           <img class="Bsocialicon" src="https://www.esperiapadova.it/img/Twitter.svg.php?Color=0,0,0"/>
+          </a>
+         </div>
+        </div>
+       </div>
+       <div class="blog_post">
+        <a class="show" href="./Post?postid=919">
+         <img class="Bfotopost" src="data/img/919/locandina-jpgfragoe-40fdc669a1888163583ec0bdfec59fa5.jpg"/>
+        </a>
+        <a href="?category=1">
+         <div class="Bcategorybutton">
+          Programmazione cinematografica
+         </div>
+        </a>
+        <div class="news_article">
+         <a class="show" href="./Post?postid=919">
+          <div class="Btitle">
+           LA NOTTE DELLE FRAGOLE
+          </div>
+          <div class="Bsubtitle">
+           SABATO 26 dicembre - ore 18.30 BIGLIETTI- Interi: 6 euro - ridotti 5 euro
+          </div>
+         </a>
+         <a class="show" href="./Post?postid=919">
+          <div class="readmore-content" data-truncated-length="300">
+           <div class="Btext">
+            <p align="center">
+             <br/>
+             <strong>
+              <a href="https://www.2tickets.it/Biglietto/esercizio/titoli/1633" target="_blank">
+               ACQUISTA BIGLIETTO INTERO ONLINE
+              </a>
+             </strong>
+            </p>
+            <br/>
+            <br/>
+            LA NOTTE DELLE FRAGOLE...
+           </div>
+          </div>
+         </a>
+         <div class="news_date">
+          <div class="news_date_icon">
+          </div>
+          <div class="Btext">
+           24-12-2026
+          </div>
+         </div>
+         <div class="Bsocial">
+          <a href="http://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.esperiapadova.it%2F./Post%3Fpostid%3D919" target="_blank">
+           <img class="Bsocialicon" src="https://www.esperiapadova.it/img/Facebook.svg.php?Color=0,0,0"/>
+          </a>
+          <a href="http://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fwww.esperiapadova.it%2F./Post%3Fpostid%3D919" target="_blank">
+           <img class="Bsocialicon" src="https://www.esperiapadova.it/img/Linkedin.svg.php?Color=0,0,0"/>
+          </a>
+          <a href="https://twitter.com/share?url=https%3A%2F%2Fwww.esperiapadova.it%2F./Post%3Fpostid%3D919" target="_blank">
+           <img class="Bsocialicon" src="https://www.esperiapadova.it/img/Twitter.svg.php?Color=0,0,0"/>
+          </a>
+         </div>
+        </div>
+       </div>
+       <div class="blog_post">
+        <a class="show" href="./Post?postid=924">
+         <img class="Bfotopost" src="data/img/924/locandina-3-feee33ea70de98de54dde7a66c840a2a.jpg"/>
+        </a>
+        <a href="?category=1">
+         <div class="Bcategorybutton">
+          Programmazione cinematografica
+         </div>
+        </a>
+        <div class="news_article">
+         <a class="show" href="./Post?postid=924">
+          <div class="Btitle">
+           IL CANTO DELLA FORESTA
+          </div>
+          <div class="Bsubtitle">
+           Domenica 27 dicembre ore 18:30. Biglietto intero 6 euro, ridotto 5 euro
+          </div>
+         </a>
+         <a class="show" href="./Post?postid=924">
+          <div class="readmore-content" data-truncated-length="300">
+           <div class="Btext">
+            <p align="center">
+             <br/>
+             <strong>
+              <a href="https://www.2tickets.it/Biglietto/esercizio/titoli/1633" target="_blank">
+               ACQUISTA BIGLIETTO INTERO ONLINE
+              </a>
+             </strong>
+            </p>
+            <br/>
+            <br/>
+            Di Vincent Munier con ...
+           </div>
+          </div>
+         </a>
+         <div class="news_date">
+          <div class="news_date_icon">
+          </div>
+          <div class="Btext">
+           24-12-2026
+          </div>
+         </div>
+         <div class="Bsocial">
+          <a href="http://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.esperiapadova.it%2F./Post%3Fpostid%3D924" target="_blank">
+           <img class="Bsocialicon" src="https://www.esperiapadova.it/img/Facebook.svg.php?Color=0,0,0"/>
+          </a>
+          <a href="http://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fwww.esperiapadova.it%2F./Post%3Fpostid%3D924" target="_blank">
+           <img class="Bsocialicon" src="https://www.esperiapadova.it/img/Linkedin.svg.php?Color=0,0,0"/>
+          </a>
+          <a href="https://twitter.com/share?url=https%3A%2F%2Fwww.esperiapadova.it%2F./Post%3Fpostid%3D924" target="_blank">
+           <img class="Bsocialicon" src="https://www.esperiapadova.it/img/Twitter.svg.php?Color=0,0,0"/>
+          </a>
+         </div>
+        </div>
+       </div>
+       <div class="blog_post">
+        <a class="show" href="./Post?postid=925">
+         <img class="Bfotopost" src="data/img/925/47038-jpeg-9383297c21419eddca564b3b62c99806.jpg"/>
+        </a>
+        <a href="?category=1">
+         <div class="Bcategorybutton">
+          Programmazione cinematografica
+         </div>
+        </a>
+        <div class="news_article">
+         <a class="show" href="./Post?postid=925">
+          <div class="Btitle">
+           RADIO PRAGA LE ONDE DELLA LIBERTÁ
+          </div>
+          <div class="Bsubtitle">
+           Martedì 29 dicembre ore 21, biglietto intero 6 euro, ridotto 5 euro
+          </div>
+         </a>
+         <a class="show" href="./Post?postid=925">
+          <div class="readmore-content" data-truncated-length="300">
+           <div class="Btext">
+            <p align="center">
+             <br/>
+             <strong>
+              <a href="https://www.2tickets.it/Biglietto/esercizio/titoli/1633" target="_blank">
+               ACQUISTA BIGLIETTO INTERO ONLINE
+              </a>
+             </strong>
+            </p>
+            <br/>
+            <br/>
+            Di Jir Mdl con Tatiana...
+           </div>
+          </div>
+         </a>
+         <div class="news_date">
+          <div class="news_date_icon">
+          </div>
+          <div class="Btext">
+           24-12-2026
+          </div>
+         </div>
+         <div class="Bsocial">
+          <a href="http://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.esperiapadova.it%2F./Post%3Fpostid%3D925" target="_blank">
+           <img class="Bsocialicon" src="https://www.esperiapadova.it/img/Facebook.svg.php?Color=0,0,0"/>
+          </a>
+          <a href="http://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fwww.esperiapadova.it%2F./Post%3Fpostid%3D925" target="_blank">
+           <img class="Bsocialicon" src="https://www.esperiapadova.it/img/Linkedin.svg.php?Color=0,0,0"/>
+          </a>
+          <a href="https://twitter.com/share?url=https%3A%2F%2Fwww.esperiapadova.it%2F./Post%3Fpostid%3D925" target="_blank">
+           <img class="Bsocialicon" src="https://www.esperiapadova.it/img/Twitter.svg.php?Color=0,0,0"/>
+          </a>
+         </div>
+        </div>
+       </div>
+       <div class="blog_post">
+        <a class="show" href="./Post?postid=918">
+         <img class="Bfotopost" src="data/img/918/locandina-jpglook-f8cbf7ab204f641eaed407f6ea7c3ac6.jpg"/>
+        </a>
+        <a href="?category=1">
+         <div class="Bcategorybutton">
+          Programmazione cinematografica
+         </div>
+        </a>
+        <div class="news_article">
+         <a class="show" href="./Post?postid=918">
+          <div class="Btitle">
+           LOOK BACK
+          </div>
+          <div class="Bsubtitle">
+           MERCOLEDì 30 dicembre - ore 21.00 - BIGLIETTO : intero 6 euro, ridotto 5 euro
+          </div>
+         </a>
+         <a class="show" href="./Post?postid=918">
+          <div class="readmore-content" data-truncated-length="300">
+           <div class="Btext">
+            <p align="center">
+             <br/>
+             <strong>
+              <a href="https://www.2tickets.it/Biglietto/esercizio/titoli/1633" target="_blank">
+               ACQUISTA BIGLIETTO INTERO ONLINE
+              </a>
+             </strong>
+            </p>
+            <br/>
+            <br/>
+            LOOK BACK film diretto...
+           </div>
+          </div>
+         </a>
+         <div class="news_date">
+          <div class="news_date_icon">
+          </div>
+          <div class="Btext">
+           24-12-2026
+          </div>
+         </div>
+         <div class="Bsocial">
+          <a href="http://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.esperiapadova.it%2F./Post%3Fpostid%3D918" target="_blank">
+           <img class="Bsocialicon" src="https://www.esperiapadova.it/img/Facebook.svg.php?Color=0,0,0"/>
+          </a>
+          <a href="http://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fwww.esperiapadova.it%2F./Post%3Fpostid%3D918" target="_blank">
+           <img class="Bsocialicon" src="https://www.esperiapadova.it/img/Linkedin.svg.php?Color=0,0,0"/>
+          </a>
+          <a href="https://twitter.com/share?url=https%3A%2F%2Fwww.esperiapadova.it%2F./Post%3Fpostid%3D918" target="_blank">
+           <img class="Bsocialicon" src="https://www.esperiapadova.it/img/Twitter.svg.php?Color=0,0,0"/>
+          </a>
+         </div>
+        </div>
+       </div>
+       <div class="blog_post">
+        <a class="show" href="./Post?postid=921">
+         <img class="Bfotopost" src="data/img/921/streghe-1561aa80e1941be740fb91f078b79c9d.jpg"/>
+        </a>
+        <a href="?category=1">
+         <div class="Bcategorybutton">
+          Programmazione cinematografica
+         </div>
+        </a>
+        <div class="news_article">
+         <a class="show" href="./Post?postid=921">
+          <div class="Btitle">
+           HEXE. IL REGNO DELLE STREGHE
+          </div>
+          <div class="Bsubtitle">
+           MERCOLEDì 30 dicembre - ore 16.00 - biglietto unico: 5 euro, merenda offerta
+          </div>
+         </a>
+         <a class="show" href="./Post?postid=921">
+          <div class="readmore-content" data-truncated-length="300">
+           <div class="Btext">
+            <p align="center">
+             <br/>
+             <strong>
+              <a href="https://www.2tickets.it/Biglietto/esercizio/titoli/1633" target="_blank">
+               ACQUISTA BIGLIETTO INTERO ONLINE
+              </a>
+             </strong>
+            </p>
+            <br/>
+            Un film di Jason Hand, Faw...
+           </div>
+          </div>
+         </a>
+         <div class="news_date">
+          <div class="news_date_icon">
+          </div>
+          <div class="Btext">
+           24-12-2026
+          </div>
+         </div>
+         <div class="Bsocial">
+          <a href="http://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.esperiapadova.it%2F./Post%3Fpostid%3D921" target="_blank">
+           <img class="Bsocialicon" src="https://www.esperiapadova.it/img/Facebook.svg.php?Color=0,0,0"/>
+          </a>
+          <a href="http://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fwww.esperiapadova.it%2F./Post%3Fpostid%3D921" target="_blank">
+           <img class="Bsocialicon" src="https://www.esperiapadova.it/img/Linkedin.svg.php?Color=0,0,0"/>
+          </a>
+          <a href="https://twitter.com/share?url=https%3A%2F%2Fwww.esperiapadova.it%2F./Post%3Fpostid%3D921" target="_blank">
+           <img class="Bsocialicon" src="https://www.esperiapadova.it/img/Twitter.svg.php?Color=0,0,0"/>
+          </a>
+         </div>
+        </div>
+       </div>
+       <div class="blog_post">
+        <a class="show" href="./Post?postid=922">
+         <img class="Bfotopost" src="data/img/922/ilre-dei-re-1baf5a3367f75ae2db486c6474b2a9ca.jpg"/>
+        </a>
+        <a href="?category=1">
+         <div class="Bcategorybutton">
+          Programmazione cinematografica
+         </div>
+        </a>
+        <div class="news_article">
+         <a class="show" href="./Post?postid=922">
+          <div class="Btitle">
+           NATALE PER I PICCOLI AL CINEMA ESPERIA
+          </div>
+          <div class="Bsubtitle">
+           Cinema e Teatro dal 26 dicembre al 3 gennaio
+          </div>
+         </a>
+         <a class="show" href="./Post?postid=922">
+          <div class="readmore-content" data-truncated-length="300">
+           <div class="Btext">
+            Quest′anno nella programmazione natalizia dal 25 dicembre al 3 gennaio abbiamo riservato un′attenzione particolare al pubblico dei più piccoli e delle famiglie, per darvi più occasioni per fare festa...
+           </div>
+          </div>
+         </a>
+         <div class="news_date">
+          <div class="news_date_icon">
+          </div>
+          <div class="Btext">
+           23-12-2026
+          </div>
+         </div>
+         <div class="Bsocial">
+          <a href="http://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.esperiapadova.it%2F./Post%3Fpostid%3D922" target="_blank">
+           <img class="Bsocialicon" src="https://www.esperiapadova.it/img/Facebook.svg.php?Color=0,0,0"/>
+          </a>
+          <a href="http://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fwww.esperiapadova.it%2F./Post%3Fpostid%3D922" target="_blank">
+           <img class="Bsocialicon" src="https://www.esperiapadova.it/img/Linkedin.svg.php?Color=0,0,0"/>
+          </a>
+          <a href="https://twitter.com/share?url=https%3A%2F%2Fwww.esperiapadova.it%2F./Post%3Fpostid%3D922" target="_blank">
+           <img class="Bsocialicon" src="https://www.esperiapadova.it/img/Twitter.svg.php?Color=0,0,0"/>
+          </a>
+         </div>
+        </div>
+       </div>
+       <div class="blog_post">
+        <a class="show" href="./Post?postid=917">
+         <img class="Bfotopost" src="data/img/917/abbonamento-2b29f7f53c24ba4e8ec681c8a365d816.jpg"/>
+        </a>
+        <a href="?category=1">
+         <div class="Bcategorybutton">
+          Programmazione cinematografica
+         </div>
+        </a>
+        <div class="news_article">
+         <a class="show" href="./Post?postid=917">
+          <div class="Btitle">
+           SERVONO IDEE PER UN REGALO?
+          </div>
+          <div class="Bsubtitle">
+           ABBONAMENTO AL CINEMA ESPERIA : 10 ingressi per 45 euro
+          </div>
+         </a>
+         <a class="show" href="./Post?postid=917">
+          <div class="readmore-content" data-truncated-length="300">
+           <div class="Btext">
+            Vuoi fare un bel regalo a qualcuno di speciale o anche a te stessa/o ? L′idea giusta è un ABBONAMENTO al Cinema Esperia:
+            <br/>
+            10 INGRESSI a 45 euro
+            <br/>
+            Valido per sempre fino ad esaurimento dei 10 ing...
+           </div>
+          </div>
+         </a>
+         <div class="news_date">
+          <div class="news_date_icon">
+          </div>
+          <div class="Btext">
+           15-12-2026
+          </div>
+         </div>
+         <div class="Bsocial">
+          <a href="http://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.esperiapadova.it%2F./Post%3Fpostid%3D917" target="_blank">
+           <img class="Bsocialicon" src="https://www.esperiapadova.it/img/Facebook.svg.php?Color=0,0,0"/>
+          </a>
+          <a href="http://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fwww.esperiapadova.it%2F./Post%3Fpostid%3D917" target="_blank">
+           <img class="Bsocialicon" src="https://www.esperiapadova.it/img/Linkedin.svg.php?Color=0,0,0"/>
+          </a>
+          <a href="https://twitter.com/share?url=https%3A%2F%2Fwww.esperiapadova.it%2F./Post%3Fpostid%3D917" target="_blank">
+           <img class="Bsocialicon" src="https://www.esperiapadova.it/img/Twitter.svg.php?Color=0,0,0"/>
+          </a>
+         </div>
+        </div>
+       </div>
+      </div>
+      <div class="w3-bar">
+       <a class="w3-button" href="#">
+        «
+       </a>
+       <a class="pagingbutton" href="?pagination=1&amp;category=1&amp;blog-search=">
+        1
+       </a>
+       <a class="pagingbutton" href="?pagination=2&amp;category=1&amp;blog-search=">
+        2
+       </a>
+       <a class="w3-button" href="#">
+        »
+       </a>
+      </div>
+     </div>
+    </div>
+   </div>
+   <div class="footer_bottom">
+    <div class="footer_bottom_wrapper">
+     <div class="copyright">
+      <p class="contrast">
+       © - Adjectives -
+       <a href="https://www.bdfcommunication.it">
+        BDF communication
+       </a>
+       - 2026 -
+       <a class="contrast" href="./Privacy" target="new">
+        <b>
+         Privacy Policy
+        </b>
+       </a>
+      </p>
+     </div>
+     <div align="right" class="poweredby">
+      <img src="https://www.esperiapadova.it/img/googlecloud.svg.php?Color=212,4,36"/>
+     </div>
+     <br/>
+    </div>
+    <div id="owa-tracker-post-container">
+    </div>
+   </div>
   </div>
  </body>
 </html>
