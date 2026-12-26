@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//cinema-scraper//IT
+BEGIN:VEVENT
+UID:6294800117876250171@cinema-scraper.local
+DTSTAMP:20261226T013157Z
+DTSTART:20261230T193000Z
+DTEND:20261230T213000Z
+SUMMARY:The Debutanteprima
+LOCATION:Multiastra
+DESCRIPTION:Durata non nota: evento impostato a 2h di default\, verifica sul sito del cinema.
+END:VEVENT
+END:VCALENDAR
