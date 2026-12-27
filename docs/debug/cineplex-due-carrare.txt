@@ -30,13 +30,6 @@
          Prossimamente
         </a>
        </li>
-       <li class="nav-item">
-        <span class="sub-nav-toggle plus">
-        </span>
-        <a class="nav-link" href="/subscriptions" target="_self">
-         Abbonamenti
-        </a>
-       </li>
        <li class="nav-item dropdown">
         <a aria-expanded="false" aria-haspopup="true" class="nav-link dropdown-toggle" data-toggle="dropdown" href="#" id="scopri-il-cineplex" role="button">
          SCOPRI IL CINEPLEX
@@ -55,6 +48,26 @@
           SALA GIOCHI
          </a>
         </div>
+       </li>
+       <li class="nav-item dropdown">
+        <a aria-expanded="false" aria-haspopup="true" class="nav-link dropdown-toggle" data-toggle="dropdown" href="#" id="info-regolamento" role="button">
+         Info &amp; Regolamento
+        </a>
+        <div aria-labelledby="info-regolamento" class="dropdown-menu">
+         <a class="dropdown-item" href="https://al.cineplexmoderno.cineplexmoderno.it/p/866c24f08dc2a2042a421f61" target="_blank">
+          Regolamento
+         </a>
+         <a class="dropdown-item" href="/subscriptions" target="_blank">
+          Abbonamenti
+         </a>
+        </div>
+       </li>
+       <li class="nav-item">
+        <span class="sub-nav-toggle plus">
+        </span>
+        <a class="nav-link" href="/subscriptions" target="_self">
+         Abbonamenti
+        </a>
        </li>
        <li class="nav-item dropdown">
         <a aria-expanded="false" aria-haspopup="true" class="nav-link dropdown-toggle" data-toggle="dropdown" href="#" id="food-beverage" role="button">
@@ -1315,19 +1328,6 @@
            <div class="splide__track">
             <ul class="splide__list">
              <li class="splide__slide">
-              <div class="m18-day-elem select-date" data-target="2026-12-26">
-               <div class="m18-day-line-1">
-                26
-               </div>
-               <div class="m18-day-line-2">
-                Dicembre
-               </div>
-               <div class="m18-day-line-3">
-                Sabato
-               </div>
-              </div>
-             </li>
-             <li class="splide__slide">
               <div class="m18-day-elem select-date" data-target="2026-12-27">
                <div class="m18-day-line-1">
                 27
@@ -1500,7 +1500,7 @@
          <div class="row">
           <div class="col-12">
            <h6 class="page-heading d-flex justify-content-center">
-            <a class="movie__title" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779">
+            <a class="movie__title" href="https://pd.cineplexmoderno.18tickets.it/film/100779">
              AVENGERS DOOMSDAY
             </a>
            </h6>
@@ -1508,7 +1508,7 @@
           <div class="col-12 d-flex flex-column flex-lg-row">
            <div class="col-lg-6">
             <div class="movie__images">
-             <a class="movie__title" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779">
+             <a class="movie__title" href="https://pd.cineplexmoderno.18tickets.it/film/100779">
               <img alt="AVENGERS DOOMSDAY" class="img-fluid img-thumbnail" src="https://cdn.18tickets.net/impero/uploads/film/playbill/100779/standard_c7cb30e7-0c96-4ef7-aa59-02f413ee5e2d.jpg"/>
               <div class="film-label small-label">
                INFINITY VISION
@@ -1542,68 +1542,6 @@
                 <div class="time-select__place">
                  <i class="fa fa-calendar">
                  </i>
-                 Sabato 26/12/2026
-                 <br/>
-                 <a href="http://maps.google.com/?q=Via Antonio de Curtis, 14, 35020, Due Carrare, PD" rel="tooltip" target="_blank" title="Via Antonio de Curtis, 14, 35020, Due Carrare, PD">
-                  <i class="fa fa-map-marker fa-lg">
-                  </i>
-                 </a>
-                 Cineplex Moderno Due Carrare Padova
-                </div>
-               </div>
-               <div class="col-lg-12 col-sm-8">
-                <ul class="d-flex flex-wrap pl-0 mb-0">
-                 <a data-time="1798309200000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/ecece4fe-c096-4bca-91da-cca74746d3cb#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   19:20
-                   <br/>
-                   Sala 7
-                  </li>
-                 </a>
-                 <a data-time="1798313400000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/db3c0470-ed36-40b0-b58e-72ec546b86a2#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   20:30
-                   <br/>
-                   Sala 1
-                  </li>
-                 </a>
-                 <a data-time="1798315200000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/57eb3eb2-b98c-42a0-b9cd-ece67512fd6e#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   21:00
-                   <br/>
-                   Sala 2
-                  </li>
-                 </a>
-                 <a data-time="1798317000000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/9895ca7f-6fe9-465b-9e20-14ee1c4d75d3#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   21:30
-                   <br/>
-                   Sala 3
-                  </li>
-                 </a>
-                 <a data-time="1798320600000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/c6485138-7d91-4980-8be3-9b05a99ebc89#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   22:30
-                   <br/>
-                   Sala 7
-                  </li>
-                 </a>
-                </ul>
-               </div>
-               <div class="col-lg-12 col-sm-4">
-                <div class="time-select__place">
-                 <i class="fa fa-calendar">
-                 </i>
                  Domenica 27/12/2026
                  <br/>
                  <a href="http://maps.google.com/?q=Via Antonio de Curtis, 14, 35020, Due Carrare, PD" rel="tooltip" target="_blank" title="Via Antonio de Curtis, 14, 35020, Due Carrare, PD">
@@ -1615,106 +1553,7 @@
                </div>
                <div class="col-lg-12 col-sm-8">
                 <ul class="d-flex flex-wrap pl-0 mb-0">
-                 <a data-time="1798363800000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/def14c95-d6f5-4bf2-bd2d-e00c7e68fe11#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   10:30
-                   <br/>
-                   Sala 1
-                  </li>
-                 </a>
-                 <a data-time="1798365600000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/afa50b45-2890-44a9-a218-c3535a5c1789#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   11:00
-                   <br/>
-                   Sala 2
-                  </li>
-                 </a>
-                 <a data-time="1798367400000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/0181a401-5a18-4e7d-8528-b727ef279120#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   11:30
-                   <br/>
-                   Sala 3
-                  </li>
-                 </a>
-                 <a data-time="1798371900000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/0fab14c7-584a-466f-bb47-42ffca839653#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   12:45
-                   <br/>
-                   Sala 7
-                  </li>
-                 </a>
-                 <a data-time="1798375800000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/6ad7cb8c-b2c0-4cd4-ae13-870e65daa1df#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   13:50
-                   <br/>
-                   Sala 1
-                  </li>
-                 </a>
-                 <a data-time="1798377600000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/668fe9ce-8c7c-4957-ab20-d778d2fd9817#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   14:20
-                   <br/>
-                   Sala 2
-                  </li>
-                 </a>
-                 <a data-time="1798379400000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/7707cec7-f972-4e66-97ef-f4923fb6dec4#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   14:50
-                   <br/>
-                   Sala 3
-                  </li>
-                 </a>
-                 <a data-time="1798384200000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/aa73361f-69cc-4418-bc1b-8707d8b30467#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   16:10
-                   <br/>
-                   Sala 7
-                  </li>
-                 </a>
-                 <a data-time="1798387800000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/b84e1b42-bd29-4305-9d4b-ff5f319bbf3d#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   17:10
-                   <br/>
-                   Sala 1
-                  </li>
-                 </a>
-                 <a data-time="1798389600000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/e59d896d-e100-45f9-b2e9-6e91c5bf0b39#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   17:40
-                   <br/>
-                   Sala 2
-                  </li>
-                 </a>
-                 <a data-time="1798391400000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/8f48bf1e-7675-43cc-8778-ff304ec716d7#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   18:10
-                   <br/>
-                   Sala 3
-                  </li>
-                 </a>
-                 <a data-time="1798395600000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/1eabbcc5-eca5-4b45-bb62-9fec2a53acf2#theater-init">
+                 <a data-time="1798395600000" href="https://pd.cineplexmoderno.18tickets.it/film/100779/1eabbcc5-eca5-4b45-bb62-9fec2a53acf2#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
                    </i>
@@ -1723,7 +1562,7 @@
                    Sala 7
                   </li>
                  </a>
-                 <a data-time="1798399800000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/5176477f-8a5d-4637-ba89-b49e2126a0dd#theater-init">
+                 <a data-time="1798399800000" href="https://pd.cineplexmoderno.18tickets.it/film/100779/5176477f-8a5d-4637-ba89-b49e2126a0dd#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
                    </i>
@@ -1732,7 +1571,7 @@
                    Sala 1
                   </li>
                  </a>
-                 <a data-time="1798401600000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/19827986-245d-4586-8745-52519d568e24#theater-init">
+                 <a data-time="1798401600000" href="https://pd.cineplexmoderno.18tickets.it/film/100779/19827986-245d-4586-8745-52519d568e24#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
                    </i>
@@ -1741,7 +1580,7 @@
                    Sala 2
                   </li>
                  </a>
-                 <a data-time="1798403400000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/b6b9ba75-cc6d-43e0-a57b-d2ac27fbac21#theater-init">
+                 <a data-time="1798403400000" href="https://pd.cineplexmoderno.18tickets.it/film/100779/b6b9ba75-cc6d-43e0-a57b-d2ac27fbac21#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
                    </i>
@@ -1750,7 +1589,7 @@
                    Sala 3
                   </li>
                  </a>
-                 <a data-time="1798407000000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/ba6d5678-fbf7-4c9c-9353-e8031fbeef9b#theater-init">
+                 <a data-time="1798407000000" href="https://pd.cineplexmoderno.18tickets.it/film/100779/ba6d5678-fbf7-4c9c-9353-e8031fbeef9b#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
                    </i>
@@ -1776,7 +1615,7 @@
                </div>
                <div class="col-lg-12 col-sm-8">
                 <ul class="d-flex flex-wrap pl-0 mb-0">
-                 <a data-time="1798450200000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/640ae6bb-8bfd-4cb6-926e-371283649c63#theater-init">
+                 <a data-time="1798450200000" href="https://pd.cineplexmoderno.18tickets.it/film/100779/640ae6bb-8bfd-4cb6-926e-371283649c63#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
                    </i>
@@ -1785,7 +1624,7 @@
                    Sala 1
                   </li>
                  </a>
-                 <a data-time="1798453800000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/d2b882e9-1062-46e9-b3b9-880123ebab29#theater-init">
+                 <a data-time="1798453800000" href="https://pd.cineplexmoderno.18tickets.it/film/100779/d2b882e9-1062-46e9-b3b9-880123ebab29#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
                    </i>
@@ -1794,7 +1633,7 @@
                    Sala 3
                   </li>
                  </a>
-                 <a data-time="1798458300000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/42805691-7fd3-431a-8c1b-923379b17d17#theater-init">
+                 <a data-time="1798458300000" href="https://pd.cineplexmoderno.18tickets.it/film/100779/42805691-7fd3-431a-8c1b-923379b17d17#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
                    </i>
@@ -1803,7 +1642,7 @@
                    Sala 7
                   </li>
                  </a>
-                 <a data-time="1798462200000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/419f2b72-f8be-449c-8677-bd80212e427c#theater-init">
+                 <a data-time="1798462200000" href="https://pd.cineplexmoderno.18tickets.it/film/100779/419f2b72-f8be-449c-8677-bd80212e427c#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
                    </i>
@@ -1812,7 +1651,7 @@
                    Sala 1
                   </li>
                  </a>
-                 <a data-time="1798465800000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/b04137a8-19c0-4cfb-a5b3-f5c2ec9aa746#theater-init">
+                 <a data-time="1798465800000" href="https://pd.cineplexmoderno.18tickets.it/film/100779/b04137a8-19c0-4cfb-a5b3-f5c2ec9aa746#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
                    </i>
@@ -1821,7 +1660,7 @@
                    Sala 3
                   </li>
                  </a>
-                 <a data-time="1798470600000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/7f610801-51bc-42b4-889f-b72f812ca91a#theater-init">
+                 <a data-time="1798470600000" href="https://pd.cineplexmoderno.18tickets.it/film/100779/7f610801-51bc-42b4-889f-b72f812ca91a#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
                    </i>
@@ -1830,7 +1669,7 @@
                    Sala 7
                   </li>
                  </a>
-                 <a data-time="1798474200000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/c9ce3212-b20d-41d2-92af-14f6cc65121b#theater-init">
+                 <a data-time="1798474200000" href="https://pd.cineplexmoderno.18tickets.it/film/100779/c9ce3212-b20d-41d2-92af-14f6cc65121b#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
                    </i>
@@ -1839,7 +1678,7 @@
                    Sala 1
                   </li>
                  </a>
-                 <a data-time="1798476000000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/bd66f491-8bf2-40a1-8a34-f56d138bb8d2#theater-init">
+                 <a data-time="1798476000000" href="https://pd.cineplexmoderno.18tickets.it/film/100779/bd66f491-8bf2-40a1-8a34-f56d138bb8d2#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
                    </i>
@@ -1848,7 +1687,7 @@
                    Sala 2
                   </li>
                  </a>
-                 <a data-time="1798477800000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/50658fee-d9ae-4136-9545-7875092f9516#theater-init">
+                 <a data-time="1798477800000" href="https://pd.cineplexmoderno.18tickets.it/film/100779/50658fee-d9ae-4136-9545-7875092f9516#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
                    </i>
@@ -1857,7 +1696,7 @@
                    Sala 3
                   </li>
                  </a>
-                 <a data-time="1798482000000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/1a5dec3b-c12d-470d-8bf9-fa6a3e20bd79#theater-init">
+                 <a data-time="1798482000000" href="https://pd.cineplexmoderno.18tickets.it/film/100779/1a5dec3b-c12d-470d-8bf9-fa6a3e20bd79#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
                    </i>
@@ -1866,7 +1705,7 @@
                    Sala 7
                   </li>
                  </a>
-                 <a data-time="1798486200000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/fbba07e5-a45a-43b5-97e2-e95d42baef21#theater-init">
+                 <a data-time="1798486200000" href="https://pd.cineplexmoderno.18tickets.it/film/100779/fbba07e5-a45a-43b5-97e2-e95d42baef21#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
                    </i>
@@ -1875,7 +1714,7 @@
                    Sala 1
                   </li>
                  </a>
-                 <a data-time="1798488000000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/129365fb-c122-446c-a167-e9173f3af559#theater-init">
+                 <a data-time="1798488000000" href="https://pd.cineplexmoderno.18tickets.it/film/100779/129365fb-c122-446c-a167-e9173f3af559#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
                    </i>
@@ -1884,7 +1723,7 @@
                    Sala 2
                   </li>
                  </a>
-                 <a data-time="1798489800000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/e0ff7389-ea93-48c5-9dbe-fc569acb4bb8#theater-init">
+                 <a data-time="1798489800000" href="https://pd.cineplexmoderno.18tickets.it/film/100779/e0ff7389-ea93-48c5-9dbe-fc569acb4bb8#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
                    </i>
@@ -1910,7 +1749,7 @@
                </div>
                <div class="col-lg-12 col-sm-8">
                 <ul class="d-flex flex-wrap pl-0 mb-0">
-                 <a data-time="1798536600000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/0e7c731a-7252-412e-a711-fe70a79f7caa#theater-init">
+                 <a data-time="1798536600000" href="https://pd.cineplexmoderno.18tickets.it/film/100779/0e7c731a-7252-412e-a711-fe70a79f7caa#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
                    </i>
@@ -1919,7 +1758,7 @@
                    Sala 7
                   </li>
                  </a>
-                 <a data-time="1798540200000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/b189c978-547d-4043-81c6-95fa2b33a7e9#theater-init">
+                 <a data-time="1798540200000" href="https://pd.cineplexmoderno.18tickets.it/film/100779/b189c978-547d-4043-81c6-95fa2b33a7e9#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
                    </i>
@@ -1928,7 +1767,7 @@
                    Sala 3
                   </li>
                  </a>
-                 <a data-time="1798550400000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/84d798ed-3cde-4e98-ac4b-ce003101f19c#theater-init">
+                 <a data-time="1798550400000" href="https://pd.cineplexmoderno.18tickets.it/film/100779/84d798ed-3cde-4e98-ac4b-ce003101f19c#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
                    </i>
@@ -1937,7 +1776,7 @@
                    Sala 2
                   </li>
                  </a>
-                 <a data-time="1798552200000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/f641b2d9-50e0-47b1-9731-248f293bd09e#theater-init">
+                 <a data-time="1798552200000" href="https://pd.cineplexmoderno.18tickets.it/film/100779/f641b2d9-50e0-47b1-9731-248f293bd09e#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
                    </i>
@@ -1946,7 +1785,7 @@
                    Sala 3
                   </li>
                  </a>
-                 <a data-time="1798557900000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/bf98a3b6-2037-4004-a6a1-f1932c392460#theater-init">
+                 <a data-time="1798557900000" href="https://pd.cineplexmoderno.18tickets.it/film/100779/bf98a3b6-2037-4004-a6a1-f1932c392460#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
                    </i>
@@ -1955,7 +1794,7 @@
                    Sala 1
                   </li>
                  </a>
-                 <a data-time="1798560600000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/10b609ad-e162-41be-9a80-cd413e9e77dc#theater-init">
+                 <a data-time="1798560600000" href="https://pd.cineplexmoderno.18tickets.it/film/100779/10b609ad-e162-41be-9a80-cd413e9e77dc#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
                    </i>
@@ -1964,7 +1803,7 @@
                    Sala 7
                   </li>
                  </a>
-                 <a data-time="1798562400000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/ea16a1f5-4883-4ce7-ac13-7e9ec03437b6#theater-init">
+                 <a data-time="1798562400000" href="https://pd.cineplexmoderno.18tickets.it/film/100779/ea16a1f5-4883-4ce7-ac13-7e9ec03437b6#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
                    </i>
@@ -1973,7 +1812,7 @@
                    Sala 2
                   </li>
                  </a>
-                 <a data-time="1798564200000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/eca84c87-ca63-4096-9437-ca920252bcf3#theater-init">
+                 <a data-time="1798564200000" href="https://pd.cineplexmoderno.18tickets.it/film/100779/eca84c87-ca63-4096-9437-ca920252bcf3#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
                    </i>
@@ -1982,7 +1821,7 @@
                    Sala 3
                   </li>
                  </a>
-                 <a data-time="1798572600000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/11a94a0d-0ac6-40f8-82b1-09c0427881f9#theater-init">
+                 <a data-time="1798572600000" href="https://pd.cineplexmoderno.18tickets.it/film/100779/11a94a0d-0ac6-40f8-82b1-09c0427881f9#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
                    </i>
@@ -1991,7 +1830,7 @@
                    Sala 7
                   </li>
                  </a>
-                 <a data-time="1798574400000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/1a68d18e-3f84-4a77-9b05-e257107ef252#theater-init">
+                 <a data-time="1798574400000" href="https://pd.cineplexmoderno.18tickets.it/film/100779/1a68d18e-3f84-4a77-9b05-e257107ef252#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
                    </i>
@@ -2000,7 +1839,7 @@
                    Sala 2
                   </li>
                  </a>
-                 <a data-time="1798576200000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/25f5f751-61c1-4e2b-811b-d85b27489ff6#theater-init">
+                 <a data-time="1798576200000" href="https://pd.cineplexmoderno.18tickets.it/film/100779/25f5f751-61c1-4e2b-811b-d85b27489ff6#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
                    </i>
@@ -2026,7 +1865,7 @@
                </div>
                <div class="col-lg-12 col-sm-8">
                 <ul class="d-flex flex-wrap pl-0 mb-0">
-                 <a data-time="1798623000000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/5cc6c4d8-45d8-4cbc-a318-6a9c9ef0d09e#theater-init">
+                 <a data-time="1798623000000" href="https://pd.cineplexmoderno.18tickets.it/film/100779/5cc6c4d8-45d8-4cbc-a318-6a9c9ef0d09e#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
                    </i>
@@ -2035,7 +1874,7 @@
                    Sala 1
                   </li>
                  </a>
-                 <a data-time="1798626600000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/8ab17e0d-8fcf-419a-8e3d-d8d65d126b57#theater-init">
+                 <a data-time="1798626600000" href="https://pd.cineplexmoderno.18tickets.it/film/100779/8ab17e0d-8fcf-419a-8e3d-d8d65d126b57#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
                    </i>
@@ -2044,7 +1883,7 @@
                    Sala 3
                   </li>
                  </a>
-                 <a data-time="1798631100000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/4c11eea0-506a-4120-b0f9-10e46f235ac0#theater-init">
+                 <a data-time="1798631100000" href="https://pd.cineplexmoderno.18tickets.it/film/100779/4c11eea0-506a-4120-b0f9-10e46f235ac0#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
                    </i>
@@ -2053,7 +1892,7 @@
                    Sala 7
                   </li>
                  </a>
-                 <a data-time="1798635000000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/beaa5488-13ad-47f1-81c9-13e8378c0db7#theater-init">
+                 <a data-time="1798635000000" href="https://pd.cineplexmoderno.18tickets.it/film/100779/beaa5488-13ad-47f1-81c9-13e8378c0db7#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
                    </i>
@@ -2062,7 +1901,7 @@
                    Sala 1
                   </li>
                  </a>
-                 <a data-time="1798636800000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/da6e9d6b-65cc-427d-ac66-a3e7b4256701#theater-init">
+                 <a data-time="1798636800000" href="https://pd.cineplexmoderno.18tickets.it/film/100779/da6e9d6b-65cc-427d-ac66-a3e7b4256701#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
                    </i>
@@ -2071,7 +1910,7 @@
                    Sala 2
                   </li>
                  </a>
-                 <a data-time="1798638600000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/b0aca642-3474-414f-b2d7-f600acd38cae#theater-init">
+                 <a data-time="1798638600000" href="https://pd.cineplexmoderno.18tickets.it/film/100779/b0aca642-3474-414f-b2d7-f600acd38cae#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
                    </i>
@@ -2080,7 +1919,7 @@
                    Sala 3
                   </li>
                  </a>
-                 <a data-time="1798643400000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/14f0d52e-9ad2-439a-9b79-b6d0a22ce05a#theater-init">
+                 <a data-time="1798643400000" href="https://pd.cineplexmoderno.18tickets.it/film/100779/14f0d52e-9ad2-439a-9b79-b6d0a22ce05a#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
                    </i>
@@ -2089,7 +1928,7 @@
                    Sala 7
                   </li>
                  </a>
-                 <a data-time="1798647000000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/07803df8-e29f-44d2-9253-ab83f33b5ada#theater-init">
+                 <a data-time="1798647000000" href="https://pd.cineplexmoderno.18tickets.it/film/100779/07803df8-e29f-44d2-9253-ab83f33b5ada#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
                    </i>
@@ -2098,7 +1937,7 @@
                    Sala 1
                   </li>
                  </a>
-                 <a data-time="1798650600000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/0a5a4677-b24c-4373-a897-0299a978f421#theater-init">
+                 <a data-time="1798650600000" href="https://pd.cineplexmoderno.18tickets.it/film/100779/0a5a4677-b24c-4373-a897-0299a978f421#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
                    </i>
@@ -2107,7 +1946,7 @@
                    Sala 3
                   </li>
                  </a>
-                 <a data-time="1798654800000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/4eec37bd-eb37-413c-9c25-158563cb71ac#theater-init">
+                 <a data-time="1798654800000" href="https://pd.cineplexmoderno.18tickets.it/film/100779/4eec37bd-eb37-413c-9c25-158563cb71ac#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
                    </i>
@@ -2116,7 +1955,7 @@
                    Sala 7
                   </li>
                  </a>
-                 <a data-time="1798659000000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/17b09ea5-6bb2-4344-8cb3-4217eabcfe76#theater-init">
+                 <a data-time="1798659000000" href="https://pd.cineplexmoderno.18tickets.it/film/100779/17b09ea5-6bb2-4344-8cb3-4217eabcfe76#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
                    </i>
@@ -2125,7 +1964,7 @@
                    Sala 1
                   </li>
                  </a>
-                 <a data-time="1798662600000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/d0b85a8d-8f70-4392-9f67-54eb784e5851#theater-init">
+                 <a data-time="1798662600000" href="https://pd.cineplexmoderno.18tickets.it/film/100779/d0b85a8d-8f70-4392-9f67-54eb784e5851#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
                    </i>
@@ -2134,7 +1973,7 @@
                    Sala 3
                   </li>
                  </a>
-                 <a data-time="1798666200000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779/0a096efa-7c72-47f2-9ffc-be4f63910985#theater-init">
+                 <a data-time="1798666200000" href="https://pd.cineplexmoderno.18tickets.it/film/100779/0a096efa-7c72-47f2-9ffc-be4f63910985#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
                    </i>
@@ -2159,7 +1998,7 @@
             </a>
            </div>
            <div class="col-lg-6 col-sm-12 d-flex flex-start mb-2">
-            <a class="btn btn-md btn--info btn-block d-flex justify-content-center align-items-center" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/100779">
+            <a class="btn btn-md btn--info btn-block d-flex justify-content-center align-items-center" href="https://pd.cineplexmoderno.18tickets.it/film/100779">
              <i class="fas fa-eye mr-1">
              </i>
              Programmazione Completa
@@ -2219,41 +2058,6 @@
                 <div class="time-select__place">
                  <i class="fa fa-calendar">
                  </i>
-                 Sabato 26/12/2026
-                 <br/>
-                 <a href="http://maps.google.com/?q=Via Antonio de Curtis, 14, 35020, Due Carrare, PD" rel="tooltip" target="_blank" title="Via Antonio de Curtis, 14, 35020, Due Carrare, PD">
-                  <i class="fa fa-map-marker fa-lg">
-                  </i>
-                 </a>
-                 Cineplex Moderno Due Carrare Padova
-                </div>
-               </div>
-               <div class="col-lg-12 col-sm-8">
-                <ul class="d-flex flex-wrap pl-0 mb-0">
-                 <a data-time="1798315800000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/155327/c0fa0f75-956c-4f21-a6b9-346a2be00801#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   21:10
-                   <br/>
-                   Sala 10
-                  </li>
-                 </a>
-                 <a data-time="1798323600000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/155327/d0a257cc-b157-4e56-aea5-3b6af4a6f06d#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   23:20
-                   <br/>
-                   Sala 8
-                  </li>
-                 </a>
-                </ul>
-               </div>
-               <div class="col-lg-12 col-sm-4">
-                <div class="time-select__place">
-                 <i class="fa fa-calendar">
-                 </i>
                  Domenica 27/12/2026
                  <br/>
                  <a href="http://maps.google.com/?q=Via Antonio de Curtis, 14, 35020, Due Carrare, PD" rel="tooltip" target="_blank" title="Via Antonio de Curtis, 14, 35020, Due Carrare, PD">
@@ -2265,33 +2069,6 @@
                </div>
                <div class="col-lg-12 col-sm-8">
                 <ul class="d-flex flex-wrap pl-0 mb-0">
-                 <a data-time="1798366200000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/155327/5057585c-571a-441f-ac7f-97f83528d4a1#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   11:10
-                   <br/>
-                   Sala 10
-                  </li>
-                 </a>
-                 <a data-time="1798379700000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/155327/58299bd2-bb86-4e17-875a-bcb0c9aa4c50#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   14:55
-                   <br/>
-                   Sala 10
-                  </li>
-                 </a>
-                 <a data-time="1798390800000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/155327/95043a70-c175-445c-afff-c2211719b867#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   18:00
-                   <br/>
-                   Sala 10
-                  </li>
-                 </a>
                  <a data-time="1798402200000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/155327/e6760d40-d368-4033-8cb3-573961132bca#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
@@ -2530,32 +2307,6 @@
                 <div class="time-select__place">
                  <i class="fa fa-calendar">
                  </i>
-                 Sabato 26/12/2026
-                 <br/>
-                 <a href="http://maps.google.com/?q=Via Antonio de Curtis, 14, 35020, Due Carrare, PD" rel="tooltip" target="_blank" title="Via Antonio de Curtis, 14, 35020, Due Carrare, PD">
-                  <i class="fa fa-map-marker fa-lg">
-                  </i>
-                 </a>
-                 Cineplex Moderno Due Carrare Padova
-                </div>
-               </div>
-               <div class="col-lg-12 col-sm-8">
-                <ul class="d-flex flex-wrap pl-0 mb-0">
-                 <a data-time="1798312500000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/178229/38c890a2-6371-4a27-b65c-e76ed8290db6#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   20:15
-                   <br/>
-                   Sala 5
-                  </li>
-                 </a>
-                </ul>
-               </div>
-               <div class="col-lg-12 col-sm-4">
-                <div class="time-select__place">
-                 <i class="fa fa-calendar">
-                 </i>
                  Domenica 27/12/2026
                  <br/>
                  <a href="http://maps.google.com/?q=Via Antonio de Curtis, 14, 35020, Due Carrare, PD" rel="tooltip" target="_blank" title="Via Antonio de Curtis, 14, 35020, Due Carrare, PD">
@@ -2567,15 +2318,6 @@
                </div>
                <div class="col-lg-12 col-sm-8">
                 <ul class="d-flex flex-wrap pl-0 mb-0">
-                 <a data-time="1798388100000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/178229/f8e176dc-377a-419f-a1b1-0f3553d1654c#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   17:15
-                   <br/>
-                   Sala 5
-                  </li>
-                 </a>
                  <a data-time="1798398900000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/178229/b2a0439c-e906-470d-9bcd-808dd30e1a6e#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
@@ -2760,59 +2502,6 @@
                 <div class="time-select__place">
                  <i class="fa fa-calendar">
                  </i>
-                 Sabato 26/12/2026
-                 <br/>
-                 <a href="http://maps.google.com/?q=Via Antonio de Curtis, 14, 35020, Due Carrare, PD" rel="tooltip" target="_blank" title="Via Antonio de Curtis, 14, 35020, Due Carrare, PD">
-                  <i class="fa fa-map-marker fa-lg">
-                  </i>
-                 </a>
-                 Cineplex Moderno Due Carrare Padova
-                </div>
-               </div>
-               <div class="col-lg-12 col-sm-8">
-                <ul class="d-flex flex-wrap pl-0 mb-0">
-                 <a data-time="1798310400000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/173213/206d01a2-7593-4c0c-97f4-c065e44f71f7#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   19:40
-                   <br/>
-                   Sala 4
-                  </li>
-                 </a>
-                 <a data-time="1798313700000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/173213/ae5789a9-251e-416d-9d3a-386bce2ee3a2#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   20:35
-                   <br/>
-                   Sala 8
-                  </li>
-                 </a>
-                 <a data-time="1798320000000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/173213/92d178f7-f43b-4925-b8f8-ac58ae85c942#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   22:20
-                   <br/>
-                   Sala 4
-                  </li>
-                 </a>
-                 <a data-time="1798323300000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/173213/359c57c8-0049-4485-8c05-ea6ef053fe8d#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   23:15
-                   <br/>
-                   Sala 5
-                  </li>
-                 </a>
-                </ul>
-               </div>
-               <div class="col-lg-12 col-sm-4">
-                <div class="time-select__place">
-                 <i class="fa fa-calendar">
-                 </i>
                  Domenica 27/12/2026
                  <br/>
                  <a href="http://maps.google.com/?q=Via Antonio de Curtis, 14, 35020, Due Carrare, PD" rel="tooltip" target="_blank" title="Via Antonio de Curtis, 14, 35020, Due Carrare, PD">
@@ -2824,60 +2513,6 @@
                </div>
                <div class="col-lg-12 col-sm-8">
                 <ul class="d-flex flex-wrap pl-0 mb-0">
-                 <a data-time="1798367700000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/173213/9807007a-245d-406d-9aeb-f306786dfb5c#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   11:35
-                   <br/>
-                   Sala 4
-                  </li>
-                 </a>
-                 <a data-time="1798372200000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/173213/ffd5821a-ffcd-49dc-8535-48f23a66ee7e#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   12:50
-                   <br/>
-                   Sala 8
-                  </li>
-                 </a>
-                 <a data-time="1798377600000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/173213/4708f13c-1d77-4e53-b616-a1bd396d5f8c#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   14:20
-                   <br/>
-                   Sala 4
-                  </li>
-                 </a>
-                 <a data-time="1798381500000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/173213/bee78442-8e52-4c51-bb2a-e760dbc055fc#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   15:25
-                   <br/>
-                   Sala 8
-                  </li>
-                 </a>
-                 <a data-time="1798387200000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/173213/d9939003-2feb-49c1-a0d8-6852d41c40c3#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   17:00
-                   <br/>
-                   Sala 4
-                  </li>
-                 </a>
-                 <a data-time="1798390800000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/173213/60826614-52da-4874-b882-15add42b0b21#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   18:00
-                   <br/>
-                   Sala 8
-                  </li>
-                 </a>
                  <a data-time="1798396800000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/173213/2a72947e-619c-486d-a2d3-5973a2ba5bc6#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
@@ -3269,50 +2904,6 @@
                 <div class="time-select__place">
                  <i class="fa fa-calendar">
                  </i>
-                 Sabato 26/12/2026
-                 <br/>
-                 <a href="http://maps.google.com/?q=Via Antonio de Curtis, 14, 35020, Due Carrare, PD" rel="tooltip" target="_blank" title="Via Antonio de Curtis, 14, 35020, Due Carrare, PD">
-                  <i class="fa fa-map-marker fa-lg">
-                  </i>
-                 </a>
-                 Cineplex Moderno Due Carrare Padova
-                </div>
-               </div>
-               <div class="col-lg-12 col-sm-8">
-                <ul class="d-flex flex-wrap pl-0 mb-0">
-                 <a data-time="1798307700000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/178263/bd0291d4-95af-4e9e-af2d-92d97896fe25#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   18:55
-                   <br/>
-                   Sala 6
-                  </li>
-                 </a>
-                 <a data-time="1798316100000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/178263/05f34423-ba23-425b-8481-f23b3945e6f2#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   21:15
-                   <br/>
-                   Sala 6
-                  </li>
-                 </a>
-                 <a data-time="1798324500000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/178263/1a548ebb-fe36-4e3a-a3ca-1dc15dd79585#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   23:35
-                   <br/>
-                   Sala 6
-                  </li>
-                 </a>
-                </ul>
-               </div>
-               <div class="col-lg-12 col-sm-4">
-                <div class="time-select__place">
-                 <i class="fa fa-calendar">
-                 </i>
                  Domenica 27/12/2026
                  <br/>
                  <a href="http://maps.google.com/?q=Via Antonio de Curtis, 14, 35020, Due Carrare, PD" rel="tooltip" target="_blank" title="Via Antonio de Curtis, 14, 35020, Due Carrare, PD">
@@ -3324,42 +2915,6 @@
                </div>
                <div class="col-lg-12 col-sm-8">
                 <ul class="d-flex flex-wrap pl-0 mb-0">
-                 <a data-time="1798366800000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/178263/6b144182-25b1-4d8a-8614-4ce850860455#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   11:20
-                   <br/>
-                   Sala 6
-                  </li>
-                 </a>
-                 <a data-time="1798377000000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/178263/881f1745-190f-42b1-ac63-68add84b7c97#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   14:10
-                   <br/>
-                   Sala 6
-                  </li>
-                 </a>
-                 <a data-time="1798385400000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/178263/8f847a36-19b8-4b9c-a7bb-7719dc8f97b0#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   16:30
-                   <br/>
-                   Sala 6
-                  </li>
-                 </a>
-                 <a data-time="1798394100000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/178263/985965db-1b37-4352-b086-374326222b32#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   18:55
-                   <br/>
-                   Sala 6
-                  </li>
-                 </a>
                  <a data-time="1798402500000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/178263/c5fca9e8-2c08-44a2-977e-4a62011d2757#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
@@ -3621,41 +3176,6 @@
             <div class="occupations mt-3">
              <div class="schedule-section-show pb-8" id="schedule-162224">
               <div class="row">
-               <div class="col-lg-12 col-sm-4">
-                <div class="time-select__place">
-                 <i class="fa fa-calendar">
-                 </i>
-                 Domenica 27/12/2026
-                 <br/>
-                 <a href="http://maps.google.com/?q=Via Antonio de Curtis, 14, 35020, Due Carrare, PD" rel="tooltip" target="_blank" title="Via Antonio de Curtis, 14, 35020, Due Carrare, PD">
-                  <i class="fa fa-map-marker fa-lg">
-                  </i>
-                 </a>
-                 Cineplex Moderno Due Carrare Padova
-                </div>
-               </div>
-               <div class="col-lg-12 col-sm-8">
-                <ul class="d-flex flex-wrap pl-0 mb-0">
-                 <a data-time="1798366500000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/162224/d95ba54b-9aa0-465b-b308-5ab7f2d01e7b#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   11:15
-                   <br/>
-                   Sala 5
-                  </li>
-                 </a>
-                 <a data-time="1798378800000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/162224/69a4ef6d-a371-46cf-8cd5-c949e94123f0#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   14:40
-                   <br/>
-                   Sala 5
-                  </li>
-                 </a>
-                </ul>
-               </div>
                <div class="col-lg-12 col-sm-4">
                 <div class="time-select__place">
                  <i class="fa fa-calendar">
@@ -4254,57 +3774,6 @@
                 <div class="time-select__place">
                  <i class="fa fa-calendar">
                  </i>
-                 Sabato 26/12/2026
-                 <br/>
-                 <a href="http://maps.google.com/?q=Via Antonio de Curtis, 14, 35020, Due Carrare, PD" rel="tooltip" target="_blank" title="Via Antonio de Curtis, 14, 35020, Due Carrare, PD">
-                  <i class="fa fa-map-marker fa-lg">
-                  </i>
-                 </a>
-                 Cineplex Moderno Due Carrare Padova
-                </div>
-               </div>
-               <div class="col-lg-12 col-sm-8">
-                <ul class="d-flex flex-wrap pl-0 mb-0">
-                 <a data-time="1798308000000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/180902/74c4096a-1047-4bd4-a906-f54e608a7ee2#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   19:00
-                   <br/>
-                   Sala 9
-                  </li>
-                 </a>
-                 <a data-time="1798317000000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/180902/1dd445b2-60eb-4d37-b499-133949e1b4f6#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   21:30
-                   <br/>
-                   Sala 9
-                  </li>
-                 </a>
-                </ul>
-                <div class="after-midnight-divider d-flex align-items-center my-0">
-                 <span class="after-midnight-divider__label">
-                  Dopo mezzanotte · Dom 27/12/2026
-                 </span>
-                </div>
-                <ul class="d-flex flex-wrap pl-0 mb-0">
-                 <a data-time="1798326300000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/180902/2a83908d-edc5-4f11-ba8b-262ef5aad5b2#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   00:05
-                   <br/>
-                   Sala 9
-                  </li>
-                 </a>
-                </ul>
-               </div>
-               <div class="col-lg-12 col-sm-4">
-                <div class="time-select__place">
-                 <i class="fa fa-calendar">
-                 </i>
                  Domenica 27/12/2026
                  <br/>
                  <a href="http://maps.google.com/?q=Via Antonio de Curtis, 14, 35020, Due Carrare, PD" rel="tooltip" target="_blank" title="Via Antonio de Curtis, 14, 35020, Due Carrare, PD">
@@ -4316,42 +3785,6 @@
                </div>
                <div class="col-lg-12 col-sm-8">
                 <ul class="d-flex flex-wrap pl-0 mb-0">
-                 <a data-time="1798363800000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/180902/c9d5e355-9619-491a-8725-0998352cb068#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   10:30
-                   <br/>
-                   Sala 9
-                  </li>
-                 </a>
-                 <a data-time="1798376100000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/180902/c4769065-3c36-442e-8914-1adb596ffca2#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   13:55
-                   <br/>
-                   Sala 9
-                  </li>
-                 </a>
-                 <a data-time="1798385100000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/180902/9181d712-9eef-4c35-b6bc-3b062b0e6c32#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   16:25
-                   <br/>
-                   Sala 9
-                  </li>
-                 </a>
-                 <a data-time="1798394400000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/180902/2bc2c493-4eb7-42f6-b6d5-f3b4c471b49b#theater-init">
-                  <li class="btn btn-md btn--warning">
-                   <i class="fas fa-ticket-alt">
-                   </i>
-                   19:00
-                   <br/>
-                   Sala 9
-                  </li>
-                 </a>
                  <a data-time="1798403400000" href="https://pd.cineplexmoderno.cineplexmoderno.it/film/180902/bb3f2077-5af3-413e-886a-2bebd360f2fa#theater-init">
                   <li class="btn btn-md btn--warning">
                    <i class="fas fa-ticket-alt">
