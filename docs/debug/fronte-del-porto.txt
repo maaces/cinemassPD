@@ -224,6 +224,18 @@
            ✕
           </span>
          </button>
+         <button aria-pressed="false" class="filtro-particolarita-btn" data-particolarita="78" data-particolarita-name="★ Autore in sala" type="button">
+          ★ Autore in sala
+          <span aria-hidden="true" class="filtro-pill-x">
+           ✕
+          </span>
+         </button>
+         <button aria-pressed="false" class="filtro-particolarita-btn" data-particolarita="82" data-particolarita-name="🎬 Anteprima" type="button">
+          🎬 Anteprima
+          <span aria-hidden="true" class="filtro-pill-x">
+           ✕
+          </span>
+         </button>
          <button class="filtri-cancella-tutto" id="filtri-cancella-tutto" type="button">
           Cancella tutto
          </button>
@@ -316,6 +328,22 @@
           <button aria-label="Giorni precedenti" class="striscia-giorni__freccia striscia-giorni__freccia--prev" hidden="" type="button">
           </button>
           <ul class="striscia-giorni__lista">
+           <li>
+            <a class="striscia-giorni__giorno" data-giorno="20270110" href="#giorno-20270110">
+             <span class="striscia-giorni__nome">
+              Dom
+             </span>
+             <span class="striscia-giorni__numero">
+              10
+             </span>
+             <span aria-hidden="true" class="striscia-giorni__mese">
+              Gen
+             </span>
+             <span class="screen-reader-text">
+              gennaio
+             </span>
+            </a>
+           </li>
            <li>
             <a class="striscia-giorni__giorno" data-giorno="20270115" href="#giorno-20270115">
              <span class="striscia-giorni__nome">
@@ -417,6 +445,66 @@
           </button>
          </nav>
          <div class="programmazione-lista-grouped">
+          <div class="programmazione-data-gruppo" id="giorno-20270110">
+           <h2 class="programmazione-data-titolo">
+            DOMENICA, 10 GENNAIO 2027
+           </h2>
+           <div class="programmazione-lista-new programmazione-lista-card">
+            <article class="card-evento" data-categorie="cinema" data-particolarita="82 78" data-testo="uno si distrae al bivio musical, italia, 2026, 83’">
+             <div class="card-evento__immagine">
+              <img alt="" class="attachment-medium_large size-medium_large wp-post-image" decoding="async" fetchpriority="high" height="432" loading="eager" src="https://www.frontedelportopadova.it/wp-content/uploads/2026/12/9.Viale-di-Calle-768x432.jpg" width="768"/>
+             </div>
+             <div class="card-evento__corpo">
+              <div class="card-evento__principale">
+               <div class="card-evento__titolo-riga">
+                <h3 class="card-evento__titolo">
+                 <a class="evento-card-link" href="https://www.frontedelportopadova.it/eventi/uno-si-distrae-al-bivio/">
+                  Uno si distrae al bivio
+                 </a>
+                </h3>
+                <div aria-hidden="true" class="evento-card-new-arrow">
+                 <span class="material-symbols-outlined">
+                  arrow_outward
+                 </span>
+                </div>
+               </div>
+               <p class="card-evento__caratteristica">
+                Musical, Italia, 2026, 83’
+               </p>
+               <div class="card-evento__etichette">
+                <span class="categoria-label-prog">
+                 Cinema
+                </span>
+                <span class="particolarita-label-prog">
+                 🎬 Anteprima
+                </span>
+                <span class="particolarita-label-prog">
+                 ★ Autore in sala
+                </span>
+               </div>
+              </div>
+              <div class="card-evento__lato">
+               <p class="card-evento__ora">
+                H
+                <time datetime="2027-01-10T20:30">
+                 20:30
+                </time>
+               </p>
+               <div class="evento-card-new-prenota">
+                <div class="prenota-prog-wrap prenota-prog-wrap--has-prezzo prenota-prog-wrap--solo-prezzo">
+                 <button aria-expanded="false" class="btn-biglietto-prog" type="button">
+                  Biglietto
+                 </button>
+                 <div class="prenota-prog-prezzo" hidden="">
+                  6,5 intero, 5 ridotto under 30
+                 </div>
+                </div>
+               </div>
+              </div>
+             </div>
+            </article>
+           </div>
+          </div>
           <div class="programmazione-data-gruppo" id="giorno-20270115">
            <h2 class="programmazione-data-titolo">
             VENERDì, 15 GENNAIO 2027
@@ -424,7 +512,7 @@
            <div class="programmazione-lista-new programmazione-lista-card">
             <article class="card-evento card-evento--rassegna" data-categorie="cinema musica" data-particolarita="" data-testo="berlino – sinfonia di una grande citta documentario, germania, 1927">
              <div class="card-evento__immagine">
-              <img alt="" class="attachment-medium_large size-medium_large wp-post-image" decoding="async" fetchpriority="high" height="1028" loading="eager" src="https://www.frontedelportopadova.it/wp-content/uploads/2026/10/berlino_notext_full_1530x2048-768x1028.png" width="768"/>
+              <img alt="" class="attachment-medium_large size-medium_large wp-post-image" decoding="async" fetchpriority="auto" height="1028" loading="lazy" src="https://www.frontedelportopadova.it/wp-content/uploads/2026/10/berlino_notext_full_1530x2048-768x1028.png" width="768"/>
              </div>
              <div class="card-evento__corpo">
               <div class="card-evento__principale">
