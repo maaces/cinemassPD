@@ -295,10 +295,17 @@
         <summary class="tendina__titolo">
          Rassegne in corso
          <span class="tendina__numero">
-          (3)
+          (5)
          </span>
         </summary>
         <div class="rassegne-lista">
+         <a class="rassegna-item" href="https://www.frontedelportopadova.it/rassegne/le-nuove-voci-del-cinema-documentario-italiano-26-27/">
+          <span class="rassegna-nome">
+           Le nuove voci del cinema documentario italiano
+          </span>
+          <span class="rassegna-arrow">
+          </span>
+         </a>
          <a class="rassegna-item" href="https://www.frontedelportopadova.it/rassegne/sonorizzazioni/">
           <span class="rassegna-nome">
            Sonorizzazioni
@@ -320,6 +327,13 @@
           <span class="rassegna-arrow">
           </span>
          </a>
+         <a class="rassegna-item" href="https://www.frontedelportopadova.it/rassegne/sguardi-di-pace/">
+          <span class="rassegna-nome">
+           Sguardi di Pace
+          </span>
+          <span class="rassegna-arrow">
+          </span>
+         </a>
         </div>
        </details>
        <div class="programmazione-wrapper-columns">
@@ -328,6 +342,22 @@
           <button aria-label="Giorni precedenti" class="striscia-giorni__freccia striscia-giorni__freccia--prev" hidden="" type="button">
           </button>
           <ul class="striscia-giorni__lista">
+           <li>
+            <a class="striscia-giorni__giorno" data-giorno="20270109" href="#giorno-20270109">
+             <span class="striscia-giorni__nome">
+              Sab
+             </span>
+             <span class="striscia-giorni__numero">
+              9
+             </span>
+             <span aria-hidden="true" class="striscia-giorni__mese">
+              Gen
+             </span>
+             <span class="screen-reader-text">
+              gennaio
+             </span>
+            </a>
+           </li>
            <li>
             <a class="striscia-giorni__giorno" data-giorno="20270110" href="#giorno-20270110">
              <span class="striscia-giorni__nome">
@@ -351,6 +381,22 @@
              </span>
              <span class="striscia-giorni__numero">
               15
+             </span>
+             <span aria-hidden="true" class="striscia-giorni__mese">
+              Gen
+             </span>
+             <span class="screen-reader-text">
+              gennaio
+             </span>
+            </a>
+           </li>
+           <li>
+            <a class="striscia-giorni__giorno" data-giorno="20270116" href="#giorno-20270116">
+             <span class="striscia-giorni__nome">
+              Sab
+             </span>
+             <span class="striscia-giorni__numero">
+              16
              </span>
              <span aria-hidden="true" class="striscia-giorni__mese">
               Gen
@@ -393,12 +439,44 @@
             </a>
            </li>
            <li>
+            <a class="striscia-giorni__giorno" data-giorno="20270129" href="#giorno-20270129">
+             <span class="striscia-giorni__nome">
+              Ven
+             </span>
+             <span class="striscia-giorni__numero">
+              29
+             </span>
+             <span aria-hidden="true" class="striscia-giorni__mese">
+              Gen
+             </span>
+             <span class="screen-reader-text">
+              gennaio
+             </span>
+            </a>
+           </li>
+           <li>
             <a class="striscia-giorni__giorno" data-giorno="20270219" href="#giorno-20270219">
              <span class="striscia-giorni__nome">
               Ven
              </span>
              <span class="striscia-giorni__numero">
               19
+             </span>
+             <span aria-hidden="true" class="striscia-giorni__mese">
+              Feb
+             </span>
+             <span class="screen-reader-text">
+              febbraio
+             </span>
+            </a>
+           </li>
+           <li>
+            <a class="striscia-giorni__giorno" data-giorno="20270221" href="#giorno-20270221">
+             <span class="striscia-giorni__nome">
+              Dom
+             </span>
+             <span class="striscia-giorni__numero">
+              21
              </span>
              <span aria-hidden="true" class="striscia-giorni__mese">
               Feb
@@ -445,14 +523,72 @@
           </button>
          </nav>
          <div class="programmazione-lista-grouped">
+          <div class="programmazione-data-gruppo" id="giorno-20270109">
+           <h2 class="programmazione-data-titolo">
+            SABATO, 9 GENNAIO 2027
+           </h2>
+           <div class="programmazione-lista-new programmazione-lista-card">
+            <article class="card-evento" data-categorie="cinema" data-particolarita="" data-testo="radio praga – le onde della liberta finzione, repubblica ceca, 2024, 131'">
+             <div class="card-evento__immagine">
+              <img alt="" class="attachment-medium_large size-medium_large wp-post-image" decoding="async" fetchpriority="high" height="512" loading="eager" src="https://www.frontedelportopadova.it/wp-content/uploads/2026/12/radio-praga-le-onde-della-liberta-2024-jiri-madl-10-1024x683-1-768x512.jpg" width="768"/>
+             </div>
+             <div class="card-evento__corpo">
+              <div class="card-evento__principale">
+               <div class="card-evento__titolo-riga">
+                <h3 class="card-evento__titolo">
+                 <a class="evento-card-link" href="https://www.frontedelportopadova.it/eventi/radio-praga-le-onde-della-liberta/">
+                  Radio Praga – Le onde della libertà
+                 </a>
+                </h3>
+                <div aria-hidden="true" class="evento-card-new-arrow">
+                 <span class="material-symbols-outlined">
+                  arrow_outward
+                 </span>
+                </div>
+               </div>
+               <p class="card-evento__caratteristica">
+                Finzione, Repubblica Ceca, 2024, 131'
+               </p>
+               <div class="card-evento__etichette">
+                <span class="categoria-label-prog">
+                 Cinema
+                </span>
+               </div>
+              </div>
+              <div class="card-evento__lato">
+               <p class="card-evento__ora">
+                H
+                <time datetime="2027-01-09T20:45">
+                 20:45
+                </time>
+               </p>
+               <div class="evento-card-new-prenota">
+                <div class="prenota-prog-wrap prenota-prog-wrap--has-prezzo">
+                 <div class="prenota-prog-main">
+                  <a aria-label="Prenota Radio Praga – Le onde della libertà (si apre in una nuova scheda)" class="btn-prenota-prog" href="https://www.liveticket.it/frontedelporto" rel="noopener" target="_blank">
+                   Prenota
+                  </a>
+                  <button aria-expanded="false" aria-label="Mostra prezzo di Radio Praga – Le onde della libertà" class="btn-prenota-prog-toggle" type="button">
+                  </button>
+                 </div>
+                 <div class="prenota-prog-prezzo" hidden="">
+                  6,5 intero 6 under 30
+                 </div>
+                </div>
+               </div>
+              </div>
+             </div>
+            </article>
+           </div>
+          </div>
           <div class="programmazione-data-gruppo" id="giorno-20270110">
            <h2 class="programmazione-data-titolo">
             DOMENICA, 10 GENNAIO 2027
            </h2>
            <div class="programmazione-lista-new programmazione-lista-card">
-            <article class="card-evento" data-categorie="cinema" data-particolarita="82 78" data-testo="uno si distrae al bivio musical, italia, 2026, 83’">
+            <article class="card-evento card-evento--rassegna" data-categorie="cinema" data-particolarita="82 78" data-testo="uno si distrae al bivio musical, italia, 2026, 83’">
              <div class="card-evento__immagine">
-              <img alt="" class="attachment-medium_large size-medium_large wp-post-image" decoding="async" fetchpriority="high" height="432" loading="eager" src="https://www.frontedelportopadova.it/wp-content/uploads/2026/12/9.Viale-di-Calle-768x432.jpg" width="768"/>
+              <img alt="" class="attachment-medium_large size-medium_large wp-post-image" decoding="async" fetchpriority="auto" height="432" loading="lazy" src="https://www.frontedelportopadova.it/wp-content/uploads/2026/12/9.Viale-di-Calle-768x432.jpg" width="768"/>
              </div>
              <div class="card-evento__corpo">
               <div class="card-evento__principale">
@@ -502,6 +638,16 @@
                </div>
               </div>
              </div>
+             <a class="evento-rassegna-banner" href="https://www.frontedelportopadova.it/rassegne/le-nuove-voci-del-cinema-documentario-italiano-26-27/">
+              <span class="evento-rassegna-text">
+               Scopri di più sulla rassegna
+               <strong>
+                Le nuove voci del cinema documentario italiano
+               </strong>
+              </span>
+              <span aria-hidden="true" class="evento-rassegna-arrow">
+              </span>
+             </a>
             </article>
            </div>
           </div>
@@ -572,11 +718,120 @@
             </article>
            </div>
           </div>
+          <div class="programmazione-data-gruppo" id="giorno-20270116">
+           <h2 class="programmazione-data-titolo">
+            SABATO, 16 GENNAIO 2027
+           </h2>
+           <div class="programmazione-lista-new programmazione-lista-card">
+            <article class="card-evento" data-categorie="cinema" data-particolarita="" data-testo="radio praga – le onde della liberta finzione, repubblica ceca, 2024, 131'">
+             <div class="card-evento__immagine">
+              <img alt="" class="attachment-medium_large size-medium_large wp-post-image" decoding="async" fetchpriority="auto" height="512" loading="lazy" src="https://www.frontedelportopadova.it/wp-content/uploads/2026/12/radio-praga-le-onde-della-liberta-2024-jiri-madl-10-1024x683-1-768x512.jpg" width="768"/>
+             </div>
+             <div class="card-evento__corpo">
+              <div class="card-evento__principale">
+               <div class="card-evento__titolo-riga">
+                <h3 class="card-evento__titolo">
+                 <a class="evento-card-link" href="https://www.frontedelportopadova.it/eventi/radio-praga-le-onde-della-liberta/">
+                  Radio Praga – Le onde della libertà
+                 </a>
+                </h3>
+                <div aria-hidden="true" class="evento-card-new-arrow">
+                 <span class="material-symbols-outlined">
+                  arrow_outward
+                 </span>
+                </div>
+               </div>
+               <p class="card-evento__caratteristica">
+                Finzione, Repubblica Ceca, 2024, 131'
+               </p>
+               <div class="card-evento__etichette">
+                <span class="categoria-label-prog">
+                 Cinema
+                </span>
+               </div>
+              </div>
+              <div class="card-evento__lato">
+               <p class="card-evento__ora">
+                H
+                <time datetime="2027-01-16T20:45">
+                 20:45
+                </time>
+               </p>
+               <div class="evento-card-new-prenota">
+                <div class="prenota-prog-wrap prenota-prog-wrap--has-prezzo">
+                 <div class="prenota-prog-main">
+                  <a aria-label="Prenota Radio Praga – Le onde della libertà (si apre in una nuova scheda)" class="btn-prenota-prog" href="https://www.liveticket.it/frontedelporto" rel="noopener" target="_blank">
+                   Prenota
+                  </a>
+                  <button aria-expanded="false" aria-label="Mostra prezzo di Radio Praga – Le onde della libertà" class="btn-prenota-prog-toggle" type="button">
+                  </button>
+                 </div>
+                 <div class="prenota-prog-prezzo" hidden="">
+                  6,5 intero 6 under 30
+                 </div>
+                </div>
+               </div>
+              </div>
+             </div>
+            </article>
+           </div>
+          </div>
           <div class="programmazione-data-gruppo" id="giorno-20270117">
            <h2 class="programmazione-data-titolo">
             DOMENICA, 17 GENNAIO 2027
            </h2>
            <div class="programmazione-lista-new programmazione-lista-card">
+            <article class="card-evento" data-categorie="cinema" data-particolarita="" data-testo="radio praga – le onde della liberta finzione, repubblica ceca, 2024, 131'">
+             <div class="card-evento__immagine">
+              <img alt="" class="attachment-medium_large size-medium_large wp-post-image" decoding="async" fetchpriority="auto" height="512" loading="lazy" src="https://www.frontedelportopadova.it/wp-content/uploads/2026/12/radio-praga-le-onde-della-liberta-2024-jiri-madl-10-1024x683-1-768x512.jpg" width="768"/>
+             </div>
+             <div class="card-evento__corpo">
+              <div class="card-evento__principale">
+               <div class="card-evento__titolo-riga">
+                <h3 class="card-evento__titolo">
+                 <a class="evento-card-link" href="https://www.frontedelportopadova.it/eventi/radio-praga-le-onde-della-liberta/">
+                  Radio Praga – Le onde della libertà
+                 </a>
+                </h3>
+                <div aria-hidden="true" class="evento-card-new-arrow">
+                 <span class="material-symbols-outlined">
+                  arrow_outward
+                 </span>
+                </div>
+               </div>
+               <p class="card-evento__caratteristica">
+                Finzione, Repubblica Ceca, 2024, 131'
+               </p>
+               <div class="card-evento__etichette">
+                <span class="categoria-label-prog">
+                 Cinema
+                </span>
+               </div>
+              </div>
+              <div class="card-evento__lato">
+               <p class="card-evento__ora">
+                H
+                <time datetime="2027-01-17T18:00">
+                 18:00
+                </time>
+               </p>
+               <div class="evento-card-new-prenota">
+                <div class="prenota-prog-wrap prenota-prog-wrap--has-prezzo">
+                 <div class="prenota-prog-main">
+                  <a aria-label="Prenota Radio Praga – Le onde della libertà (si apre in una nuova scheda)" class="btn-prenota-prog" href="https://www.liveticket.it/frontedelporto" rel="noopener" target="_blank">
+                   Prenota
+                  </a>
+                  <button aria-expanded="false" aria-label="Mostra prezzo di Radio Praga – Le onde della libertà" class="btn-prenota-prog-toggle" type="button">
+                  </button>
+                 </div>
+                 <div class="prenota-prog-prezzo" hidden="">
+                  6,5 intero 6 under 30
+                 </div>
+                </div>
+               </div>
+              </div>
+             </div>
+            </article>
             <article class="card-evento card-evento--rassegna" data-categorie="cinema" data-particolarita="" data-testo="brit rock film tour documentario, uk, 2006, 106'">
              <div class="card-evento__immagine">
               <img alt="" class="attachment-medium_large size-medium_large wp-post-image" decoding="async" fetchpriority="auto" height="815" loading="lazy" src="https://www.frontedelportopadova.it/wp-content/uploads/2026/11/BritRock_VIII_HERO-768x815.webp" width="768"/>
@@ -704,6 +959,70 @@
             </article>
            </div>
           </div>
+          <div class="programmazione-data-gruppo" id="giorno-20270129">
+           <h2 class="programmazione-data-titolo">
+            VENERDì, 29 GENNAIO 2027
+           </h2>
+           <div class="programmazione-lista-new programmazione-lista-card">
+            <article class="card-evento card-evento--rassegna" data-categorie="cinema" data-particolarita="" data-testo="la tomba delle lucciole animazione, giappone, 1988,">
+             <div class="card-evento__immagine">
+              <img alt="" class="attachment-medium_large size-medium_large wp-post-image" decoding="async" fetchpriority="auto" height="432" loading="lazy" src="https://www.frontedelportopadova.it/wp-content/uploads/2026/12/la-tomba-delle-lucciole-trailer-poster-evento-al-cinema-think-movies-768x432.jpg" width="768"/>
+             </div>
+             <div class="card-evento__corpo">
+              <div class="card-evento__principale">
+               <div class="card-evento__titolo-riga">
+                <h3 class="card-evento__titolo">
+                 <a class="evento-card-link" href="https://www.frontedelportopadova.it/eventi/la-tomba-delle-lucciole/">
+                  La tomba delle lucciole
+                 </a>
+                </h3>
+                <div aria-hidden="true" class="evento-card-new-arrow">
+                 <span class="material-symbols-outlined">
+                  arrow_outward
+                 </span>
+                </div>
+               </div>
+               <p class="card-evento__caratteristica">
+                Animazione, Giappone, 1988,
+               </p>
+               <div class="card-evento__etichette">
+                <span class="categoria-label-prog">
+                 Cinema
+                </span>
+               </div>
+              </div>
+              <div class="card-evento__lato">
+               <p class="card-evento__ora">
+                H
+                <time datetime="2027-01-29T20:45">
+                 20:45
+                </time>
+               </p>
+               <div class="evento-card-new-prenota">
+                <div class="prenota-prog-wrap prenota-prog-wrap--has-prezzo prenota-prog-wrap--solo-prezzo">
+                 <button aria-expanded="false" class="btn-biglietto-prog" type="button">
+                  Biglietto
+                 </button>
+                 <div class="prenota-prog-prezzo" hidden="">
+                  Ingresso libero
+                 </div>
+                </div>
+               </div>
+              </div>
+             </div>
+             <a class="evento-rassegna-banner" href="https://www.frontedelportopadova.it/rassegne/sguardi-di-pace/">
+              <span class="evento-rassegna-text">
+               Scopri di più sulla rassegna
+               <strong>
+                Sguardi di Pace
+               </strong>
+              </span>
+              <span aria-hidden="true" class="evento-rassegna-arrow">
+              </span>
+             </a>
+            </article>
+           </div>
+          </div>
           <div class="programmazione-data-gruppo" id="giorno-20270219">
            <h2 class="programmazione-data-titolo">
             VENERDì, 19 FEBBRAIO 2027
@@ -760,6 +1079,70 @@
                Scopri di più sulla rassegna
                <strong>
                 Sonorizzazioni
+               </strong>
+              </span>
+              <span aria-hidden="true" class="evento-rassegna-arrow">
+              </span>
+             </a>
+            </article>
+           </div>
+          </div>
+          <div class="programmazione-data-gruppo" id="giorno-20270221">
+           <h2 class="programmazione-data-titolo">
+            DOMENICA, 21 FEBBRAIO 2027
+           </h2>
+           <div class="programmazione-lista-new programmazione-lista-card">
+            <article class="card-evento card-evento--rassegna" data-categorie="cinema" data-particolarita="" data-testo="fiume o morte film, croazia, 2025, 112'">
+             <div class="card-evento__immagine">
+              <img alt="" class="attachment-medium_large size-medium_large wp-post-image" decoding="async" fetchpriority="auto" height="768" loading="lazy" src="https://www.frontedelportopadova.it/wp-content/uploads/2026/12/66754_hd-768x768.jpg" width="768"/>
+             </div>
+             <div class="card-evento__corpo">
+              <div class="card-evento__principale">
+               <div class="card-evento__titolo-riga">
+                <h3 class="card-evento__titolo">
+                 <a class="evento-card-link" href="https://www.frontedelportopadova.it/eventi/fiume-o-morte-2/">
+                  Fiume o morte
+                 </a>
+                </h3>
+                <div aria-hidden="true" class="evento-card-new-arrow">
+                 <span class="material-symbols-outlined">
+                  arrow_outward
+                 </span>
+                </div>
+               </div>
+               <p class="card-evento__caratteristica">
+                Film, Croazia, 2025, 112'
+               </p>
+               <div class="card-evento__etichette">
+                <span class="categoria-label-prog">
+                 Cinema
+                </span>
+               </div>
+              </div>
+              <div class="card-evento__lato">
+               <p class="card-evento__ora">
+                H
+                <time datetime="2027-02-21T18:00">
+                 18:00
+                </time>
+               </p>
+               <div class="evento-card-new-prenota">
+                <div class="prenota-prog-wrap prenota-prog-wrap--has-prezzo prenota-prog-wrap--solo-prezzo">
+                 <button aria-expanded="false" class="btn-biglietto-prog" type="button">
+                  Biglietto
+                 </button>
+                 <div class="prenota-prog-prezzo" hidden="">
+                  ingresso libero
+                 </div>
+                </div>
+               </div>
+              </div>
+             </div>
+             <a class="evento-rassegna-banner" href="https://www.frontedelportopadova.it/rassegne/sguardi-di-pace/">
+              <span class="evento-rassegna-text">
+               Scopri di più sulla rassegna
+               <strong>
+                Sguardi di Pace
                </strong>
               </span>
               <span aria-hidden="true" class="evento-rassegna-arrow">
@@ -960,10 +1343,17 @@
            <summary class="tendina__titolo">
             Rassegne in corso
             <span class="tendina__numero">
-             (3)
+             (5)
             </span>
            </summary>
            <div class="rassegne-lista">
+            <a class="rassegna-item" href="https://www.frontedelportopadova.it/rassegne/le-nuove-voci-del-cinema-documentario-italiano-26-27/">
+             <span class="rassegna-nome">
+              Le nuove voci del cinema documentario italiano
+             </span>
+             <span class="rassegna-arrow">
+             </span>
+            </a>
             <a class="rassegna-item" href="https://www.frontedelportopadova.it/rassegne/sonorizzazioni/">
              <span class="rassegna-nome">
               Sonorizzazioni
@@ -981,6 +1371,13 @@
             <a class="rassegna-item" href="https://www.frontedelportopadova.it/rassegne/prisma-cinema-e-fotografia/">
              <span class="rassegna-nome">
               Prisma – Sguardi di Cinema e Fotografia
+             </span>
+             <span class="rassegna-arrow">
+             </span>
+            </a>
+            <a class="rassegna-item" href="https://www.frontedelportopadova.it/rassegne/sguardi-di-pace/">
+             <span class="rassegna-nome">
+              Sguardi di Pace
              </span>
              <span class="rassegna-arrow">
              </span>
