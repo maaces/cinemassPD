@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:17:59.069407",
+  "generated_at": "2027-01-01T20:19:45.605419",
   "movies": [
     {
       "title": "Avengers: Doomsday",
@@ -22,58 +22,10 @@
         },
         {
           "date": "2027-01-01",
-          "time": "14:40",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "15:20",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "17:10",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "17:45",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
           "time": "18:00",
           "cinema": "The Space (Limena)",
           "price": "da 9,99 €",
           "note": "INFINITY VISION · Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "20:30",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "21:00",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
           "date_uncertain": false
         },
         {
@@ -451,22 +403,6 @@
       "showtimes": [
         {
           "date": "2027-01-01",
-          "time": "14:50",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "14:55",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
           "time": "17:00",
           "cinema": "The Space (Limena)",
           "price": "da 9,99 €",
@@ -475,42 +411,10 @@
         },
         {
           "date": "2027-01-01",
-          "time": "18:00",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "18:15",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "19:40",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": "V.O.S",
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
           "time": "20:20",
           "cinema": "The Space (Limena)",
           "price": "da 9,99 €",
           "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "21:10",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
           "date_uncertain": false
         },
         {
@@ -854,62 +758,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1632174",
       "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/178229",
       "showtimes": [
-        {
-          "date": "2027-01-01",
-          "time": "14:30",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "15:00",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "17:10",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "17:45",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "18:00",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "19:50",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "21:00",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
         {
           "date": "2027-01-01",
           "time": "21:45",
@@ -1261,6 +1109,22 @@
           "price": null,
           "note": null,
           "date_uncertain": false
+        },
+        {
+          "date": "2027-01-09",
+          "time": "18:15",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2027-01-09",
+          "time": "19:15",
+          "cinema": "Porto Astra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
         }
       ]
     },
@@ -1277,50 +1141,10 @@
       "showtimes": [
         {
           "date": "2027-01-01",
-          "time": "14:15",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "14:45",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "16:00",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
           "time": "16:00",
           "cinema": "The Space (Limena)",
           "price": "da 9,99 €",
           "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "17:05",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "17:15",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
           "date_uncertain": false
         },
         {
@@ -1329,22 +1153,6 @@
           "cinema": "The Space (Limena)",
           "price": "da 9,99 €",
           "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "18:45",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "19:55",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
           "date_uncertain": false
         },
         {
@@ -1738,22 +1546,6 @@
       "showtimes": [
         {
           "date": "2027-01-01",
-          "time": "14:05",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "15:50",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
           "time": "16:20",
           "cinema": "The Space (Limena)",
           "price": "da 9,99 €",
@@ -1762,42 +1554,10 @@
         },
         {
           "date": "2027-01-01",
-          "time": "16:30",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "18:00",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "18:55",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
           "time": "19:50",
           "cinema": "The Space (Limena)",
           "price": "da 9,99 €",
           "note": "Proiezione LASER",
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "20:10",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
           "date_uncertain": false
         },
         {
@@ -2166,14 +1926,6 @@
       "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/162224",
       "showtimes": [
         {
-          "date": "2027-01-01",
-          "time": "14:30",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
           "date": "2027-01-02",
           "time": "11:05",
           "cinema": "Cineplex (Due Carrare)",
@@ -2266,14 +2018,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1421903",
       "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/174269",
       "showtimes": [
-        {
-          "date": "2027-01-01",
-          "time": "18:45",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
         {
           "date": "2027-01-01",
           "time": "19:00",
@@ -2556,7 +2300,7 @@
         },
         {
           "date": "2027-01-06",
-          "time": "17:10",
+          "time": "17:20",
           "cinema": "Cineplex (Due Carrare)",
           "price": null,
           "note": null,
@@ -2565,6 +2309,14 @@
         {
           "date": "2027-01-06",
           "time": "18:50",
+          "cinema": "Cineplex (Due Carrare)",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2027-01-06",
+          "time": "21:30",
           "cinema": "Cineplex (Due Carrare)",
           "price": null,
           "note": null,
@@ -2593,50 +2345,10 @@
       "showtimes": [
         {
           "date": "2027-01-01",
-          "time": "14:00",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "16:55",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "17:20",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
           "time": "18:50",
           "cinema": "The Space (Limena)",
           "price": "da 9,99 €",
           "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "19:50",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "19:55",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
           "date_uncertain": false
         },
         {
@@ -3022,22 +2734,6 @@
       "showtimes": [
         {
           "date": "2027-01-01",
-          "time": "15:00",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "15:00",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
           "time": "16:30",
           "cinema": "The Space (Limena)",
           "price": "da 9,99 €",
@@ -3046,42 +2742,10 @@
         },
         {
           "date": "2027-01-01",
-          "time": "17:15",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "17:30",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
           "time": "19:10",
           "cinema": "The Space (Limena)",
           "price": "da 9,99 €",
           "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "19:30",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "20:00",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
           "date_uncertain": false
         },
         {
@@ -3499,42 +3163,10 @@
       "showtimes": [
         {
           "date": "2027-01-01",
-          "time": "14:05",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "15:05",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "16:30",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
           "time": "17:30",
           "cinema": "The Space (Limena)",
           "price": "da 9,99 €",
           "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "18:55",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
           "date_uncertain": false
         },
         {
@@ -3854,50 +3486,39 @@
       ]
     },
     {
-      "title": "La venere elettrica",
-      "director": "Pierre Salvadori",
-      "duration_min": 122,
-      "poster_url": "https://image.tmdb.org/t/p/w500/oEFYS5PhhD3m8htoNcxbycnUFX6.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=CxkL361RW7k",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=La%20venere%20elettrica%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/la%20venere%20elettrica/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1442669",
+      "title": "Cambiare L'Acqua Ai Fiorianteprima",
+      "director": null,
+      "duration_min": null,
+      "poster_url": null,
+      "trailer_url": null,
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Cambiare%20L%27Acqua%20Ai%20Fiorianteprima%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/cambiare%20l%27acqua%20ai%20fiorianteprima/",
+      "tmdb_url": null,
       "detail_url": null,
       "showtimes": [
         {
           "date": "2027-01-01",
-          "time": "15:30",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-02",
-          "time": "17:45",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-03",
           "time": "20:00",
           "cinema": "Multiastra",
           "price": null,
           "note": null,
           "date_uncertain": false
-        },
+        }
+      ]
+    },
+    {
+      "title": "Succederà questa notte",
+      "director": "Nanni Moretti",
+      "duration_min": 103,
+      "poster_url": "https://image.tmdb.org/t/p/w500/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=sUXfbwSm43s",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Succeder%C3%A0%20questa%20notte%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/succeder%C3%A0%20questa%20notte/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1499546",
+      "detail_url": null,
+      "showtimes": [
         {
-          "date": "2027-01-04",
-          "time": "15:00",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-04",
+          "date": "2027-01-01",
           "time": "20:15",
           "cinema": "Multiastra",
           "price": null,
@@ -3905,8 +3526,80 @@
           "date_uncertain": false
         },
         {
+          "date": "2027-01-02",
+          "time": "15:15",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2027-01-02",
+          "time": "17:30",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2027-01-02",
+          "time": "20:15",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2027-01-03",
+          "time": "15:15",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2027-01-03",
+          "time": "17:30",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2027-01-03",
+          "time": "20:15",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2027-01-04",
+          "time": "15:15",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2027-01-04",
+          "time": "17:30",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
           "date": "2027-01-05",
-          "time": "17:20",
+          "time": "15:15",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2027-01-05",
+          "time": "20:15",
           "cinema": "Multiastra",
           "price": null,
           "note": null,
@@ -3923,24 +3616,8 @@
       "trailer_search_url": "https://www.youtube.com/results?search_query=The%20Debut%20trailer",
       "letterboxd_url": "https://letterboxd.com/search/films/the%20debut/",
       "tmdb_url": "https://www.themoviedb.org/movie/1391239",
-      "detail_url": "https://www.thespacecinema.it/film/the-debut",
+      "detail_url": null,
       "showtimes": [
-        {
-          "date": "2027-01-01",
-          "time": "15:45",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "17:50",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
         {
           "date": "2027-01-01",
           "time": "20:30",
@@ -4048,59 +3725,19 @@
       ]
     },
     {
-      "title": "Succederà questa notte",
-      "director": "Nanni Moretti",
-      "duration_min": 103,
-      "poster_url": "https://image.tmdb.org/t/p/w500/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=sUXfbwSm43s",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Succeder%C3%A0%20questa%20notte%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/succeder%C3%A0%20questa%20notte/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1499546",
+      "title": "La venere elettrica",
+      "director": "Pierre Salvadori",
+      "duration_min": 122,
+      "poster_url": "https://image.tmdb.org/t/p/w500/oEFYS5PhhD3m8htoNcxbycnUFX6.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=CxkL361RW7k",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=La%20venere%20elettrica%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/la%20venere%20elettrica/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1442669",
       "detail_url": null,
       "showtimes": [
         {
-          "date": "2027-01-01",
-          "time": "16:00",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "18:00",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "20:15",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
           "date": "2027-01-02",
-          "time": "15:15",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-02",
-          "time": "17:30",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-02",
-          "time": "20:15",
+          "time": "17:45",
           "cinema": "Multiastra",
           "price": null,
           "note": null,
@@ -4108,76 +3745,31 @@
         },
         {
           "date": "2027-01-03",
-          "time": "15:15",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-03",
-          "time": "17:30",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-03",
-          "time": "20:15",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-04",
-          "time": "15:15",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-04",
-          "time": "17:30",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-05",
-          "time": "15:15",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-05",
-          "time": "20:15",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
-      "title": "Cambiare L'Acqua Ai Fiorianteprima",
-      "director": null,
-      "duration_min": null,
-      "poster_url": null,
-      "trailer_url": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Cambiare%20L%27Acqua%20Ai%20Fiorianteprima%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/cambiare%20l%27acqua%20ai%20fiorianteprima/",
-      "tmdb_url": null,
-      "detail_url": null,
-      "showtimes": [
-        {
-          "date": "2027-01-01",
           "time": "20:00",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2027-01-04",
+          "time": "15:00",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2027-01-04",
+          "time": "20:15",
+          "cinema": "Multiastra",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2027-01-05",
+          "time": "17:20",
           "cinema": "Multiastra",
           "price": null,
           "note": null,
@@ -4244,16 +3836,8 @@
       "trailer_search_url": "https://www.youtube.com/results?search_query=I%20Swear%20-%20%C3%88%20pi%C3%B9%20forte%20di%20me%20trailer",
       "letterboxd_url": "https://letterboxd.com/search/films/i%20swear%20-%20%C3%A8%20pi%C3%B9%20forte%20di%20me/",
       "tmdb_url": "https://www.themoviedb.org/movie/1317149",
-      "detail_url": "https://www.movieconnection.it/proiezione/i-swear/2027-01-01/",
+      "detail_url": "https://www.movieconnection.it/proiezione/i-swear/2027-01-03/",
       "showtimes": [
-        {
-          "date": "2027-01-01",
-          "time": "18:15",
-          "cinema": "Lux",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
         {
           "date": "2027-01-03",
           "time": "10:35",
@@ -4363,56 +3947,6 @@
       ]
     },
     {
-      "title": "Il caso Marie-Claire",
-      "director": "Lauriane Escaffre, Yvo Muller Cast",
-      "duration_min": 102,
-      "poster_url": "https://www.movieconnection.it/wp-content/uploads/2026/12/il-caso-marie-claire-poster.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=vAuHygZ9laE",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Il%20caso%20Marie-Claire%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/il%20caso%20marie-claire/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1003494",
-      "detail_url": "https://www.movieconnection.it/proiezione/il-caso-marie-claire-lauriane-escaffre-yvo-muller-cast-francia-2026-102/2026-12-31/",
-      "showtimes": [
-        {
-          "date": "2027-01-02",
-          "time": "21:00",
-          "cinema": "Lux",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
-      "title": "Jumbo - La voce di Don",
-      "director": "Ryan Adriandhy",
-      "duration_min": 102,
-      "poster_url": "https://www.movieconnection.it/wp-content/uploads/2026/12/jumbo-la-voce-di-don-poster.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=4GO_Qo9vBss",
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Jumbo%20-%20La%20voce%20di%20Don%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/jumbo%20-%20la%20voce%20di%20don/",
-      "tmdb_url": "https://www.themoviedb.org/movie/1049082",
-      "detail_url": "https://www.movieconnection.it/proiezione/jumbo-la-voce-di-don-ryan-adriandhy-indonesia-2025-102/2027-01-01/",
-      "showtimes": [
-        {
-          "date": "2027-01-01",
-          "time": "16:00",
-          "cinema": "Lux",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-02",
-          "time": "10:30",
-          "cinema": "Lux",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
       "title": "Fjord",
       "director": "Cristian Mungiu",
       "duration_min": 146,
@@ -4458,6 +3992,27 @@
       ]
     },
     {
+      "title": "Jumbo - La voce di Don",
+      "director": "Ryan Adriandhy",
+      "duration_min": 102,
+      "poster_url": "https://www.movieconnection.it/wp-content/uploads/2026/12/jumbo-la-voce-di-don-poster.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=4GO_Qo9vBss",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Jumbo%20-%20La%20voce%20di%20Don%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/jumbo%20-%20la%20voce%20di%20don/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1049082",
+      "detail_url": "https://www.movieconnection.it/proiezione/jumbo-la-voce-di-don-ryan-adriandhy-indonesia-2025-102/2027-01-02/",
+      "showtimes": [
+        {
+          "date": "2027-01-02",
+          "time": "10:30",
+          "cinema": "Lux",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
       "title": "Wild Horse Nine",
       "director": "Martin McDonagh",
       "duration_min": 118,
@@ -4483,6 +4038,43 @@
           "price": null,
           "note": null,
           "date_uncertain": false
+        },
+        {
+          "date": "2027-01-04",
+          "time": "20:30",
+          "cinema": "Lux",
+          "price": null,
+          "note": "V.O.S.",
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "Il caso Marie-Claire",
+      "director": "Lauriane Escaffre, Yvo Muller Cast",
+      "duration_min": 102,
+      "poster_url": "https://www.movieconnection.it/wp-content/uploads/2026/12/il-caso-marie-claire-poster.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=vAuHygZ9laE",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Il%20caso%20Marie-Claire%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/il%20caso%20marie-claire/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1003494",
+      "detail_url": "https://www.movieconnection.it/proiezione/il-caso-marie-claire-lauriane-escaffre-yvo-muller-cast-francia-2026-102-2/2027-01-02/",
+      "showtimes": [
+        {
+          "date": "2027-01-02",
+          "time": "21:00",
+          "cinema": "Lux",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2027-01-04",
+          "time": "18:00",
+          "cinema": "Lux",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
         }
       ]
     },
@@ -4499,6 +4091,27 @@
       "showtimes": [
         {
           "date": "2027-01-03",
+          "time": "10:30",
+          "cinema": "Lux",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "Minions & Monsters",
+      "director": "Pierre Coffin",
+      "duration_min": 90,
+      "poster_url": "https://www.movieconnection.it/wp-content/uploads/2026/12/minions-and-monsters-poster.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=WxAFKgvt9-4",
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Minions%20%26%20Monsters%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/minions%20%26%20monsters/",
+      "tmdb_url": "https://www.themoviedb.org/movie/1315772",
+      "detail_url": "https://www.movieconnection.it/proiezione/minions-monsters-pierre-coffin-usa-2026-90-2/",
+      "showtimes": [
+        {
+          "date": "2027-01-04",
           "time": "10:30",
           "cinema": "Lux",
           "price": null,
@@ -4795,35 +4408,6 @@
       ]
     },
     {
-      "title": "Behemoth! - Una vita. Da ricomporre.",
-      "director": "Tony Gilroy",
-      "duration_min": 127,
-      "poster_url": "https://www.piccolo-padova.it/wp-content/uploads/behemont.jpg",
-      "trailer_url": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Behemoth%21%20-%20Una%20vita.%20Da%20ricomporre.%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/behemoth%21%20-%20una%20vita.%20da%20ricomporre./",
-      "tmdb_url": "https://www.themoviedb.org/movie/1452168",
-      "detail_url": "https://www.piccolo-padova.it/behemoth-una-vita-da-ricomporre/",
-      "showtimes": [
-        {
-          "date": "2027-01-02",
-          "time": "18:45",
-          "cinema": "Piccolo Teatro",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-05",
-          "time": "21:15",
-          "cinema": "Piccolo Teatro",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
       "title": "Se domani non torno",
       "director": "Paola Randi",
       "duration_min": 106,
@@ -4845,6 +4429,35 @@
         {
           "date": "2027-01-03",
           "time": "18:45",
+          "cinema": "Piccolo Teatro",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        }
+      ]
+    },
+    {
+      "title": "Behemoth! - Una vita. Da ricomporre.",
+      "director": "Tony Gilroy",
+      "duration_min": 127,
+      "poster_url": "https://www.piccolo-padova.it/wp-content/uploads/behemont.jpg",
+      "trailer_url": null,
+      "trailer_search_url": "https://www.youtube.com/results?search_query=Behemoth%21%20-%20Una%20vita.%20Da%20ricomporre.%20trailer",
+      "letterboxd_url": "https://letterboxd.com/search/films/behemoth%21%20-%20una%20vita.%20da%20ricomporre./",
+      "tmdb_url": "https://www.themoviedb.org/movie/1452168",
+      "detail_url": "https://www.piccolo-padova.it/behemoth-una-vita-da-ricomporre/",
+      "showtimes": [
+        {
+          "date": "2027-01-02",
+          "time": "18:45",
+          "cinema": "Piccolo Teatro",
+          "price": null,
+          "note": null,
+          "date_uncertain": false
+        },
+        {
+          "date": "2027-01-05",
+          "time": "21:15",
           "cinema": "Piccolo Teatro",
           "price": null,
           "note": null,
