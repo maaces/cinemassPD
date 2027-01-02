@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:19:45.605419",
+  "generated_at": "2027-01-02T01:26:55.371103",
   "movies": [
     {
       "title": "Avengers: Doomsday",
@@ -12,38 +12,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1003596",
       "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/100779",
       "showtimes": [
-        {
-          "date": "2027-01-01",
-          "time": "14:30",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "INFINITY VISION · Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "18:00",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "INFINITY VISION · Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "21:21",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "21:30",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "INFINITY VISION · Proiezione LASER 4K",
-          "date_uncertain": false
-        },
         {
           "date": "2027-01-02",
           "time": "11:00",
@@ -402,30 +370,6 @@
       "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/155327",
       "showtimes": [
         {
-          "date": "2027-01-01",
-          "time": "17:00",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "20:20",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "21:20",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
           "date": "2027-01-02",
           "time": "10:30",
           "cinema": "Cineplex (Due Carrare)",
@@ -758,22 +702,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1632174",
       "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/178229",
       "showtimes": [
-        {
-          "date": "2027-01-01",
-          "time": "21:45",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "21:50",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
         {
           "date": "2027-01-02",
           "time": "10:50",
@@ -1139,38 +1067,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1260649",
       "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/173213",
       "showtimes": [
-        {
-          "date": "2027-01-01",
-          "time": "16:00",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "17:40",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "20:40",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "22:45",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
         {
           "date": "2027-01-02",
           "time": "10:55",
@@ -1544,38 +1440,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1698043",
       "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/178263",
       "showtimes": [
-        {
-          "date": "2027-01-01",
-          "time": "16:20",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "19:50",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER",
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "22:10",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER",
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "22:30",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
         {
           "date": "2027-01-02",
           "time": "10:40",
@@ -2019,54 +1883,6 @@
       "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/174269",
       "showtimes": [
         {
-          "date": "2027-01-01",
-          "time": "19:00",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "21:30",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "21:45",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "22:00",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "22:10",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "22:30",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
           "date": "2027-01-02",
           "time": "10:30",
           "cinema": "Cineplex (Due Carrare)",
@@ -2343,38 +2159,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1286656",
       "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/172157",
       "showtimes": [
-        {
-          "date": "2027-01-01",
-          "time": "18:50",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "21:00",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "22:25",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "22:45",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
         {
           "date": "2027-01-02",
           "time": "10:55",
@@ -2732,46 +2516,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1493004",
       "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/180902",
       "showtimes": [
-        {
-          "date": "2027-01-01",
-          "time": "16:30",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "19:10",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "21:20",
-          "cinema": "Cineplex (Due Carrare)",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "21:50",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
-          "date": "2027-01-01",
-          "time": "22:25",
-          "cinema": "Porto Astra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
         {
           "date": "2027-01-02",
           "time": "10:40",
@@ -3162,14 +2906,6 @@
       "detail_url": "https://pd.cineplexmoderno.cineplexmoderno.it/film/179681",
       "showtimes": [
         {
-          "date": "2027-01-01",
-          "time": "17:30",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER 4K",
-          "date_uncertain": false
-        },
-        {
           "date": "2027-01-02",
           "time": "11:20",
           "cinema": "Cineplex (Due Carrare)",
@@ -3486,27 +3222,6 @@
       ]
     },
     {
-      "title": "Cambiare L'Acqua Ai Fiorianteprima",
-      "director": null,
-      "duration_min": null,
-      "poster_url": null,
-      "trailer_url": null,
-      "trailer_search_url": "https://www.youtube.com/results?search_query=Cambiare%20L%27Acqua%20Ai%20Fiorianteprima%20trailer",
-      "letterboxd_url": "https://letterboxd.com/search/films/cambiare%20l%27acqua%20ai%20fiorianteprima/",
-      "tmdb_url": null,
-      "detail_url": null,
-      "showtimes": [
-        {
-          "date": "2027-01-01",
-          "time": "20:00",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        }
-      ]
-    },
-    {
       "title": "Succederà questa notte",
       "director": "Nanni Moretti",
       "duration_min": 103,
@@ -3517,14 +3232,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1499546",
       "detail_url": null,
       "showtimes": [
-        {
-          "date": "2027-01-01",
-          "time": "20:15",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
         {
           "date": "2027-01-02",
           "time": "15:15",
@@ -3618,14 +3325,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1391239",
       "detail_url": null,
       "showtimes": [
-        {
-          "date": "2027-01-01",
-          "time": "20:30",
-          "cinema": "Multiastra",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
         {
           "date": "2027-01-02",
           "time": "15:30",
@@ -3884,14 +3583,6 @@
       "detail_url": "https://www.thespacecinema.it/film/cambiare-l-acqua-ai-fiori",
       "showtimes": [
         {
-          "date": "2027-01-01",
-          "time": "19:00",
-          "cinema": "The Space (Limena)",
-          "price": "da 9,99 €",
-          "note": "Proiezione LASER · ANTEPRIMA",
-          "date_uncertain": false
-        },
-        {
           "date": "2027-01-05",
           "time": "14:40",
           "cinema": "Porto Astra",
@@ -3957,14 +3648,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1401459",
       "detail_url": "https://www.movieconnection.it/proiezione/fjord-cristian-mungiu-norv-rom-svezia-finl-dan-francia-2026-146-2/2027-01-01/",
       "showtimes": [
-        {
-          "date": "2027-01-01",
-          "time": "20:45",
-          "cinema": "Lux",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
         {
           "date": "2027-01-02",
           "time": "18:00",
@@ -4237,14 +3920,6 @@
       "detail_url": "https://www.esperiapadova.it/Post?postid=927",
       "showtimes": [
         {
-          "date": "2027-01-01",
-          "time": "18:30",
-          "cinema": "Cinema Esperia",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
           "date": "2027-01-04",
           "time": "21:15",
           "cinema": "Piccolo Teatro",
@@ -4273,14 +3948,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1074074",
       "detail_url": "https://www.esperiapadova.it/Post?postid=928",
       "showtimes": [
-        {
-          "date": "2027-01-01",
-          "time": "21:00",
-          "cinema": "Cinema Esperia",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
         {
           "date": "2027-01-03",
           "time": "18:30",
@@ -4390,14 +4057,6 @@
       "detail_url": "https://www.esperiapadova.it/Post?postid=919",
       "showtimes": [
         {
-          "date": "2027-01-01",
-          "time": "18:45",
-          "cinema": "Piccolo Teatro",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
-        {
           "date": "2027-01-06",
           "time": "21:00",
           "cinema": "Cinema Esperia",
@@ -4418,14 +4077,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1583853",
       "detail_url": "https://www.piccolo-padova.it/se-domani-non-torno/",
       "showtimes": [
-        {
-          "date": "2027-01-01",
-          "time": "21:15",
-          "cinema": "Piccolo Teatro",
-          "price": null,
-          "note": null,
-          "date_uncertain": false
-        },
         {
           "date": "2027-01-03",
           "time": "18:45",
